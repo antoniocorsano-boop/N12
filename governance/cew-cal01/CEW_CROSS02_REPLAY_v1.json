@@ -1,0 +1,726 @@
+{
+  "authority": {
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "engineering_authority_effect": "NONE",
+    "m0g_authorized": false,
+    "metric_calibration_authorized": false,
+    "primary_anchor_count": 0
+  },
+  "exclusions": {
+    "SG-T02-03": "BALCONY_PROJECTION_LENGTH",
+    "SG-T02-04": "BEAM_CROSS_SECTION_HEIGHT"
+  },
+  "next_stage": "SOURCE_WITNESS_ACQUISITION_THEN_INDEPENDENT_PROFESSIONAL_REVIEW",
+  "pending_geometry_count": 0,
+  "professional_review_status": "ALL_FIVE_PAIRS_AWAITING_EXPLICIT_PROFESSIONAL_SIGNOFF",
+  "purpose": "Geometry detection only; not a new signoff or a structural analysis.",
+  "relations": [
+    {
+      "axis_crossing_evidence": [
+        {
+          "crossing_px": [
+            1024.0,
+            5733.0
+          ],
+          "extrapolation_length_px": 3260.0,
+          "pillar_number": 18,
+          "section_bbox_source_px": [
+            4010,
+            5701,
+            4454,
+            5765
+          ],
+          "source_axis_direction": [
+            1.0,
+            0.0
+          ],
+          "source_axis_point_px": [
+            4284.0,
+            5733.0
+          ],
+          "source_centerline_coordinate_px": 5733.0,
+          "source_roi_pixel_sha256": "4559c0891b119974426a47bdc6e3923db9c5f1a8d7d3afb287b4c4990a7ed3df",
+          "source_witness_key": "T01_P18",
+          "tick_px": [
+            1024,
+            5726
+          ],
+          "tick_residual_px": 7.0
+        },
+        {
+          "crossing_px": [
+            1024.0,
+            6692.0
+          ],
+          "extrapolation_length_px": 3360.0,
+          "pillar_number": 19,
+          "section_bbox_source_px": [
+            4334,
+            6655,
+            4454,
+            6744
+          ],
+          "source_axis_direction": [
+            1.0,
+            0.0
+          ],
+          "source_axis_point_px": [
+            4384.0,
+            6692.0
+          ],
+          "source_centerline_coordinate_px": 6692.0,
+          "source_roi_pixel_sha256": "c571c88545a81120851450bdd1b93352c145c118be084f38c4f0990eef015ec9",
+          "source_witness_key": "T01_P19",
+          "tick_px": [
+            1024,
+            6686
+          ],
+          "tick_residual_px": 6.0
+        }
+      ],
+      "canonical_geometry_authorized": false,
+      "canonical_write_authorized": false,
+      "crossings_px": [
+        [
+          1024.0,
+          5733.0
+        ],
+        [
+          1024.0,
+          6692.0
+        ]
+      ],
+      "direction_model": "SOURCE_ORTHOGONAL_LINE_APPROXIMATION",
+      "documented_value_m": 4.05,
+      "eligible_for_metric_calibration": false,
+      "metric_scale_fit": false,
+      "pillar_numbers_in_tick_order": [
+        18,
+        19
+      ],
+      "primary_anchor_authorized": false,
+      "professional_engineering_signoff": false,
+      "reason": "EXACT_COLUMN_AXIS_CENTER_DIRECTION_AND_CHAIN_WITNESSES_NOT_YET_AVAILABLE",
+      "review_id": "SG-T01-01",
+      "review_priority": "ELEVATED_LONG_RANGE_EXTRAPOLATION",
+      "source_id": "TAV-01S",
+      "source_tick_pair_px": [
+        [
+          1024,
+          5726
+        ],
+        [
+          1024,
+          6686
+        ]
+      ],
+      "source_witness_status": "FROZEN_PIXEL_LINE_CANDIDATE_CONFIRMED_BY_BOUNDED_ROI",
+      "status": "SOURCE_GEOMETRY_MATCH"
+    },
+    {
+      "axis_ids": [
+        "TAV01_P8_VERTICAL",
+        "TAV01_P4_VERTICAL"
+      ],
+      "canonical_geometry_authorized": false,
+      "canonical_write_authorized": false,
+      "chain_id": "T01_DIM_H_2M",
+      "crossings_px": [
+        [
+          6346.0,
+          11837.0
+        ],
+        [
+          6875.0,
+          11837.0
+        ]
+      ],
+      "documented_value_m": 2.0,
+      "eligible_for_metric_calibration": false,
+      "method": "INFINITE_AXIS_PROJECTION_ON_FINITE_DIMENSION_CHAIN_WITH_TICK_SNAP",
+      "metric_scale_fit": false,
+      "pillar_numbers_in_tick_order": [
+        8,
+        4
+      ],
+      "primary_anchor_authorized": false,
+      "professional_engineering_signoff": false,
+      "review_id": "SG-T01-02",
+      "source_id": "TAV-01S",
+      "source_tick_pair_px": [
+        [
+          6346,
+          11837
+        ],
+        [
+          6875,
+          11837
+        ]
+      ],
+      "status": "SOURCE_GEOMETRY_MATCH",
+      "tick_ids": [
+        "T01_A",
+        "T01_B"
+      ]
+    },
+    {
+      "axis_crossing_evidence": [
+        {
+          "crossing_px": [
+            486.0,
+            7804.0
+          ],
+          "extrapolation_length_px": 219.0,
+          "pillar_number": 32,
+          "section_bbox_source_px": [
+            718,
+            7744,
+            818,
+            7864
+          ],
+          "source_axis_direction": [
+            1.0,
+            0.0
+          ],
+          "source_axis_point_px": [
+            705.0,
+            7804.0
+          ],
+          "source_centerline_coordinate_px": 7804.0,
+          "source_roi_pixel_sha256": "ea4439290e44aa393f958b2a86f8dc29811edadca1f5a17bac0db306a35e42e2",
+          "source_witness_key": "T02_P32",
+          "tick_px": [
+            486,
+            7806
+          ],
+          "tick_residual_px": 2.0
+        },
+        {
+          "crossing_px": [
+            486.0,
+            8976.0
+          ],
+          "extrapolation_length_px": 207.0,
+          "pillar_number": 33,
+          "section_bbox_source_px": [
+            719,
+            8927,
+            851,
+            9025
+          ],
+          "source_axis_direction": [
+            1.0,
+            0.0
+          ],
+          "source_axis_point_px": [
+            693.0,
+            8976.0
+          ],
+          "source_centerline_coordinate_px": 8976.0,
+          "source_roi_pixel_sha256": "e1d0d95e74f356e00f90892d4d9513d76b77ffd77c83b5f7d6f9170843879cc3",
+          "source_witness_key": "T02_P33",
+          "tick_px": [
+            486,
+            8976
+          ],
+          "tick_residual_px": 0.0
+        }
+      ],
+      "canonical_geometry_authorized": false,
+      "canonical_write_authorized": false,
+      "crossings_px": [
+        [
+          486.0,
+          7804.0
+        ],
+        [
+          486.0,
+          8976.0
+        ]
+      ],
+      "direction_model": "SOURCE_ORTHOGONAL_LINE_APPROXIMATION",
+      "documented_value_m": 4.95,
+      "eligible_for_metric_calibration": false,
+      "metric_scale_fit": false,
+      "pillar_numbers_in_tick_order": [
+        32,
+        33
+      ],
+      "primary_anchor_authorized": false,
+      "professional_engineering_signoff": false,
+      "reason": "EXACT_COLUMN_AXIS_CENTER_DIRECTION_AND_CHAIN_WITNESSES_NOT_YET_AVAILABLE",
+      "review_id": "SG-T02-01",
+      "review_priority": "NORMAL_SOURCE_WITNESS_REVIEW",
+      "source_id": "TAV-02S",
+      "source_tick_pair_px": [
+        [
+          486,
+          7806
+        ],
+        [
+          486,
+          8976
+        ]
+      ],
+      "source_witness_status": "FROZEN_PIXEL_LINE_CANDIDATE_CONFIRMED_BY_BOUNDED_ROI",
+      "status": "SOURCE_GEOMETRY_MATCH"
+    },
+    {
+      "axis_crossing_evidence": [
+        {
+          "crossing_px": [
+            486.0,
+            6312.5
+          ],
+          "extrapolation_length_px": 208.0,
+          "pillar_number": 31,
+          "section_bbox_source_px": [
+            715,
+            6259,
+            844,
+            6364
+          ],
+          "source_axis_direction": [
+            1.0,
+            0.0
+          ],
+          "source_axis_point_px": [
+            694.0,
+            6312.5
+          ],
+          "source_centerline_coordinate_px": 6312.5,
+          "source_roi_pixel_sha256": "10c98015a112f90f9eaee1617a474711a039da5b007a5fc8ad8d316b5538ef91",
+          "source_witness_key": "T02_P31",
+          "tick_px": [
+            486,
+            6308
+          ],
+          "tick_residual_px": 4.5
+        },
+        {
+          "crossing_px": [
+            486.0,
+            7804.0
+          ],
+          "extrapolation_length_px": 219.0,
+          "pillar_number": 32,
+          "section_bbox_source_px": [
+            718,
+            7744,
+            818,
+            7864
+          ],
+          "source_axis_direction": [
+            1.0,
+            0.0
+          ],
+          "source_axis_point_px": [
+            705.0,
+            7804.0
+          ],
+          "source_centerline_coordinate_px": 7804.0,
+          "source_roi_pixel_sha256": "ea4439290e44aa393f958b2a86f8dc29811edadca1f5a17bac0db306a35e42e2",
+          "source_witness_key": "T02_P32",
+          "tick_px": [
+            486,
+            7806
+          ],
+          "tick_residual_px": 2.0
+        }
+      ],
+      "canonical_geometry_authorized": false,
+      "canonical_write_authorized": false,
+      "crossings_px": [
+        [
+          486.0,
+          6312.5
+        ],
+        [
+          486.0,
+          7804.0
+        ]
+      ],
+      "direction_model": "SOURCE_ORTHOGONAL_LINE_APPROXIMATION",
+      "documented_value_m": 6.25,
+      "eligible_for_metric_calibration": false,
+      "metric_scale_fit": false,
+      "pillar_numbers_in_tick_order": [
+        31,
+        32
+      ],
+      "primary_anchor_authorized": false,
+      "professional_engineering_signoff": false,
+      "reason": "EXACT_COLUMN_AXIS_CENTER_DIRECTION_AND_CHAIN_WITNESSES_NOT_YET_AVAILABLE",
+      "review_id": "SG-T02-02",
+      "review_priority": "NORMAL_SOURCE_WITNESS_REVIEW",
+      "source_id": "TAV-02S",
+      "source_tick_pair_px": [
+        [
+          486,
+          6308
+        ],
+        [
+          486,
+          7806
+        ]
+      ],
+      "source_witness_status": "FROZEN_PIXEL_LINE_CANDIDATE_CONFIRMED_BY_BOUNDED_ROI",
+      "status": "SOURCE_GEOMETRY_MATCH"
+    },
+    {
+      "axis_crossing_evidence": [
+        {
+          "crossing_px": [
+            4825.0,
+            3946.0
+          ],
+          "extrapolation_length_px": 300.0,
+          "pillar_number": 9,
+          "section_bbox_source_px": [
+            4770,
+            4182,
+            4886,
+            4284
+          ],
+          "source_axis_direction": [
+            0.0,
+            1.0
+          ],
+          "source_axis_point_px": [
+            4825.0,
+            4246.0
+          ],
+          "source_centerline_coordinate_px": 4825.0,
+          "source_roi_pixel_sha256": "d947b7e32b41485c25155a1b7a47c97e5fdfc489c0252e0a81ef6bdc6adbbc5a",
+          "source_witness_key": "T02_P9",
+          "tick_px": [
+            4828,
+            3946
+          ],
+          "tick_residual_px": 3.0
+        },
+        {
+          "crossing_px": [
+            6148.0,
+            3946.0
+          ],
+          "extrapolation_length_px": 364.0,
+          "pillar_number": 1,
+          "section_bbox_source_px": [
+            6085,
+            4184,
+            6209,
+            4286
+          ],
+          "source_axis_direction": [
+            0.0,
+            1.0
+          ],
+          "source_axis_point_px": [
+            6148.0,
+            4310.0
+          ],
+          "source_centerline_coordinate_px": 6148.0,
+          "source_roi_pixel_sha256": "5f422b635869b028247cde027000502c77e47832bc93765310943a2c17f45202",
+          "source_witness_key": "T02_P1",
+          "tick_px": [
+            6150,
+            3946
+          ],
+          "tick_residual_px": 2.0
+        }
+      ],
+      "canonical_geometry_authorized": false,
+      "canonical_write_authorized": false,
+      "crossings_px": [
+        [
+          4825.0,
+          3946.0
+        ],
+        [
+          6148.0,
+          3946.0
+        ]
+      ],
+      "direction_model": "SOURCE_ORTHOGONAL_LINE_APPROXIMATION",
+      "documented_value_m": 5.6,
+      "eligible_for_metric_calibration": false,
+      "metric_scale_fit": false,
+      "pillar_numbers_in_tick_order": [
+        9,
+        1
+      ],
+      "primary_anchor_authorized": false,
+      "professional_engineering_signoff": false,
+      "reason": "EXACT_COLUMN_AXIS_CENTER_DIRECTION_AND_CHAIN_WITNESSES_NOT_YET_AVAILABLE",
+      "review_id": "SG-T02-05",
+      "review_priority": "NORMAL_SOURCE_WITNESS_REVIEW",
+      "source_id": "TAV-02S",
+      "source_tick_pair_px": [
+        [
+          4828,
+          3946
+        ],
+        [
+          6150,
+          3946
+        ]
+      ],
+      "source_witness_status": "FROZEN_PIXEL_LINE_CANDIDATE_CONFIRMED_BY_BOUNDED_ROI",
+      "status": "SOURCE_GEOMETRY_MATCH"
+    }
+  ],
+  "result_digest": "sha256:d6bc89e484ba3d75bbec1e5da587562cd6ed62ab0b00bc5f58934993b83d20f8",
+  "reviewed_relation_count": 5,
+  "schema": "CEW_CROSS02_SOURCE_WITNESS_REPLAY_v1",
+  "semantic_limit": "NUMBERS_AND_SOURCE_PROJECTIONS_NOT_AUTHORITATIVE_ENGINEERING_MODEL",
+  "source_geometry_matched_count": 5,
+  "source_pixel_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  },
+  "source_tick_tolerance_px": 10.0,
+  "source_witnesses": {
+    "authority": {
+      "canonical_geometry_authorized": false,
+      "engineering_signoff": false,
+      "metric_calibration_authorized": false,
+      "primary_anchor_count": 0
+    },
+    "schema": "CEW_CROSS02_SOURCE_AXIS_WITNESSES_v1",
+    "source_pixel_sha256": {
+      "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+    },
+    "witnesses": {
+      "T01_P18": {
+        "axis_orientation": "H",
+        "centerline_deviation_from_section_mid_px": 0.0,
+        "centerline_segment_length_px": 62,
+        "geometry_authority": "SOURCE_VISUAL_CANDIDATE_ONLY",
+        "key": "T01_P18",
+        "observed_centerline_coordinate_px": 5733.0,
+        "observed_centerline_segment_px": [
+          4284,
+          5733,
+          4346,
+          5733
+        ],
+        "pillar_number": 18,
+        "probe_bbox_source_px": [
+          3950,
+          5530,
+          4640,
+          5880
+        ],
+        "professional_signoff": false,
+        "section_bbox_source_px": [
+          4010,
+          5701,
+          4454,
+          5765
+        ],
+        "section_center_coordinate_px": 5733.0,
+        "source_id": "TAV-01S",
+        "source_roi_pixel_sha256": "4559c0891b119974426a47bdc6e3923db9c5f1a8d7d3afb287b4c4990a7ed3df",
+        "witness_method": "BINARIZED_SOURCE_HOUGH_CENTRELINE_INSIDE_BOUNDED_COLUMN_SECTION"
+      },
+      "T01_P19": {
+        "axis_orientation": "H",
+        "centerline_deviation_from_section_mid_px": 7.5,
+        "centerline_segment_length_px": 98,
+        "geometry_authority": "SOURCE_VISUAL_CANDIDATE_ONLY",
+        "key": "T01_P19",
+        "observed_centerline_coordinate_px": 6692.0,
+        "observed_centerline_segment_px": [
+          4384,
+          6692,
+          4482,
+          6692
+        ],
+        "pillar_number": 19,
+        "probe_bbox_source_px": [
+          4160,
+          6500,
+          4600,
+          6870
+        ],
+        "professional_signoff": false,
+        "section_bbox_source_px": [
+          4334,
+          6655,
+          4454,
+          6744
+        ],
+        "section_center_coordinate_px": 6699.5,
+        "source_id": "TAV-01S",
+        "source_roi_pixel_sha256": "c571c88545a81120851450bdd1b93352c145c118be084f38c4f0990eef015ec9",
+        "witness_method": "BINARIZED_SOURCE_HOUGH_CENTRELINE_INSIDE_BOUNDED_COLUMN_SECTION"
+      },
+      "T02_P1": {
+        "axis_orientation": "V",
+        "centerline_deviation_from_section_mid_px": 1.0,
+        "centerline_segment_length_px": 148,
+        "geometry_authority": "SOURCE_VISUAL_CANDIDATE_ONLY",
+        "key": "T02_P1",
+        "observed_centerline_coordinate_px": 6148.0,
+        "observed_centerline_segment_px": [
+          6148,
+          4310,
+          6148,
+          4500
+        ],
+        "pillar_number": 1,
+        "probe_bbox_source_px": [
+          6000,
+          4160,
+          6290,
+          4550
+        ],
+        "professional_signoff": false,
+        "section_bbox_source_px": [
+          6085,
+          4184,
+          6209,
+          4286
+        ],
+        "section_center_coordinate_px": 6147.0,
+        "source_id": "TAV-02S",
+        "source_roi_pixel_sha256": "5f422b635869b028247cde027000502c77e47832bc93765310943a2c17f45202",
+        "witness_method": "BINARIZED_SOURCE_HOUGH_CENTRELINE_INSIDE_BOUNDED_COLUMN_SECTION"
+      },
+      "T02_P31": {
+        "axis_orientation": "H",
+        "centerline_deviation_from_section_mid_px": 1.0,
+        "centerline_segment_length_px": 84,
+        "geometry_authority": "SOURCE_VISUAL_CANDIDATE_ONLY",
+        "key": "T02_P31",
+        "observed_centerline_coordinate_px": 6312.5,
+        "observed_centerline_segment_px": [
+          694,
+          6313,
+          778,
+          6312
+        ],
+        "pillar_number": 31,
+        "probe_bbox_source_px": [
+          670,
+          6140,
+          955,
+          6440
+        ],
+        "professional_signoff": false,
+        "section_bbox_source_px": [
+          715,
+          6259,
+          844,
+          6364
+        ],
+        "section_center_coordinate_px": 6311.5,
+        "source_id": "TAV-02S",
+        "source_roi_pixel_sha256": "10c98015a112f90f9eaee1617a474711a039da5b007a5fc8ad8d316b5538ef91",
+        "witness_method": "BINARIZED_SOURCE_HOUGH_CENTRELINE_INSIDE_BOUNDED_COLUMN_SECTION"
+      },
+      "T02_P32": {
+        "axis_orientation": "H",
+        "centerline_deviation_from_section_mid_px": 0.0,
+        "centerline_segment_length_px": 131,
+        "geometry_authority": "SOURCE_VISUAL_CANDIDATE_ONLY",
+        "key": "T02_P32",
+        "observed_centerline_coordinate_px": 7804.0,
+        "observed_centerline_segment_px": [
+          705,
+          7804,
+          836,
+          7804
+        ],
+        "pillar_number": 32,
+        "probe_bbox_source_px": [
+          670,
+          7620,
+          955,
+          8000
+        ],
+        "professional_signoff": false,
+        "section_bbox_source_px": [
+          718,
+          7744,
+          818,
+          7864
+        ],
+        "section_center_coordinate_px": 7804.0,
+        "source_id": "TAV-02S",
+        "source_roi_pixel_sha256": "ea4439290e44aa393f958b2a86f8dc29811edadca1f5a17bac0db306a35e42e2",
+        "witness_method": "BINARIZED_SOURCE_HOUGH_CENTRELINE_INSIDE_BOUNDED_COLUMN_SECTION"
+      },
+      "T02_P33": {
+        "axis_orientation": "H",
+        "centerline_deviation_from_section_mid_px": 0.0,
+        "centerline_segment_length_px": 49,
+        "geometry_authority": "SOURCE_VISUAL_CANDIDATE_ONLY",
+        "key": "T02_P33",
+        "observed_centerline_coordinate_px": 8976.0,
+        "observed_centerline_segment_px": [
+          693,
+          8976,
+          742,
+          8976
+        ],
+        "pillar_number": 33,
+        "probe_bbox_source_px": [
+          670,
+          8790,
+          955,
+          9180
+        ],
+        "professional_signoff": false,
+        "section_bbox_source_px": [
+          719,
+          8927,
+          851,
+          9025
+        ],
+        "section_center_coordinate_px": 8976.0,
+        "source_id": "TAV-02S",
+        "source_roi_pixel_sha256": "e1d0d95e74f356e00f90892d4d9513d76b77ffd77c83b5f7d6f9170843879cc3",
+        "witness_method": "BINARIZED_SOURCE_HOUGH_CENTRELINE_INSIDE_BOUNDED_COLUMN_SECTION"
+      },
+      "T02_P9": {
+        "axis_orientation": "V",
+        "centerline_deviation_from_section_mid_px": 3.0,
+        "centerline_segment_length_px": 84,
+        "geometry_authority": "SOURCE_VISUAL_CANDIDATE_ONLY",
+        "key": "T02_P9",
+        "observed_centerline_coordinate_px": 4825.0,
+        "observed_centerline_segment_px": [
+          4825,
+          4246,
+          4825,
+          4162
+        ],
+        "pillar_number": 9,
+        "probe_bbox_source_px": [
+          4660,
+          4100,
+          5020,
+          4620
+        ],
+        "professional_signoff": false,
+        "section_bbox_source_px": [
+          4770,
+          4182,
+          4886,
+          4284
+        ],
+        "section_center_coordinate_px": 4828.0,
+        "source_id": "TAV-02S",
+        "source_roi_pixel_sha256": "d947b7e32b41485c25155a1b7a47c97e5fdfc489c0252e0a81ef6bdc6adbbc5a",
+        "witness_method": "BINARIZED_SOURCE_HOUGH_CENTRELINE_INSIDE_BOUNDED_COLUMN_SECTION"
+      }
+    }
+  },
+  "stage": "AXIS_CHAIN_CROSSING",
+  "tool_id": "cew.cross.source-axis-acquisition",
+  "workflow_stage": "SOURCE_AXIS_WITNESS_ACQUISITION_THEN_CROSSING"
+}

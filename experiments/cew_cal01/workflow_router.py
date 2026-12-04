@@ -13,6 +13,18 @@ from experiments.cew_cal01.crossing_engine import cross_axes_and_chains,select_s
 def route(request:dict)->dict:
     stage=request.get('stage')
     if not isinstance(stage,str):raise ValueError('STAGE_REQUIRED')
+    if stage=='SOURCE_AXIS_WITNESS_ACQUISITION':
+        evidence=request.get('source_evidence')
+        source_root=request.get('source_root')
+        if evidence is None or source_root is None:
+            return {'status':'EVIDENCE_REQUIRED',
+                    'tool_id':'cew.cross.source-axis-acquisition',
+                    'mandatory_evidence':['source_evidence','source_root_with_frozen_300dpi_rasters'],
+                    'metric_calibration_authorized':False}
+        if not isinstance(evidence,dict) or not isinstance(source_root,str):
+            raise ValueError('SOURCE_EVIDENCE_INVALID')
+        from experiments.cew_cal01.source_axis_bridge import replay_with_source_witnesses
+        return replay_with_source_witnesses(Path(source_root),base_input=evidence)
     chosen=select_stage_tool({'stage':stage})
     if chosen['status']!='ROUTED':return chosen
     if stage!='AXIS_CHAIN_CROSSING':

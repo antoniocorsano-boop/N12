@@ -85,7 +85,7 @@
     "code_sha256": "4a3311ce4231fb2742ffd79747f14bf0c70ccb8500a8c51e9f9c72c44280275c",
     "test_sha256": "521d54202225e21c68c7b40b6c3e49ca1c5a142663b268477b0bc3ffa04a88d1"
   },
-  "next_priority": "SOURCE_ATTESTATION_OF_REMAINING_FOUR_PILLAR_AXIS_CENTER_LINES_AND_CROSSINGS_THEN_PROFESSIONAL_REVIEW; NO_METRIC_FIT",
+  "next_priority": "INDEPENDENT_SOURCE_AXIS_DIRECTION_AND_LONG_RANGE_EXTRAPOLATION_REVIEW_THEN_EXPLICIT_PROFESSIONAL_FIVE_RELATION_SIGNOFF; NO_GLOBAL_FIT",
   "semantic_confirmation": {
     "human_receipt_path": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json",
     "reviewed_relation_count": 5,
@@ -271,5 +271,50 @@
     "primary_anchor_count": 0,
     "library_path": "/Civil Existing Workflow/CEW-CROSS-01",
     "local_offline_zip_sha256": "5686e382b61b71b445e8497c75ccb5b05de712fd91c43b44d45ae4484da66930"
+  },
+  "crossing_engine_v2": {
+    "tool_id": "cew.cross.source-axis-acquisition",
+    "tool_card": "governance/cew-cal01/CEW_CROSS02_TOOL_CARD_v1.json",
+    "source_axis_extractor": "experiments/cew_cal01/source_axis_witness.py",
+    "tool_executor": "experiments/cew_cal01/source_axis_bridge.py",
+    "workflow_router": "experiments/cew_cal01/workflow_router.py",
+    "stage": "SOURCE_AXIS_WITNESS_ACQUISITION",
+    "frozen_raster_sha256_verified": true,
+    "new_pillar_centerline_witnesses": 7,
+    "source_geometry_matches": 5,
+    "pending_geometry_matches": 0,
+    "numeric_residuals_px": {
+      "SG-T01-01": [
+        7,
+        6
+      ],
+      "SG-T01-02": [],
+      "SG-T02-01": [
+        2,
+        0
+      ],
+      "SG-T02-02": [
+        4.5,
+        2
+      ],
+      "SG-T02-05": [
+        3,
+        2
+      ]
+    },
+    "elevated_independent_review": [
+      "SG-T01-01"
+    ],
+    "long_range_projection_warning": "SG-T01-01 horizontal extrapolation over 3000 pixels; orthogonal line hypothesis is source-consistent, not proof of exact axis geometry",
+    "source_replay": "governance/cew-cal01/CEW_CROSS02_REPLAY_v1.json",
+    "replay_digest": "sha256:d6bc89e484ba3d75bbec1e5da587562cd6ed62ab0b00bc5f58934993b83d20f8",
+    "source_pixel_tolerance_px": 10,
+    "local_tests": "33/33 PASS with frozen source rasters; 20 baseline tests passed offline without raster, source-dependent tests skipped",
+    "professional_signoffs_collected": 0,
+    "primary_anchor_count": 0,
+    "metric_calibration_authorized": false,
+    "canonical_geometry_authorized": false,
+    "library_path": "/Civil Existing Workflow/CEW-CROSS-02",
+    "archive_sha256": "5c5ddf09be759cd89f391a799bbd4c8e080ad98702001ad7855ee94494e833fa"
   }
 }
