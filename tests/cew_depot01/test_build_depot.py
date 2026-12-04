@@ -6,7 +6,9 @@ from unittest.mock import patch
 from zipfile import ZipFile
 import importlib.util
 
-P = Path(__file__).resolve().parents[1] / 'build_depot.py'
+P = Path(__file__).resolve().parents[2] / 'experiments/cew_depot01/build_depot.py'
+if not P.is_file():
+    P = Path(__file__).resolve().parents[1] / 'build_depot.py'  # standalone package
 spec = importlib.util.spec_from_file_location('depot', P)
 depot = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(depot)

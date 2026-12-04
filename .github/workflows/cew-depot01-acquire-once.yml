@@ -1,4 +1,5 @@
 name: CEW DEPOT 01 — Acquire immutable source once
+# 2026-12-04: correct fixture test import path for repository layout; prior run checkout PASS.
 
 on:
   push:
