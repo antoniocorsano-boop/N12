@@ -85,7 +85,7 @@
     "code_sha256": "4a3311ce4231fb2742ffd79747f14bf0c70ccb8500a8c51e9f9c72c44280275c",
     "test_sha256": "521d54202225e21c68c7b40b6c3e49ca1c5a142663b268477b0bc3ffa04a88d1"
   },
-  "next_priority": "SOURCE_LABELS_FIVE_COLUMN_INTERAXES_PROFESSIONAL_SIGNOFF_THEN_CALIBRATION_DECISION",
+  "next_priority": "OBTAIN_INDEPENDENT_PROFESSIONAL_CONFIRM_OR_REWORK_FOR_EACH_OF_FIVE_AXIS_PAIRS; NO_CALIBRATION",
   "semantic_confirmation": {
     "human_receipt_path": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json",
     "reviewed_relation_count": 5,
@@ -215,5 +215,20 @@
     "primary_anchor_count": 0,
     "metric_calibration_authorized": false,
     "canonical_geometry_authorized": false
+  },
+  "professional_axis_review": {
+    "stage": "AWAITING_EXPLICIT_PROFESSIONAL_DECISIONS",
+    "packet_path": "governance/cew-cal01/CEW_CAL01_PROFESSIONAL_AXIS_REVIEW_PACKET_v1.json",
+    "image_manifest_path": "governance/cew-cal01/CEW_CAL01_PROFESSIONAL_AXIS_SOURCE_IMAGE_MANIFEST_v1.json",
+    "image_library_path": "/Civil Existing Workflow/CEW-CAL-01/CEW-PROF-AXIS-01",
+    "source_reconciliation_digest": "sha256:b0d2105ee31723d3b603b74f5458509de4a663561380deb002fc4e53f61494d0",
+    "documented_candidate_column_interaxes": 5,
+    "independent_professional_signoffs_collected": 0,
+    "professional_decisions_pending": 5,
+    "source_grayscale_raster_integrity_verified": true,
+    "local_verification": "42/42 PASS: 31 prior causal tests + 11 new fail-closed professional-review tests",
+    "no_automatic_metric_fit": true,
+    "reviewed_context_tav01_2m": "SG-T01-02: horizontal source ticks map to pillar 8 (lower wing) and projected pillar 4 (upper wing); source tick pair, not matching numeral alone, is the referent.",
+    "source_tav02_chain": "31-32 = 6.25m and 32-33 = 4.95m, shared tick at [486,7806], total 11.20m."
   }
 }

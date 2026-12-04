@@ -542,7 +542,7 @@
     "review_status": "SOURCE_GRAPHIC_LOCATION_REVIEW_COMPLETE",
     "all_receipts_present": true,
     "review_closeout_date_local": "2026-12-04",
-    "next_governed_step": "INDEPENDENT_PROFESSIONAL_COLUMN_NUMBER_SIGNOFF_AND_PRIMARY_METRIC_GATE; NO_AUTOMATIC_CALIBRATION",
+    "next_governed_step": "EXPLICIT_PROFESSIONAL_CONFIRM_OR_REWORK_OF_FIVE_DOCUMENTAL_COLUMN_AXIS_PAIRS; CALIBRATION_HOLD",
     "section_measure_excluded_from_calibration_count": 1,
     "balcony_projection_relation_count": 1,
     "structural_grid_spacing_promoted_count": 0,
@@ -561,7 +561,12 @@
     "current_documental_column_interaxis_count": 5,
     "current_axis_reconciliation_receipt": "governance/cew-cal01/CEW_CAL01_DOCUMENTED_AXIS_RECONCILIATION_v2.json",
     "full_sheet_context_correction_receipt": "governance/cew-cal01/CEW_CAL01_TAV01_FULL_SHEET_AXIS_CONTINUITY_v1.json",
-    "previous_external_reference_classification_superseded": true
+    "previous_external_reference_classification_superseded": true,
+    "professional_review_packet": "governance/cew-cal01/CEW_CAL01_PROFESSIONAL_AXIS_REVIEW_PACKET_v1.json",
+    "professional_review_source_manifest": "governance/cew-cal01/CEW_CAL01_PROFESSIONAL_AXIS_SOURCE_IMAGE_MANIFEST_v1.json",
+    "professional_review_pending_pairs_count": 5,
+    "professional_review_completed_pairs_count": 0,
+    "independent_professional_engineering_signoff": false
   },
   "authority": {
     "structural_identity_authorized": false,

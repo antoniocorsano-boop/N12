@@ -1,0 +1,116 @@
+{
+  "images": {
+    "SG-T01-01": {
+      "proposed_reading": "18–19, quota 4,05 m",
+      "source_bounds_px": [
+        2800,
+        5340,
+        5600,
+        7060
+      ],
+      "source_crop_pixel_sha256": "3532f318cdc1b3b8d7134c6ded1f15b2a58108c732c6d12f2eb7b825c0f4e320",
+      "source_id": "TAV-01S",
+      "source_raster_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "source_visual_status": "UNMODIFIED_PRIMARY_RASTER_CROP_ROTATED_FOR_VIEWING_NO_ANNOTATIONS",
+      "supplementary_source_crops": [
+        {
+          "file": "SG-T01-01_value_context.png",
+          "file_sha256": "65005a49b7f51ea32522d692de52c6431ed1f01bbb7963982f3eac002b56e456",
+          "pixel_sha256": "d88a70c4959066d21f99082f29d44e68dd3391ca3efdfa4c49b05d3d9d2e89b0",
+          "source_bounds_px": [
+            720,
+            5150,
+            2800,
+            7210
+          ]
+        }
+      ],
+      "view_file": "SG-T01-01_source_review.png",
+      "view_file_sha256": "7627ed09cb2fc584f1098038328350b6545b7e0176f773551c197ee91d25a057",
+      "view_rotation_ccw_degrees": 90
+    },
+    "SG-T01-02": {
+      "proposed_reading": "8–4, quota 2,00 m, due ali",
+      "source_bounds_px": [
+        6020,
+        5650,
+        7290,
+        12160
+      ],
+      "source_crop_pixel_sha256": "c1379a8d9ed802632399f4778ea88bb54d945cd2f39e1327872bfe1096c06bb2",
+      "source_id": "TAV-01S",
+      "source_raster_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "source_visual_status": "UNMODIFIED_PRIMARY_RASTER_CROP_ROTATED_FOR_VIEWING_NO_ANNOTATIONS",
+      "supplementary_source_crops": [
+        {
+          "file": "SG-T01-02_2m_dimension_context.png",
+          "file_sha256": "3e36a246fd3a68dbcffa35fe939c39ffe5d059d9b3a60a32ebef721ca1e2a795",
+          "pixel_sha256": "a1aabcab5b3b8dfdbf8e0ecfa8a6d355cf8f9038c4c9b63bf7ddd372282fa584",
+          "source_bounds_px": [
+            5600,
+            10850,
+            7350,
+            12850
+          ]
+        }
+      ],
+      "view_file": "SG-T01-02_source_review.png",
+      "view_file_sha256": "2b6980faa5f9fa501a61e6ab10d94a36d2eeae234e391f816c2b729727e414af",
+      "view_rotation_ccw_degrees": 90
+    },
+    "SG-T02-01": {
+      "proposed_reading": "32–33, quota 4,95 m",
+      "source_bounds_px": [
+        350,
+        5100,
+        1600,
+        9700
+      ],
+      "source_crop_pixel_sha256": "01c6ece6ec79cf91f6ae72b8950a4b975068c9a14c1e51576d8df87d7aaa7d27",
+      "source_id": "TAV-02S",
+      "source_raster_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+      "source_visual_status": "UNMODIFIED_PRIMARY_RASTER_CROP_ROTATED_FOR_VIEWING_NO_ANNOTATIONS",
+      "view_file": "SG-T02-01_source_review.png",
+      "view_file_sha256": "2798db5b965aec47e37a42b7815c810f766cbe7cd17581491c9996abc5d28995",
+      "view_rotation_ccw_degrees": 90
+    },
+    "SG-T02-02": {
+      "proposed_reading": "31–32, quota 6,25 m",
+      "source_bounds_px": [
+        350,
+        5100,
+        1600,
+        9700
+      ],
+      "source_crop_pixel_sha256": "01c6ece6ec79cf91f6ae72b8950a4b975068c9a14c1e51576d8df87d7aaa7d27",
+      "source_id": "TAV-02S",
+      "source_raster_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+      "source_visual_status": "UNMODIFIED_PRIMARY_RASTER_CROP_ROTATED_FOR_VIEWING_NO_ANNOTATIONS",
+      "view_file": "SG-T02-02_source_review.png",
+      "view_file_sha256": "2798db5b965aec47e37a42b7815c810f766cbe7cd17581491c9996abc5d28995",
+      "view_rotation_ccw_degrees": 90
+    },
+    "SG-T02-05": {
+      "proposed_reading": "9–1, quota 5,60 m",
+      "source_bounds_px": [
+        4400,
+        3300,
+        6700,
+        4800
+      ],
+      "source_crop_pixel_sha256": "8985a93fa9f940a6cf02184ca8a1cec05f95c0e3b0f0c726e3f844bf44145783",
+      "source_id": "TAV-02S",
+      "source_raster_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+      "source_visual_status": "UNMODIFIED_PRIMARY_RASTER_CROP_ROTATED_FOR_VIEWING_NO_ANNOTATIONS",
+      "view_file": "SG-T02-05_source_review.png",
+      "view_file_sha256": "eab302219264f69146f4801a7f9f25f3aad7efa2ffb298ad859c92c99e8ff41b",
+      "view_rotation_ccw_degrees": 90
+    }
+  },
+  "primary_anchor_count": 0,
+  "professional_signoff_collected": false,
+  "program": "CEW-CAL-01",
+  "reproduction_instructions": "Crop exact primary gray 300-dpi raster using bbox [left,top,right,bottom], rotate CCW 90 degrees with nearest-neighbor pixel-preserving rotation; source crop digest = sha256(f\"widthxheight|GRAY|\" + raw L pixels).",
+  "schema": "CEW_CAL01_PROFESSIONAL_AXIS_SOURCE_IMAGE_MANIFEST_v1",
+  "source_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9"
+}
