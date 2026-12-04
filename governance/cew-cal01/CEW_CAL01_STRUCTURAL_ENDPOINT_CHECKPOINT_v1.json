@@ -1,0 +1,80 @@
+{
+  "schema": "CEW_CAL01_STRUCTURAL_ENDPOINT_CHECKPOINT_v1",
+  "program": "CEW-CAL-01",
+  "stage": "SOURCE_GRAPHIC_TICK_BINDING_DIAGNOSTIC_ONLY",
+  "date_local": "2026-12-04",
+  "basis": {
+    "frozen_primary_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+    "primary_source_sha256": {
+      "TAV-01S": "abd6061c305f2e7222f04659f519d7ee73ed0759b815ac994ff66215f060fec8",
+      "TAV-02S": "cd03839589e60ee46b3fd398d6a9fabca1a446859e6693a47d0f83d0e930520f"
+    },
+    "qualified_discovery_head_sha": "02c637e401229d3e4b6cad5cdfd369e026f6aeef",
+    "qualified_artifact_id": 13126665323,
+    "qualified_artifact_digest": "sha256:cec2e4fee5eebbbfec1ab70f4b53735e6b10f27983b2a9ff8b84808d14a9d27f",
+    "verified_review_receipts": [
+      "SG-T01-01",
+      "SG-T01-02",
+      "SG-T02-01",
+      "SG-T02-02",
+      "SG-T02-03",
+      "SG-T02-04",
+      "SG-T02-05"
+    ],
+    "source_raster_pixel_sha256": {
+      "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+    }
+  },
+  "source_replay": {
+    "report_path": "governance/cew-cal01/CEW_CAL01_STRUCTURAL_ENDPOINT_SOURCE_REPLAY_v1.json",
+    "report_digest": "sha256:8fae12c62176a254d60418558bab9194902512e14665bddfd0af7f015df43d51",
+    "replay_source": "FROZEN_PRIMARY_RASTER_ARTIFACT_AND_HUMAN_REVIEW_TRANSCRIPT_REPRODUCTION",
+    "replay_exactness_note": "Original raster pixel SHA verified; human-reviewed values in local replay fixture were transcribed from the seven GitHub receipts, which were separately retrieved and verified from the current branch.",
+    "reviewed_graphic_locations": 7,
+    "documented_linear_dimensions": 6,
+    "documented_section_dimensions": 1,
+    "observed_source_tick_pairs": 5,
+    "old_geometry_binding_mismatches": 2,
+    "non_grid_linear_relations": 1,
+    "section_excluded": 1,
+    "unbound_linear_relations": 1
+  },
+  "geometry_observation": {
+    "tav02_chain_dimension_ids": [
+      "SG-T02-02",
+      "SG-T02-01"
+    ],
+    "shared_graphic_tick_px": [
+      486,
+      7806
+    ],
+    "pixel_ratio_spread": 0.013933,
+    "pixel_ratio_status": "SOURCE_PIXEL_RATIO_CONSISTENT_DIAGNOSTIC_ONLY",
+    "pixel_ratio_authority": "DIAGNOSTIC_ONLY_NO_METRIC_FIT",
+    "source_observation": "The visible continuous external chain spans 6.25 m and 4.95 m separated by a common perpendicular tick; the historic Hough endpoints for these candidates lie on an adjacent structural line.",
+    "other_dimensions": "Source tick pairs also observed for TAV-01S 4.05 m and 2.00 m and TAV-02S 5.60 m; source-grid object identities and metric anchors not established.",
+    "unreviewed_contiguous_segment": "A neighboring handwritten 4.05 is visible in TAV-02S, but has no human classification receipt for this source and is not included in the documented relation network."
+  },
+  "blocked": {
+    "unidentified_structural_objects": 5,
+    "unbound_balcony_endpoints": 1,
+    "beam_section_unit_not_explicitly_confirmed": true,
+    "grid_axis_endpoints_verified": false,
+    "cross_sheet_geometric_equivalence": false,
+    "canonical_geometry_authorized": false,
+    "primary_anchor_count": 0,
+    "metric_calibration_authorized": false,
+    "canonical_write_authorized": false,
+    "m0g_authorized": false,
+    "engineering_authority_effect": "NONE"
+  },
+  "local_verification": {
+    "unittest_full": "7/7 PASS on local frozen raster replay; no external CI manually launched",
+    "unittest_contract_without_site_packages": "4 PASS / 3 SKIP; pure checks do not import OpenCV/numpy",
+    "red_green": "RED missing module before implementation, GREEN after source tick binding module",
+    "code_sha256": "4a3311ce4231fb2742ffd79747f14bf0c70ccb8500a8c51e9f9c72c44280275c",
+    "test_sha256": "521d54202225e21c68c7b40b6c3e49ca1c5a142663b268477b0bc3ffa04a88d1"
+  },
+  "next_priority": "HUMAN_SOURCE_OBJECT_AND_COLUMN_AXIS_ENDPOINT_IDENTIFICATION_THEN_CHAIN_CLOSURE_HOLDOUT; NO AUTOMATIC PROMOTION"
+}
