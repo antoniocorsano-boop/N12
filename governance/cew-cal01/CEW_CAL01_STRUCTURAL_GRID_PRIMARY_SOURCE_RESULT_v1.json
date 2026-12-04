@@ -152,7 +152,24 @@
           "eligible_for_metric_calibration": false,
           "primary_anchor_authorized": false,
           "review_receipt": "governance/cew-cal01/CEW_CAL01_PRIMARY_VISUAL_CLASSIFICATION_SG_T01_01_v1.json",
-          "note": "Human visual review corrects machine OCR 4.90 to documented value 4.05 m. The relation is validated, but it is not an absolute calibration anchor."
+          "note": "Human visual review corrects machine OCR 4.90 to documented value 4.05 m. The relation is validated, but it is not an absolute calibration anchor.",
+          "human_interaxis_semantics": "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING",
+          "human_semantic_confirmation": "CONFIRMED",
+          "source_tick_pair_px": [
+            [
+              1024,
+              5726
+            ],
+            [
+              1024,
+              6686
+            ]
+          ],
+          "column_axis_id_a": null,
+          "column_axis_id_b": null,
+          "source_column_axis_identity_state": "PENDING_PRIMARY_DRAWING_LABEL_BINDING",
+          "eligible_for_structural_grid_spacing": false,
+          "semantic_confirmation_receipt": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json"
         },
         {
           "review_group_id": "SG-T01-02",
@@ -188,7 +205,24 @@
           "eligible_for_metric_calibration": false,
           "primary_anchor_authorized": false,
           "review_receipt": "governance/cew-cal01/CEW_CAL01_PRIMARY_VISUAL_CLASSIFICATION_SG_T01_02_v1.json",
-          "note": "Human visual review confirms machine OCR 2.00 m as the documented linear dimension. The relation is validated, but it is not an absolute calibration anchor."
+          "note": "Human visual review confirms machine OCR 2.00 m as the documented linear dimension. The relation is validated, but it is not an absolute calibration anchor.",
+          "human_interaxis_semantics": "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING",
+          "human_semantic_confirmation": "CONFIRMED",
+          "source_tick_pair_px": [
+            [
+              6346,
+              11837
+            ],
+            [
+              6875,
+              11837
+            ]
+          ],
+          "column_axis_id_a": null,
+          "column_axis_id_b": null,
+          "source_column_axis_identity_state": "PENDING_PRIMARY_DRAWING_LABEL_BINDING",
+          "eligible_for_structural_grid_spacing": false,
+          "semantic_confirmation_receipt": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json"
         }
       ],
       "assessment": "Both recovered TAV-01S source-bound candidates are now human-validated: SG-T01-01 = 4.05 m after correcting OCR 4.90, and SG-T01-02 = 2.00 m confirming OCR. Both enter the documented metric relation network; neither authorizes an absolute calibration anchor."
@@ -244,7 +278,23 @@
           "eligible_for_metric_calibration": false,
           "primary_anchor_authorized": false,
           "review_receipt": "governance/cew-cal01/CEW_CAL01_PRIMARY_VISUAL_CLASSIFICATION_SG_T02_01_v1.json",
-          "ocr_diagnostic": "REVERSED_OCR_ORIENTATION_OBSERVED"
+          "ocr_diagnostic": "REVERSED_OCR_ORIENTATION_OBSERVED",
+          "human_interaxis_semantics": "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING",
+          "human_semantic_confirmation": "CONFIRMED",
+          "source_tick_pair_px": [
+            [
+              486,
+              7806
+            ],
+            [
+              486,
+              8976
+            ]
+          ],
+          "column_axis_id_a": null,
+          "column_axis_id_b": null,
+          "source_column_axis_identity_state": "PENDING_PRIMARY_DRAWING_LABEL_BINDING",
+          "semantic_confirmation_receipt": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json"
         },
         {
           "review_group_id": "SG-T02-02",
@@ -272,7 +322,23 @@
           "eligible_for_metric_calibration": false,
           "primary_anchor_authorized": false,
           "review_receipt": "governance/cew-cal01/CEW_CAL01_PRIMARY_VISUAL_CLASSIFICATION_SG_T02_02_v1.json",
-          "ocr_diagnostic": "SAME_ORIENTATION_PREPROCESSING_AMBIGUITY"
+          "ocr_diagnostic": "SAME_ORIENTATION_PREPROCESSING_AMBIGUITY",
+          "human_interaxis_semantics": "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING",
+          "human_semantic_confirmation": "CONFIRMED",
+          "source_tick_pair_px": [
+            [
+              486,
+              6308
+            ],
+            [
+              486,
+              7806
+            ]
+          ],
+          "column_axis_id_a": null,
+          "column_axis_id_b": null,
+          "source_column_axis_identity_state": "PENDING_PRIMARY_DRAWING_LABEL_BINDING",
+          "semantic_confirmation_receipt": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json"
         },
         {
           "review_group_id": "SG-T02-03",
@@ -369,7 +435,23 @@
           "eligible_for_structural_grid_spacing": false,
           "eligible_for_metric_calibration": false,
           "primary_anchor_authorized": false,
-          "review_receipt": "governance/cew-cal01/CEW_CAL01_PRIMARY_VISUAL_CLASSIFICATION_SG_T02_05_v1.json"
+          "review_receipt": "governance/cew-cal01/CEW_CAL01_PRIMARY_VISUAL_CLASSIFICATION_SG_T02_05_v1.json",
+          "human_interaxis_semantics": "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING",
+          "human_semantic_confirmation": "CONFIRMED",
+          "source_tick_pair_px": [
+            [
+              4828,
+              3946
+            ],
+            [
+              6150,
+              3946
+            ]
+          ],
+          "column_axis_id_a": null,
+          "column_axis_id_b": null,
+          "source_column_axis_identity_state": "PENDING_PRIMARY_DRAWING_LABEL_BINDING",
+          "semantic_confirmation_receipt": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json"
         }
       ],
       "assessment": "All five TAV-02S graphic locations have undergone primary human review: 4.95 m and 6.25 m documented linear dimensions, 1.50 m balcony projection, 70 emergent-beam section height (unit provisionally interpreted, not fit-eligible), and 5.60 m documented linear dimension. Seven machine candidates represent five distinct graphic locations. OCR alternatives were reconciled without promoting any calibration anchors. Structural endpoints and canonical engineering authority remain closed."
@@ -406,10 +488,13 @@
     "review_status": "SOURCE_GRAPHIC_LOCATION_REVIEW_COMPLETE",
     "all_receipts_present": true,
     "review_closeout_date_local": "2026-12-04",
-    "next_governed_step": "QUALIFY_DOCUMENTED_RELATIONS_AND_SOURCE_ENDPOINT_BINDINGS_BEFORE_PRIMARY_ANCHOR_SELECTION",
+    "next_governed_step": "HUMAN_BIND_NUMBERED_COLUMN_AXES_TO_OBSERVED_TICKS_BEFORE_ANY_METRIC_FIT",
     "section_measure_excluded_from_calibration_count": 1,
     "balcony_projection_relation_count": 1,
-    "structural_grid_spacing_promoted_count": 0
+    "structural_grid_spacing_promoted_count": 0,
+    "column_interaxis_semantics_confirmed_count": 5,
+    "column_interaxis_semantics_receipt": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json",
+    "column_axis_id_binding_pending_count": 5
   },
   "authority": {
     "structural_identity_authorized": false,

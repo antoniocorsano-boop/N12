@@ -1,7 +1,7 @@
 {
   "schema": "CEW_CAL01_STRUCTURAL_ENDPOINT_CHECKPOINT_v1",
   "program": "CEW-CAL-01",
-  "stage": "SOURCE_GRAPHIC_TICK_BINDING_DIAGNOSTIC_ONLY",
+  "stage": "SOURCE_GRAPHIC_TICK_BINDING_AND_HUMAN_INTERAXIS_SEMANTICS",
   "date_local": "2026-12-04",
   "basis": {
     "frozen_primary_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
@@ -54,7 +54,8 @@
     "pixel_ratio_authority": "DIAGNOSTIC_ONLY_NO_METRIC_FIT",
     "source_observation": "The visible continuous external chain spans 6.25 m and 4.95 m separated by a common perpendicular tick; the historic Hough endpoints for these candidates lie on an adjacent structural line.",
     "other_dimensions": "Source tick pairs also observed for TAV-01S 4.05 m and 2.00 m and TAV-02S 5.60 m; source-grid object identities and metric anchors not established.",
-    "unreviewed_contiguous_segment": "A neighboring handwritten 4.05 is visible in TAV-02S, but has no human classification receipt for this source and is not included in the documented relation network."
+    "unreviewed_contiguous_segment": "A neighboring handwritten 4.05 is visible in TAV-02S, but has no human classification receipt for this source and is not included in the documented relation network.",
+    "tav02_chain_interpretation": "Two consecutive column interaxes share one source-graphic axis tick, per human expert; exact column numbers remain unassigned."
   },
   "blocked": {
     "unidentified_structural_objects": 5,
@@ -67,7 +68,9 @@
     "metric_calibration_authorized": false,
     "canonical_write_authorized": false,
     "m0g_authorized": false,
-    "engineering_authority_effect": "NONE"
+    "engineering_authority_effect": "NONE",
+    "interaxis_semantic_classification_pending": false,
+    "column_axis_id_assignment_pending": true
   },
   "local_verification": {
     "unittest_full": "7/7 PASS on local frozen raster replay; no external CI manually launched",
@@ -76,5 +79,28 @@
     "code_sha256": "4a3311ce4231fb2742ffd79747f14bf0c70ccb8500a8c51e9f9c72c44280275c",
     "test_sha256": "521d54202225e21c68c7b40b6c3e49ca1c5a142663b268477b0bc3ffa04a88d1"
   },
-  "next_priority": "HUMAN_SOURCE_OBJECT_AND_COLUMN_AXIS_ENDPOINT_IDENTIFICATION_THEN_CHAIN_CLOSURE_HOLDOUT; NO AUTOMATIC PROMOTION"
+  "next_priority": "VERIFY_NUMBERED_COLUMN_AXIS_IDENTITIES_AT_EACH_TICK_IN_FROZEN_TAV01S_TAV02S_THEN_CHAIN_CLOSURE_HOLDOUT",
+  "semantic_confirmation": {
+    "human_receipt_path": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json",
+    "reviewed_relation_count": 5,
+    "confirmed_semantic_class": "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING",
+    "relation_ids": [
+      "SG-T01-01",
+      "SG-T01-02",
+      "SG-T02-01",
+      "SG-T02-02",
+      "SG-T02-05"
+    ],
+    "tav02_consecutive_interaxes": [
+      "SG-T02-02",
+      "SG-T02-01"
+    ],
+    "shared_graphic_tick_px": [
+      486,
+      7806
+    ],
+    "specific_column_axis_ids_confirmed": 0,
+    "source_object_identity_status": "PENDING_SOURCE_DRAWING_LABEL_BINDING",
+    "authority_effect": "SEMANTIC_ONLY_NO_METRIC_FIT"
+  }
 }
