@@ -85,7 +85,7 @@
     "code_sha256": "4a3311ce4231fb2742ffd79747f14bf0c70ccb8500a8c51e9f9c72c44280275c",
     "test_sha256": "521d54202225e21c68c7b40b6c3e49ca1c5a142663b268477b0bc3ffa04a88d1"
   },
-  "next_priority": "SOURCE_BASED_LONG_RANGE_AXIS_ORIENTATION_WITH_SPATIALLY_SEPARATED_WITNESSES_FOR_18_19_AND_8_4; CONTINUE_PROFESSIONAL_DOCUMENTAL_REVIEW; NO_METRIC_FIT",
+  "next_priority": "SOURCE_INDEPENDENT_MULTISTROKE_DIRECTION_ON_TAV01_8_4_AND_ADDITIONAL_REMOTE_STROKES_IF_AVAILABLE; QUALIFY_SOURCE_STROKE_IDENTITY; NO_METRIC_FIT",
   "semantic_confirmation": {
     "human_receipt_path": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json",
     "reviewed_relation_count": 5,
@@ -365,5 +365,47 @@
     "canonical_geometry_authorized": false,
     "package_sha256": "a5a8e2aaa5c642a4a39404b5cc4b82afc49ac0332ae6c84897e20b513936cc1b",
     "library_path": "/Civil Existing Workflow/CEW-CROSS-03"
+  },
+  "crossing_engine_v4": {
+    "tool_id": "cew.cross.multistroke-axis-direction",
+    "stage": "INDEPENDENT_REMOTE_STROKE_DIRECTION",
+    "source_module": "experiments/cew_cal01/multi_stroke_axis.py",
+    "workflow_router": "experiments/cew_cal01/workflow_router.py",
+    "tool_card_path": "governance/cew-cal01/CEW_CROSS04_TOOL_CARD_v1.json",
+    "result_path": "governance/cew-cal01/CEW_CROSS04_REMOTE_STROKE_RESULT_v1.json",
+    "qualification_path": "governance/cew-cal01/CEW_CROSS04_QUALIFICATION_v1.json",
+    "original_source_sha256": {
+      "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+    },
+    "source_remote_stroke_counts": {
+      "T01_P18": 3,
+      "T01_P19": 4
+    },
+    "source_only_regression": "UNMODIFIED_SOURCE_STROKE_PIXELS_NOT_DIMENSION_TICKS",
+    "observations": [
+      {
+        "pillar": 18,
+        "independent_strokes": 3,
+        "residual_px": 12.0651,
+        "leave_one_out_spread_px": 8.535
+      },
+      {
+        "pillar": 19,
+        "independent_strokes": 4,
+        "residual_px": 3.4221,
+        "leave_one_out_spread_px": 8.9182
+      }
+    ],
+    "long_projection_precision_status": "HOLD; T01_P18 source-stroke direction projected tick discrepancy 12.0651px > former 10px gate",
+    "professional_visual_confirmation_preserved": true,
+    "professional_engineering_signoff_collected": false,
+    "local_test_count": 55,
+    "local_tests": "55/55 PASS with original frozen raster; portable unit checks supported without source dependent tests",
+    "primary_anchor_count": 0,
+    "metric_calibration_authorized": false,
+    "canonical_geometry_authorized": false,
+    "package_file_manifest_sha": "c3bb72138fdf6c740be4711dea7bfd5a377bab4f295e2e59c7ba0d9b3751474f",
+    "library_path": "/Civil Existing Workflow/CEW-CROSS-04"
   }
 }

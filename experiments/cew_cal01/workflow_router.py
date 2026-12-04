@@ -13,6 +13,24 @@ from experiments.cew_cal01.crossing_engine import cross_axes_and_chains,select_s
 def route(request:dict)->dict:
     stage=request.get('stage')
     if not isinstance(stage,str):raise ValueError('STAGE_REQUIRED')
+    if stage=='INDEPENDENT_REMOTE_STROKE_DIRECTION':
+        replay=request.get('source_replay')
+        root=request.get('source_root')
+        if replay is None or root is None:
+            return {'status':'EVIDENCE_REQUIRED',
+                    'tool_id':'cew.cross.multistroke-axis-direction',
+                    'mandatory_evidence':['frozen_300dpi_source_rasters','qualified_source_replay'],
+                    'metric_calibration_authorized':False}
+        if not isinstance(replay,dict) or not isinstance(root,str):
+            raise ValueError('REMOTE_STROKE_SOURCE_EVIDENCE_INVALID')
+        import cv2
+        from experiments.cew_cal01.multi_stroke_axis import (
+            read_separated_strokes, assess_multistroke_projections,
+        )
+        image=cv2.imread(str(Path(root)/'TAV-01S-primary-300dpi.png'),cv2.IMREAD_GRAYSCALE)
+        candidates={key:read_separated_strokes(image,pillar=key)
+                    for key in ('T01_P18','T01_P19')}
+        return assess_multistroke_projections(replay,candidates)
     if stage=='DIRECTION_SENSITIVITY_QUALIFICATION':
         evidence=request.get('source_replay')
         if evidence is None:

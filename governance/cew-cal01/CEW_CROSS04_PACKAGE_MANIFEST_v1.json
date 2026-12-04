@@ -1,0 +1,131 @@
+{
+  "schema": "CEW_CROSS04_PACKAGE_MANIFEST_v1",
+  "file_count": 25,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3c53d98c98ceb061f3226d8a430b82ddeb70c4c3e31dae02b0d665546b3bdb60",
+      "bytes": 913
+    },
+    {
+      "path": "evidence/TAV01_405_spatially_separated_strokes.png",
+      "sha256": "d63a3b1fd6d16efd798723e80c3aa416a43eb59de211edcfedf9c4f5730460ee",
+      "bytes": 323162
+    },
+    {
+      "path": "experiments/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "experiments/cew_cal01/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "experiments/cew_cal01/crossing_engine.py",
+      "sha256": "176690d8ca870063c4279dffff8b6b3f345ee19e8394782be95f3b65e3d3aa34",
+      "bytes": 12499
+    },
+    {
+      "path": "experiments/cew_cal01/direction_sensitivity.py",
+      "sha256": "38c0ba1724f925423604d5a753c62307e58af9cf46626d0535db09c665e45215",
+      "bytes": 8896
+    },
+    {
+      "path": "experiments/cew_cal01/multi_stroke_axis.py",
+      "sha256": "517776ecbbc7ef99f08c8863a50960a55757f23de6d72873ae8f2eed4f37628c",
+      "bytes": 6771
+    },
+    {
+      "path": "experiments/cew_cal01/source_axis_bridge.py",
+      "sha256": "ac2b5c2189facc2169d7a3d2c7d251e5caa435fac2d6d6a8deb0f56e69caad87",
+      "bytes": 7112
+    },
+    {
+      "path": "experiments/cew_cal01/source_axis_witness.py",
+      "sha256": "e59ffa97cc33db48d1815e683c191a278fabd18f25ef41fd0b202c3aee167228",
+      "bytes": 5531
+    },
+    {
+      "path": "experiments/cew_cal01/workflow_router.py",
+      "sha256": "a3a94135ea6e2473c74d415d76fafa02185eb1e96264b48b419730f1de5d30bf",
+      "bytes": 4584
+    },
+    {
+      "path": "governance/cew-cal01/CEW_CROSS01_INPUT_v1.json",
+      "sha256": "5e7388f0d22ac6aa1a0f241af8ffed357a122b406ce7234965ebc47f40d99b89",
+      "bytes": 4266
+    },
+    {
+      "path": "governance/cew-cal01/CEW_CROSS02_REPLAY_v1.json",
+      "sha256": "181edfbb4e6436619501f85532c061a58e4542c1fcc6fcf487d0a69cfe75e4ba",
+      "bytes": 20371
+    },
+    {
+      "path": "governance/cew-cal01/CEW_CROSS03_DIRECTION_SENSITIVITY_v1.json",
+      "sha256": "4830423df0a8cf3e34d7bcc192fb6a55ed3ee86117b37241db8d886df66b1071",
+      "bytes": 9221
+    },
+    {
+      "path": "governance/cew-cal01/CEW_CROSS03_HUMAN_VISUAL_FEEDBACK_v1.json",
+      "sha256": "4ff8a4dfe6b840e5b2e02c8fcbb6152ed6f75034aae4b0f028a20098ee43acb0",
+      "bytes": 1851
+    },
+    {
+      "path": "governance/cew-cal01/CEW_CROSS03_QUALIFICATION_v1.json",
+      "sha256": "5fc327dec933dba34911e543e2f4e5b03aee100070d3d843e47b3dd80dc4d389",
+      "bytes": 2106
+    },
+    {
+      "path": "governance/cew-cal01/CEW_CROSS03_TOOL_CARD_v1.json",
+      "sha256": "fd5ee44c0b536068e17ca911ed3a90cccaae164f7e8eb507ff8e34fa90a7f34b",
+      "bytes": 1078
+    },
+    {
+      "path": "governance/cew-cal01/CEW_CROSS04_QUALIFICATION_v1.json",
+      "sha256": "3298792bec5f51a65f9496c4e6d1c038b31f1e53ce8b1049ae42497ababeb7c3",
+      "bytes": 1036
+    },
+    {
+      "path": "governance/cew-cal01/CEW_CROSS04_REMOTE_STROKE_RESULT_v1.json",
+      "sha256": "81fa939bbb534661f64a2e403e8beb03d7ec09361afe21f80b25bd4def848144",
+      "bytes": 5074
+    },
+    {
+      "path": "governance/cew-cal01/CEW_CROSS04_TOOL_CARD_v1.json",
+      "sha256": "9111f2e41904d3249c9e2b5a2b03a60333e2d2566c59975364bdb26d29271405",
+      "bytes": 1009
+    },
+    {
+      "path": "tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "tests/cew_cal01/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "tests/cew_cal01/test_crossing_engine.py",
+      "sha256": "4857f04917fb0283c2fec320f8b52f8bbfa337b64d69ad035f22b996dbd61dd0",
+      "bytes": 6694
+    },
+    {
+      "path": "tests/cew_cal01/test_direction_sensitivity.py",
+      "sha256": "9180b7bb29234ad032a196584ae43c8a2d8817e1fd93578286fd159639398f32",
+      "bytes": 5466
+    },
+    {
+      "path": "tests/cew_cal01/test_multistroke_axis.py",
+      "sha256": "5cc9ee892a04ae7a36f8bf687c32c37a163dbed5e81a86dd1cd4582a586ac8d5",
+      "bytes": 3204
+    },
+    {
+      "path": "tests/cew_cal01/test_source_axis_bridge.py",
+      "sha256": "042c947f031c3bdad3c99387fc01f90f075d5db78f5a1f48ccac7f186b596773",
+      "bytes": 7099
+    }
+  ]
+}
