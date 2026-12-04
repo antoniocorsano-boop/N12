@@ -1,0 +1,170 @@
+{
+  "schema": "CEW_CAL01_DOCUMENTED_AXIS_RECONCILIATION_v2",
+  "primary_anchor_count": 0,
+  "cross_sheet_equivalence_authorized": false,
+  "independent_professional_engineering_signoff": false,
+  "authority": {
+    "metric_calibration_authorized": false,
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "m0g_authorized": false
+  },
+  "interaxes": [
+    {
+      "review_id": "SG-T01-01",
+      "source_id": "TAV-01S",
+      "column_axis_numbers_in_tick_order": [
+        18,
+        19
+      ],
+      "value_m": 4.05,
+      "source_tick_pair_px": [
+        [
+          1024,
+          5726
+        ],
+        [
+          1024,
+          6686
+        ]
+      ],
+      "primary_anchor_authorized": false,
+      "eligible_for_metric_calibration": false
+    },
+    {
+      "review_id": "SG-T01-02",
+      "source_id": "TAV-01S",
+      "column_axis_numbers_in_tick_order": [
+        8,
+        4
+      ],
+      "value_m": 2.0,
+      "source_tick_pair_px": [
+        [
+          6346,
+          11837
+        ],
+        [
+          6875,
+          11837
+        ]
+      ],
+      "primary_anchor_authorized": false,
+      "eligible_for_metric_calibration": false
+    },
+    {
+      "review_id": "SG-T02-01",
+      "source_id": "TAV-02S",
+      "column_axis_numbers_in_tick_order": [
+        32,
+        33
+      ],
+      "value_m": 4.95,
+      "source_tick_pair_px": [
+        [
+          486,
+          7806
+        ],
+        [
+          486,
+          8976
+        ]
+      ],
+      "primary_anchor_authorized": false,
+      "eligible_for_metric_calibration": false
+    },
+    {
+      "review_id": "SG-T02-02",
+      "source_id": "TAV-02S",
+      "column_axis_numbers_in_tick_order": [
+        31,
+        32
+      ],
+      "value_m": 6.25,
+      "source_tick_pair_px": [
+        [
+          486,
+          6308
+        ],
+        [
+          486,
+          7806
+        ]
+      ],
+      "primary_anchor_authorized": false,
+      "eligible_for_metric_calibration": false
+    },
+    {
+      "review_id": "SG-T02-05",
+      "source_id": "TAV-02S",
+      "column_axis_numbers_in_tick_order": [
+        9,
+        1
+      ],
+      "value_m": 5.6,
+      "source_tick_pair_px": [
+        [
+          4828,
+          3946
+        ],
+        [
+          6150,
+          3946
+        ]
+      ],
+      "primary_anchor_authorized": false,
+      "eligible_for_metric_calibration": false
+    }
+  ],
+  "documented_column_networks": {
+    "TAV-01S": {
+      "edges": [
+        {
+          "review_id": "SG-T01-01",
+          "between_column_axes": [
+            18,
+            19
+          ],
+          "value_m": 4.05
+        },
+        {
+          "review_id": "SG-T01-02",
+          "between_column_axes": [
+            8,
+            4
+          ],
+          "value_m": 2.0
+        }
+      ]
+    },
+    "TAV-02S": {
+      "edges": [
+        {
+          "review_id": "SG-T02-01",
+          "between_column_axes": [
+            32,
+            33
+          ],
+          "value_m": 4.95
+        },
+        {
+          "review_id": "SG-T02-02",
+          "between_column_axes": [
+            31,
+            32
+          ],
+          "value_m": 6.25
+        },
+        {
+          "review_id": "SG-T02-05",
+          "between_column_axes": [
+            9,
+            1
+          ],
+          "value_m": 5.6
+        }
+      ]
+    }
+  },
+  "reconciliation_digest": "sha256:b0d2105ee31723d3b603b74f5458509de4a663561380deb002fc4e53f61494d0"
+}

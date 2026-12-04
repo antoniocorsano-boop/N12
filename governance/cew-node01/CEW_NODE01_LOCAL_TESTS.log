@@ -1,0 +1,17 @@
+test_determinism (test_documentary_graph.DocumentaryGraphTests.test_determinism) ... ok
+test_duplicate_edge_rejected (test_documentary_graph.DocumentaryGraphTests.test_duplicate_edge_rejected) ... ok
+test_fabricated_pillar_rejected (test_documentary_graph.DocumentaryGraphTests.test_fabricated_pillar_rejected) ... ok
+test_graph_node_and_edge_count (test_documentary_graph.DocumentaryGraphTests.test_graph_node_and_edge_count) ... ok
+test_no_fabricated_coordinates (test_documentary_graph.DocumentaryGraphTests.test_no_fabricated_coordinates) ... ok
+test_no_merging_across_sheets (test_documentary_graph.DocumentaryGraphTests.test_no_merging_across_sheets) ... ok
+test_pillar32_has_two_real_edges (test_documentary_graph.DocumentaryGraphTests.test_pillar32_has_two_real_edges) ... ok
+test_reject_auto_anchor (test_documentary_graph.DocumentaryGraphTests.test_reject_auto_anchor) ... ok
+test_reject_auto_cross_sheet (test_documentary_graph.DocumentaryGraphTests.test_reject_auto_cross_sheet) ... ok
+test_reject_nonfinite_distance (test_documentary_graph.DocumentaryGraphTests.test_reject_nonfinite_distance) ... ok
+test_reject_source_network_conflict (test_documentary_graph.DocumentaryGraphTests.test_reject_source_network_conflict) ... ok
+test_reject_source_schema_change (test_documentary_graph.DocumentaryGraphTests.test_reject_source_schema_change) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK

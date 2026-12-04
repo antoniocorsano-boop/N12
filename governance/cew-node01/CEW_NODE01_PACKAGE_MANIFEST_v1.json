@@ -1,0 +1,40 @@
+{
+  "schema": "CEW_NODE01_OFFLINE_MANIFEST_v1",
+  "files": [
+    {
+      "path": "docs/cew-node01/ENGINEERING_EXECUTION_MATRIX.md",
+      "size": 4759,
+      "sha256": "ef66fe5adcec39e535056c0a19f68828d65fda49091963724c293cf907b8b610"
+    },
+    {
+      "path": "experiments/cew_node01/documentary_graph.py",
+      "size": 8264,
+      "sha256": "f13152eea9f3081093be344340450b251821908a0a80a7354f7e55258504c0bf"
+    },
+    {
+      "path": "governance/cew-node01/CEW_NODE01_GRAPH_REPLAY_v1.json",
+      "size": 8680,
+      "sha256": "45c241f2d698ec6a33dbf3470b08cb03f0545889f93334a494aaa37a3dad2140"
+    },
+    {
+      "path": "governance/cew-node01/CEW_NODE01_LOCAL_TESTS.log",
+      "size": 1459,
+      "sha256": "492ec3660c292b9e598a2338e77bad24461a1e8f3497e4d82e16366f3fc96769"
+    },
+    {
+      "path": "governance/cew-node01/CEW_NODE01_QUALIFICATION_v1.json",
+      "size": 872,
+      "sha256": "0d88906e48d8278e7fe895339204bf4e86355ccb6d09d5a41d33150ef2c3f9e6"
+    },
+    {
+      "path": "governance/cew-node01/CEW_NODE01_SOURCE_RECONCILIATION_v1.json",
+      "size": 3462,
+      "sha256": "6afa52ec56081d2ac16dd8cc8345ad717a1b2cdfac08fb3117b98be7c23f85fc"
+    },
+    {
+      "path": "tests/cew_node01/test_documentary_graph.py",
+      "size": 3376,
+      "sha256": "2ad82ed2f81c4a301b277385a6a3a3021824e24a5a29c3bc349a07be15512bd5"
+    }
+  ]
+}

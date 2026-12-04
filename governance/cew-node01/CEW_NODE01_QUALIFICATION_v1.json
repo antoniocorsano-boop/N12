@@ -1,0 +1,21 @@
+{
+  "schema": "CEW_NODE01_QUALIFICATION_v1",
+  "source_repo_path": "governance/cew-cal01/CEW_CAL01_DOCUMENTED_AXIS_RECONCILIATION_v2.json",
+  "source_git_blob_sha": "0cc6ca1dc3be4c9a18c692c47dbe96827feb9c52",
+  "result_digest": "sha256:47440f5bba683d166db725e993409b6be50469892e796ebd7d67237bf4a57ef4",
+  "node_count": 9,
+  "edge_count": 5,
+  "component_count": 4,
+  "featured_pillar32_adjacent_edges": [
+    "SG-T02-01",
+    "SG-T02-02"
+  ],
+  "local_tests": "12/12 PASS (isolated new module)",
+  "source_fixture_scope": "QUALIFIED_RECONCILIATION_SUBSET_NOT_CANONICAL_SOURCE",
+  "visual_workbench_implementation": "NOT_IN_THIS_PACKAGE",
+  "primary_anchor_count": 0,
+  "xyz_nodes_qualified": 0,
+  "canonical_geometry_authorized": false,
+  "metric_calibration_authorized": false,
+  "next": "INTEGRATE_ORIGINAL_RECONCILIATION_INPUT_AND_EXISTING_VIEWER_THEN_XY_Z_EVIDENCE"
+}

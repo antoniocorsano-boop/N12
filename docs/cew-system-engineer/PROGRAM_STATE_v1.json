@@ -5,16 +5,16 @@
   "issue": 196,
   "implementation_pr": 187,
   "implementation_head_at_design_capture": "8892c24342a8f033c7cd4f914486d00a38d54b10",
-  "program_status": "P1_SOURCE_AUDIT_PARTIAL_VERIFIED",
+  "program_status": "P1_NODE_DOCUMENTARY_GRAPH_FIRST_VERTICAL_SLICE_PROVEN",
   "execution_rule": "WIP_CODE=1_WITH_TWO_COORDINATED_DESIGN_STREAMS",
   "streams": {
     "technical": {
-      "status": "XYZ01_TAV5_FROZEN_PDF_ONE_PAGE_REVIEWED_17_PENDING",
-      "next": "AUDIT_REMAINING_17_PRIMARY_PDFS_FOR_LEVEL_Z_AND_CROSS_SHEET_IDENTITIES"
+      "status": "NODE01_DOCUMENTARY_GRAPH_ASSEMBLED_PILLAR32_TWO_EDGES_XYZ_BLOCKED",
+      "next": "QUALIFY_INDEPENDENT_XY_AXES_AND_PRIMARY_LEVEL_Z_FOR_PILLAR32"
     },
     "professional": {
       "status": "B0_FIRST_VIEW_BEHAVIOR_SPEC_CAPTURED_NOT_IMPLEMENTED",
-      "next": "REUSE_EXISTING_CEW_VIEWER_FOR_TAV02_PILLAR32_TOUCH_WORKFLOW"
+      "next": "B0_USE_EXISTING_CEW_VIEWER_TO_HIGHLIGHT_PILLAR32_AND_2_EDGES"
     }
   },
   "facts": {
@@ -35,14 +35,23 @@
     "primary_archived_pdf_content_pages_reviewed_for_z": 1,
     "cross_view_same_pillar_identity_confirmed_count": 0,
     "primary_archived_pdf_files_content_inspected": 1,
-    "primary_archived_pdf_files_pending_content_inspection": 17
+    "primary_archived_pdf_files_pending_content_inspection": 17,
+    "documentary_axis_nodes_assembled": 9,
+    "documentary_interaxis_edges_assembled": 5,
+    "documentary_graph_components": 4,
+    "first_featured_pillar_axis_id": "TAV-02S:P32",
+    "first_featured_pillar_edge_ids": [
+      "SG-T02-01",
+      "SG-T02-02"
+    ]
   },
-  "next_unitary_work": "CEW-XYZ-02 MATERIALIZE_FROZEN_PRIMARY_Z_CANDIDATE_PDFS_AND_REVIEW_PAGES_UNTIL_FIRST_DOCUMENTED_Z_DATUM",
+  "next_unitary_work": "CEW-NODE-02 REUSE_EXISTING_VIEWER_FOR_TAV02_PILLAR32_AND_BIND_TWO_SOURCE_EDGES; XYZ INDEPENDENT AXES/Z SOURCE AUDIT",
   "non_goals": [
     "global_affine_fit",
     "automatic_CAD_write",
     "premature_3D_extrusion",
     "structural_safety_signoff",
     "parallel_product_branches"
-  ]
+  ],
+  "technical_architecture_matrix": "docs/cew-node01/ENGINEERING_EXECUTION_MATRIX.md"
 }
