@@ -1,7 +1,7 @@
 {
   "schema": "CEW_CAL01_STRUCTURAL_ENDPOINT_CHECKPOINT_v1",
   "program": "CEW-CAL-01",
-  "stage": "SOURCE_GRAPHIC_TICK_BINDING_AND_HUMAN_INTERAXIS_SEMANTICS",
+  "stage": "SOURCE_GRAPHIC_TICKS_HUMAN_INTERAXIS_SEMANTICS_AND_VISUAL_COLUMN_ID_ASSOCIATION",
   "date_local": "2026-12-04",
   "basis": {
     "frozen_primary_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
@@ -70,7 +70,9 @@
     "m0g_authorized": false,
     "engineering_authority_effect": "NONE",
     "interaxis_semantic_classification_pending": false,
-    "column_axis_id_assignment_pending": true
+    "column_axis_id_assignment_pending": true,
+    "column_axis_visual_reading_partial_count": 1,
+    "numbered_axis_independent_validation_pending": true
   },
   "local_verification": {
     "unittest_full": "7/7 PASS on local frozen raster replay; no external CI manually launched",
@@ -79,7 +81,7 @@
     "code_sha256": "4a3311ce4231fb2742ffd79747f14bf0c70ccb8500a8c51e9f9c72c44280275c",
     "test_sha256": "521d54202225e21c68c7b40b6c3e49ca1c5a142663b268477b0bc3ffa04a88d1"
   },
-  "next_priority": "VERIFY_NUMBERED_COLUMN_AXIS_IDENTITIES_AT_EACH_TICK_IN_FROZEN_TAV01S_TAV02S_THEN_CHAIN_CLOSURE_HOLDOUT",
+  "next_priority": "VERIFY_VISUAL_COLUMN_NUMBER_LABELS_INDEPENDENTLY_AND_RESOLVE_TAV01_2M_OPPOSITE_REFERENCE_BEFORE_PRIMARY_ANCHOR_SELECTION",
   "semantic_confirmation": {
     "human_receipt_path": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json",
     "reviewed_relation_count": 5,
@@ -102,5 +104,56 @@
     "specific_column_axis_ids_confirmed": 0,
     "source_object_identity_status": "PENDING_SOURCE_DRAWING_LABEL_BINDING",
     "authority_effect": "SEMANTIC_ONLY_NO_METRIC_FIT"
+  },
+  "source_column_axis_visual_association": {
+    "receipt": "governance/cew-cal01/CEW_CAL01_COLUMN_AXIS_SOURCE_BINDING_v1.json",
+    "visual_witness": "governance/cew-cal01/CEW_CAL01_COLUMN_AXIS_VISUAL_WITNESSES_v1.json",
+    "replay_digest": "sha256:bd9aa3de38bea837b0638a1cfef2b690188b85a894ed3ebadb6189ddd3da9ea2",
+    "fully_read_pairs": 4,
+    "partially_read_pairs": 1,
+    "unread_pairs": 0,
+    "TAV-02S": {
+      "SG-T02-02": {
+        "pillars": [
+          31,
+          32
+        ],
+        "length_m": 6.25
+      },
+      "SG-T02-01": {
+        "pillars": [
+          32,
+          33
+        ],
+        "length_m": 4.95
+      },
+      "SG-T02-05": {
+        "pillars": [
+          9,
+          1
+        ],
+        "length_m": 5.6
+      }
+    },
+    "TAV-01S": {
+      "SG-T01-01": {
+        "pillars": [
+          18,
+          19
+        ],
+        "length_m": 4.05
+      },
+      "SG-T01-02": {
+        "pillars": [
+          8,
+          null
+        ],
+        "length_m": 2
+      }
+    },
+    "TAV-02S_shared_pillar_32": true,
+    "source_visual_label_reading": "ASSISTANT_PRIMARY_RASTER_INSPECTION",
+    "named_axes_independent_human_validation": false,
+    "engineering_or_calibration_authority": "NONE"
   }
 }
