@@ -1,7 +1,7 @@
 {
   "schema": "CEW_CAL01_STRUCTURAL_ENDPOINT_CHECKPOINT_v1",
   "program": "CEW-CAL-01",
-  "stage": "SOURCE_GRAPHIC_TICK_AND_AXIS_INDEPENDENT_DOCUMENTAL_QUALIFICATION_WITH_EXTERNAL_REFERENCE_HOLD",
+  "stage": "FIVE_SOURCE_CORROBORATED_COLUMN_INTERAXES_AFTER_FULL_SHEET_WING_RECONCILIATION",
   "date_local": "2026-12-04",
   "basis": {
     "frozen_primary_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
@@ -58,7 +58,7 @@
     "tav02_chain_interpretation": "Two consecutive column interaxes share one source-graphic axis tick, per human expert; exact column numbers remain unassigned."
   },
   "blocked": {
-    "unidentified_structural_objects": 1,
+    "unidentified_structural_objects": 0,
     "unbound_balcony_endpoints": 1,
     "beam_section_unit_not_explicitly_confirmed": true,
     "grid_axis_endpoints_verified": false,
@@ -71,11 +71,11 @@
     "engineering_authority_effect": "NONE",
     "interaxis_semantic_classification_pending": false,
     "column_axis_id_assignment_pending": true,
-    "column_axis_visual_reading_partial_count": 1,
+    "column_axis_visual_reading_partial_count": 0,
     "numbered_axis_independent_validation_pending": true,
-    "sg_t01_02_second_reference_unidentified": true,
-    "sg_t01_02_is_not_demonstrated_column_interaxis": true,
-    "pending_professional_identification_of_outboard_reference": true,
+    "sg_t01_02_second_reference_unidentified": false,
+    "sg_t01_02_is_not_demonstrated_column_interaxis": false,
+    "pending_professional_identification_of_outboard_reference": false,
     "independent_professional_axis_number_signoff_pending": true
   },
   "local_verification": {
@@ -85,7 +85,7 @@
     "code_sha256": "4a3311ce4231fb2742ffd79747f14bf0c70ccb8500a8c51e9f9c72c44280275c",
     "test_sha256": "521d54202225e21c68c7b40b6c3e49ca1c5a142663b268477b0bc3ffa04a88d1"
   },
-  "next_priority": "SOURCE_TECHNICAL_IDENTIFICATION_OF_TAV01_2M_OUTBOARD_REFERENCE_AND_PROFESSIONAL_COLUMN_AXIS_NUMBER_SIGNOFF",
+  "next_priority": "SOURCE_LABELS_FIVE_COLUMN_INTERAXES_PROFESSIONAL_SIGNOFF_THEN_CALIBRATION_DECISION",
   "semantic_confirmation": {
     "human_receipt_path": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json",
     "reviewed_relation_count": 5,
@@ -177,6 +177,43 @@
     "canonical_write_authorized": false,
     "primary_anchor_count": 0,
     "local_unit_tests": "23/23 PASS, including original frozen raster and source crop integrity checks",
-    "library_path": "/Civil Existing Workflow/CEW-CAL-01/CEW-AXIS-INDEP-01"
+    "library_path": "/Civil Existing Workflow/CEW-CAL-01/CEW-AXIS-INDEP-01",
+    "superseded_for_SG_T01_02": true,
+    "historical_snapshot_remains_immutable": true
+  },
+  "current_source_axis_reconciliation": {
+    "schema": "CEW_CAL01_DOCUMENTED_AXIS_RECONCILIATION_v2",
+    "reconciliation_receipt": "governance/cew-cal01/CEW_CAL01_DOCUMENTED_AXIS_RECONCILIATION_v2.json",
+    "full_sheet_continuity_receipt": "governance/cew-cal01/CEW_CAL01_TAV01_FULL_SHEET_AXIS_CONTINUITY_v1.json",
+    "manifest": "governance/cew-cal01/CEW_CAL01_TAV01_WING_CONTINUITY_MANIFEST_v1.json",
+    "qualification": "DOCUMENTAL_CORROBORATION_NO_ENGINEERING_SIGNOFF",
+    "source": "TAV-01S",
+    "changed_review_id": "SG-T01-02",
+    "changed_from": "COLUMN_AXIS_8_TO_UNIDENTIFIED_EXTERNAL_REFERENCE_HOLD",
+    "changed_to": "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING_PILLARS_8_AND_4",
+    "source_tick_pair_px": [
+      [
+        6346,
+        11837
+      ],
+      [
+        6875,
+        11837
+      ]
+    ],
+    "source_column_numbers_in_tick_order": [
+      8,
+      4
+    ],
+    "documented_dimension_m": 2,
+    "source_pixel_sha_verified": true,
+    "new_visual_region_pixel_sha_verified_count": 3,
+    "local_regression_tests": "31/31 PASS",
+    "total_documental_column_interaxes": 5,
+    "source_external_reference_pending_count": 0,
+    "professional_engineering_signoff": false,
+    "primary_anchor_count": 0,
+    "metric_calibration_authorized": false,
+    "canonical_geometry_authorized": false
   }
 }

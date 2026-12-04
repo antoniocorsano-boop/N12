@@ -215,8 +215,8 @@
           "primary_anchor_authorized": false,
           "review_receipt": "governance/cew-cal01/CEW_CAL01_PRIMARY_VISUAL_CLASSIFICATION_SG_T01_02_v1.json",
           "note": "Human visual review confirms machine OCR 2.00 m as the documented linear dimension. The relation is validated, but it is not an absolute calibration anchor.",
-          "human_interaxis_semantics": "NOT_DEMONSTRATED_AS_COLUMN_TO_COLUMN_INTERAXIS",
-          "human_semantic_confirmation": "EXCEPTION_BASED_ON_EXTENDED_PRIMARY_SOURCE_VISUAL_REINSPECTION",
+          "human_interaxis_semantics": "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING",
+          "human_semantic_confirmation": "EXPERT_WING_CONTEXT_CONFIRMED_SOURCE_AXIS_4_VISUALLY_READ",
           "source_tick_pair_px": [
             [
               6346,
@@ -229,25 +229,30 @@
           ],
           "column_axis_id_a": null,
           "column_axis_id_b": null,
-          "source_column_axis_identity_state": "PENDING_PRIMARY_DRAWING_LABEL_BINDING",
+          "source_column_axis_identity_state": "SOURCE_VISUAL_BOTH_LABELS_CORROBORATED_PENDING_ENGINEERING_SIGNOFF",
           "eligible_for_structural_grid_spacing": false,
           "semantic_confirmation_receipt": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json",
           "source_visual_column_numbers": [
             8,
-            null
+            4
           ],
-          "source_visual_column_id_status": "SOURCE_VISUAL_PARTIAL_COLUMN_ID",
-          "source_visual_column_id_receipt": "governance/cew-cal01/CEW_CAL01_COLUMN_AXIS_SOURCE_BINDING_v1.json",
+          "source_visual_column_id_status": "FULL_SHEET_SOURCE_WING_COLUMN_8_TO_COLUMN_4_OBSERVED",
+          "source_visual_column_id_receipt": "governance/cew-cal01/CEW_CAL01_TAV01_FULL_SHEET_AXIS_CONTINUITY_v1.json",
           "column_axis_identity_review": "ASSISTANT_SOURCE_RASTER_OBSERVATION_PENDING_INDEPENDENT_QUALIFICATION",
           "previous_human_general_interaxis_assertion": "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING",
-          "source_independent_qualification": "COLUMN_AXIS_8_TO_UNIDENTIFIED_OUTBOARD_REFERENCE_HOLD",
-          "second_reference_type": "OUTBOARD_GRAPHIC_REFERENCE_NOT_IDENTIFIED_AS_COLUMN_AXIS",
-          "second_pillar_number": null,
-          "source_external_reference_status": "TECHNICAL_FUNCTION_PENDING_HUMAN_VALIDATION",
-          "independent_source_review_receipt": "governance/cew-cal01/CEW_CAL01_INDEPENDENT_AXIS_QUALIFICATION_v1.json"
+          "source_independent_qualification": "FULL_SHEET_WING_COLUMN_8_TO_COLUMN_4_CORROBORATED_V2",
+          "second_reference_type": "UPPER_WING_COLUMN_4_AXIS_PROJECTION",
+          "second_pillar_number": 4,
+          "source_external_reference_status": "SUPERSEDED_BY_FULL_SHEET_CONTINUITY_EVIDENCE",
+          "independent_source_review_receipt": "governance/cew-cal01/CEW_CAL01_DOCUMENTED_AXIS_RECONCILIATION_v2.json",
+          "previous_narrow_crop_classification": "COLUMN_AXIS_8_TO_UNIDENTIFIED_OUTBOARD_REFERENCE_HOLD",
+          "previous_narrow_crop_report": "governance/cew-cal01/CEW_CAL01_INDEPENDENT_AXIS_QUALIFICATION_v1.json",
+          "previous_source_visual_column_id_receipt": "governance/cew-cal01/CEW_CAL01_COLUMN_AXIS_SOURCE_BINDING_v1.json",
+          "full_sheet_continuity_receipt": "governance/cew-cal01/CEW_CAL01_TAV01_FULL_SHEET_AXIS_CONTINUITY_v1.json",
+          "full_sheet_reconciliation": "governance/cew-cal01/CEW_CAL01_DOCUMENTED_AXIS_RECONCILIATION_v2.json"
         }
       ],
-      "assessment": "Both recovered TAV-01S source-bound candidates are now human-validated: SG-T01-01 = 4.05 m after correcting OCR 4.90, and SG-T01-02 = 2.00 m confirming OCR. Both enter the documented metric relation network; neither authorizes an absolute calibration anchor."
+      "assessment": "Two validated documented column-axis interaxes (18-19 = 4.05 m; 8-4 = 2.00 m) after full-sheet reinspection tracing the 2m outward tick into the upper wing. Former narrow-crop external-reference interpretation superseded by v2; no engineering or calibration authority."
     },
     {
       "source_id": "TAV-02S",
@@ -537,22 +542,26 @@
     "review_status": "SOURCE_GRAPHIC_LOCATION_REVIEW_COMPLETE",
     "all_receipts_present": true,
     "review_closeout_date_local": "2026-12-04",
-    "next_governed_step": "HUMAN_VALIDATE_TAV01_200_OUTBOARD_REFERENCE_FUNCTION_AND_INDEPENDENT_PROFESSIONAL_COLUMN_NUMBER_SIGNOFF; NO_METRIC_FIT",
+    "next_governed_step": "INDEPENDENT_PROFESSIONAL_COLUMN_NUMBER_SIGNOFF_AND_PRIMARY_METRIC_GATE; NO_AUTOMATIC_CALIBRATION",
     "section_measure_excluded_from_calibration_count": 1,
     "balcony_projection_relation_count": 1,
     "structural_grid_spacing_promoted_count": 0,
-    "column_interaxis_semantics_confirmed_count": 4,
+    "column_interaxis_semantics_confirmed_count": 5,
     "column_interaxis_semantics_receipt": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json",
     "column_axis_id_binding_pending_count": 5,
-    "visual_column_number_pairs_observed_count": 4,
-    "visual_column_number_partial_count": 1,
+    "visual_column_number_pairs_observed_count": 5,
+    "visual_column_number_partial_count": 0,
     "visual_column_number_unmapped_count": 0,
     "visual_column_number_binding_receipt": "governance/cew-cal01/CEW_CAL01_COLUMN_AXIS_SOURCE_BINDING_v1.json",
     "numbered_axes_independent_validation_pending": true,
     "original_general_interaxis_human_statement_preserved": true,
     "original_general_interaxis_candidate_count": 5,
-    "column_interaxis_source_visual_qualified_count": 4,
-    "column_axis_to_external_reference_count": 1
+    "column_interaxis_source_visual_qualified_count": 5,
+    "column_axis_to_external_reference_count": 0,
+    "current_documental_column_interaxis_count": 5,
+    "current_axis_reconciliation_receipt": "governance/cew-cal01/CEW_CAL01_DOCUMENTED_AXIS_RECONCILIATION_v2.json",
+    "full_sheet_context_correction_receipt": "governance/cew-cal01/CEW_CAL01_TAV01_FULL_SHEET_AXIS_CONTINUITY_v1.json",
+    "previous_external_reference_classification_superseded": true
   },
   "authority": {
     "structural_identity_authorized": false,
