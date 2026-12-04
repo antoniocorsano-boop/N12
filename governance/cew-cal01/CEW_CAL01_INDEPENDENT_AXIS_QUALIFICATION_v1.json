@@ -1,0 +1,216 @@
+{
+  "authority": {
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "engineering_authority_authorized": false,
+    "m0g_authorized": false,
+    "metric_calibration_authorized": false
+  },
+  "cross_sheet_relation_count": 0,
+  "documented_other_linear_dimension_count": 1,
+  "excluded_measurements": {
+    "SG-T02-03": "BALCONY_PROJECTION_LENGTH",
+    "SG-T02-04": "BEAM_CROSS_SECTION_HEIGHT"
+  },
+  "linear_dimension_count": 6,
+  "networks": {
+    "TAV-01S": {
+      "edges": [
+        {
+          "between_column_axes": [
+            18,
+            19
+          ],
+          "review_id": "SG-T01-01",
+          "value_m": 4.05
+        }
+      ]
+    },
+    "TAV-02S": {
+      "chain_31_32_33": {
+        "column_axis_numbers": [
+          31,
+          32,
+          33
+        ],
+        "metric_calibration_authorized": false,
+        "shared_graphic_tick_px": [
+          486,
+          7806
+        ],
+        "source_span_px": 2668,
+        "total_dimension_m": 11.2
+      },
+      "edges": [
+        {
+          "between_column_axes": [
+            32,
+            33
+          ],
+          "review_id": "SG-T02-01",
+          "value_m": 4.95
+        },
+        {
+          "between_column_axes": [
+            31,
+            32
+          ],
+          "review_id": "SG-T02-02",
+          "value_m": 6.25
+        },
+        {
+          "between_column_axes": [
+            9,
+            1
+          ],
+          "review_id": "SG-T02-05",
+          "value_m": 5.6
+        }
+      ]
+    }
+  },
+  "pending": [
+    "SG-T01-02_UNIDENTIFIED_OUTBOARD_REFERENCE_KIND",
+    "INDEPENDENT_PROFESSIONAL_SOURCE_AXIS_NUMBER_SIGNOFF",
+    "SOURCE_COORDINATE_CALIBRATION_WITHOUT_HISTORICAL_AFFINE",
+    "CROSS_SHEET_GEOMETRIC_EQUIVALENCE_NOT_YET_PROVEN"
+  ],
+  "primary_anchor_count": 0,
+  "program": "CEW-CAL-01",
+  "qualification": "PARTIAL_PASS_DOCUMENTED_COLUMN_AXIS_PAIRS_ONLY",
+  "qualified_column_interaxis_count": 4,
+  "review_digest": "sha256:8a29855e2746db12b2e9191c80a656a065cf0f1dd699af0077bdfa183fdd2e05",
+  "review_method": "SEPARATE_PRIMARY_RASTER_VISUAL_REINSPECTION_AND_PURE_CONTRACT_REPLAY",
+  "reviewed_location_count": 7,
+  "reviewed_relations": [
+    {
+      "column_axis_numbers": [
+        18,
+        19
+      ],
+      "documented_value_m": 4.05,
+      "eligible_for_metric_calibration": false,
+      "engineering_numbering_signoff": false,
+      "primary_anchor_authorized": false,
+      "qualified_column_interaxis": true,
+      "review_id": "SG-T01-01",
+      "source_id": "TAV-01S",
+      "source_tick_pair_px": [
+        [
+          1024,
+          5726
+        ],
+        [
+          1024,
+          6686
+        ]
+      ],
+      "source_visual_status": "SOURCE_COLUMN_TO_COLUMN_INTERAXIS_CORROBORATED"
+    },
+    {
+      "column_axis_numbers": [
+        8,
+        null
+      ],
+      "documented_value_m": 2.0,
+      "eligible_for_metric_calibration": false,
+      "engineering_numbering_signoff": false,
+      "pending_reference_identity": true,
+      "primary_anchor_authorized": false,
+      "qualified_column_interaxis": false,
+      "review_id": "SG-T01-02",
+      "source_id": "TAV-01S",
+      "source_tick_pair_px": [
+        [
+          6346,
+          11837
+        ],
+        [
+          6875,
+          11837
+        ]
+      ],
+      "source_visual_status": "COLUMN_AXIS_TO_UNIDENTIFIED_EXTERNAL_REFERENCE"
+    },
+    {
+      "column_axis_numbers": [
+        32,
+        33
+      ],
+      "documented_value_m": 4.95,
+      "eligible_for_metric_calibration": false,
+      "engineering_numbering_signoff": false,
+      "primary_anchor_authorized": false,
+      "qualified_column_interaxis": true,
+      "review_id": "SG-T02-01",
+      "source_id": "TAV-02S",
+      "source_tick_pair_px": [
+        [
+          486,
+          7806
+        ],
+        [
+          486,
+          8976
+        ]
+      ],
+      "source_visual_status": "SOURCE_COLUMN_TO_COLUMN_INTERAXIS_CORROBORATED"
+    },
+    {
+      "column_axis_numbers": [
+        31,
+        32
+      ],
+      "documented_value_m": 6.25,
+      "eligible_for_metric_calibration": false,
+      "engineering_numbering_signoff": false,
+      "primary_anchor_authorized": false,
+      "qualified_column_interaxis": true,
+      "review_id": "SG-T02-02",
+      "source_id": "TAV-02S",
+      "source_tick_pair_px": [
+        [
+          486,
+          6308
+        ],
+        [
+          486,
+          7806
+        ]
+      ],
+      "source_visual_status": "SOURCE_COLUMN_TO_COLUMN_INTERAXIS_CORROBORATED"
+    },
+    {
+      "column_axis_numbers": [
+        9,
+        1
+      ],
+      "documented_value_m": 5.6,
+      "eligible_for_metric_calibration": false,
+      "engineering_numbering_signoff": false,
+      "primary_anchor_authorized": false,
+      "qualified_column_interaxis": true,
+      "review_id": "SG-T02-05",
+      "source_id": "TAV-02S",
+      "source_tick_pair_px": [
+        [
+          4828,
+          3946
+        ],
+        [
+          6150,
+          3946
+        ]
+      ],
+      "source_visual_status": "SOURCE_COLUMN_TO_COLUMN_INTERAXIS_CORROBORATED"
+    }
+  ],
+  "schema": "CEW_CAL01_INDEPENDENT_SOURCE_AXIS_QUALIFICATION_v1",
+  "section_measure_count": 1,
+  "source_external_reference_count": 1,
+  "source_raster_pixel_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  },
+  "source_visual_attestation_path": "governance/cew-cal01/CEW_CAL01_INDEPENDENT_AXIS_SOURCE_ATTESTATION_v1.json"
+}
