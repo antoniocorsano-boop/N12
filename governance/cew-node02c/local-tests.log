@@ -1,0 +1,9 @@
+127.0.0.1 - - [04/Dec/2026 17:47:47] "GET /api/drawing/render/TAV-02S?dpi=300 HTTP/1.1" 400 -
+127.0.0.1 - - [04/Dec/2026 17:47:47] "GET /api/source/pdf/TAV-02S HTTP/1.1" 503 -
+127.0.0.1 - - [04/Dec/2026 17:47:47] "GET /api/drawing/render/TAV-02S?dpi=90 HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:47:47] "GET /sources/TAV-02S HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 17:47:47] "GET /drawings/TAV-02S HTTP/1.1" 200 -
+----------------------------------------------------------------------
+Ran 14 tests in 0.705s
+
+OK

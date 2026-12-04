@@ -5,16 +5,16 @@
   "issue": 196,
   "implementation_pr": 187,
   "implementation_head_at_design_capture": "8892c24342a8f033c7cd4f914486d00a38d54b10",
-  "program_status": "P1_NODE02B_LEGACY_VIEWER_ADAPTER_TESTED_HOST_NOT_RECOVERED",
+  "program_status": "P1_NODE02C_HISTORIC_VIEWER_RECOVERED_EXPERIMENTAL_SOURCE_PAGE_REGISTERED",
   "execution_rule": "WIP_CODE=1_WITH_TWO_COORDINATED_DESIGN_STREAMS",
   "streams": {
     "technical": {
-      "status": "NODE01_DOCUMENTARY_GRAPH_REUSED_NODE02B_OVERLAY_TICK_GATE_CLOSED_UNTIL_SOURCE_READY",
-      "next": "QUALIFY_INDEPENDENT_XY_AXES_AND_PRIMARY_LEVEL_Z_FOR_PILLAR32"
+      "status": "NODE01_GRAPH_REUSED_TAV02S_IMMUTABLE_PDF_SHA_VERIFIED_AND_VIEW_TRANSFORM_DECLARED_NO_XYZ",
+      "next": "QUALIFY_INDEPENDENT_XY_AND_LEVEL_Z_AFTER_DOCUMENTARY_VIEWER_ACCEPTANCE"
     },
     "professional": {
-      "status": "NODE02B_HOST_BINDING_ADAPTER_TESTED_ON_LEGACY_DOM_CONTRACT_PRODUCTION_HOLD",
-      "next": "RECOVER_LEGACY_CEW_VIEWER_RUNTIME_AND_VERIFY_TAV02S_PAGE_TRANSFORM_WITH_EXACT_SOURCE"
+      "status": "NODE02C_ORIGINAL_VIEWER_SOURCE_RECOVERED_IN_ISOLATED_RUNTIME_FULL_BROWSER_VALIDATION_PENDING",
+      "next": "EXECUTE_RECOVERED_ORIGINAL_VIEWER_AND_NODE_BRIDGE_E2E_WITH_EXACT_RASTER_ASSET"
     }
   },
   "facts": {
@@ -55,9 +55,16 @@
     ],
     "node02b_real_viewer_runtime_tested": false,
     "node02b_actual_product_integration_verified": false,
-    "node02b_tav02s_page_registered_ready": false
+    "node02b_tav02s_page_registered_ready": false,
+    "node02c_original_viewer_code_recovered": true,
+    "node02c_primary_pdf_sha256_verified": true,
+    "node02c_primary_pdf_pages": 1,
+    "node02c_raster_png_sha256_verified": true,
+    "node02c_transient_view_registration_only": true,
+    "node02c_local_unit_server_tests_pass": 14,
+    "node02c_full_original_host_browser_pass": false
   },
-  "next_unitary_work": "CEW-NODE02C RESTORE_PREVIOUSLY_QUALIFIED_VIEWER_WITHOUT_DUPLICATION_AND_CERTIFY_TAV02S_PAGE_TRANSFORM; RUN_REAL_INTEGRATION",
+  "next_unitary_work": "CEW-NODE02C_REAL_HOST_BROWSER_REPLAY: RUN RECOVERED VERBATIM VIEWER WITH VERIFIED RASTER ZIP AND CHECK 31-32-33; THEN UPDATE SIGNOFF WITHOUT MODEL PROMOTION",
   "non_goals": [
     "global_affine_fit",
     "automatic_CAD_write",
@@ -70,7 +77,8 @@
     "branch": "checkpoint/cew-professional-document-workbench-v1-94f26d3",
     "path": "scripts/cew_drawing_viewer.py",
     "blob_sha": "b9ffd46fdf6a9e57c91d5df9ef1b0b461733feaa",
-    "recovered_into_active_branch": false,
-    "source_pdf_sha256": "cd03839589e60ee46b3fd398d6a9fabca1a446859e6693a47d0f83d0e930520f"
+    "recovered_into_active_branch": true,
+    "source_pdf_sha256": "cd03839589e60ee46b3fd398d6a9fabca1a446859e6693a47d0f83d0e930520f",
+    "recovered_isolated_path": "experiments/cew_node02c/legacy/scripts/cew_drawing_viewer.py"
   }
 }
