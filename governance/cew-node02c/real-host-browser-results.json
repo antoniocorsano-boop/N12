@@ -1,0 +1,27 @@
+{
+  "test": "REAL_LEGACY_BUILD_VIEWER_WITH_VERIFIED_RASTER",
+  "original_source_workspace_used": false,
+  "results": [
+    {
+      "viewport_px": 390,
+      "original_viewer_blob_verified": true,
+      "graph_overlays": 3,
+      "image_input": "VERIFIED_SOURCE_DERIVATIVE_DATA_URI",
+      "original_zoom_and_rotation": "PASS",
+      "pillar_switches": "31\u219233\u219232 PASS",
+      "js_errors": [],
+      "screenshot": "/mnt/data/cew_node02c/CEW_NODE02C_REAL_HOST_390px.png"
+    },
+    {
+      "viewport_px": 1200,
+      "original_viewer_blob_verified": true,
+      "graph_overlays": 3,
+      "image_input": "VERIFIED_SOURCE_DERIVATIVE_DATA_URI",
+      "original_zoom_and_rotation": "PASS",
+      "pillar_switches": "31\u219233\u219232 PASS",
+      "js_errors": [],
+      "screenshot": "/mnt/data/cew_node02c/CEW_NODE02C_REAL_HOST_1200px.png"
+    }
+  ],
+  "product_deploy_verified": false
+}

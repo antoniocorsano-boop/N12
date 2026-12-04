@@ -23,3 +23,18 @@ L'eventuale `CEW_TAV02S_PDF` deve puntare al PDF **originale**; integrità verif
 1. Test locali del sottosistema e del vincolo sulle fonti ≠ prova end-to-end con l'intero visualizzatore storico: l'integrazione reale deve chiamare il codice originale recuperato, oltre a passare il relativo collaudo nel navigatore.
 2. Nessuna coordinata globale XYZ; nessuna promozione metrica e nessuna autorizzazione M0-G.
 3. I registri storici sono ripristinati **come copia isolata**. La Page transitoria TAV-02S non viene scritta nel registro canonico storico.
+
+## Collaudo del visualizzatore originale (integrazione grafica)
+
+- Il file `cew_drawing_viewer.py` **originale** è stato ricostruito localmente e controllato con Git blob SHA-1 `b9ffd46fdf6a9e57c91d5df9ef1b0b461733feaa`: corrispondenza esatta dei byte.
+- Eseguita la funzione **originale** `build_viewer('TAV-02S')` con un adattatore in sola lettura e un **fixture locale della SourceWorkspace**; il modulo completo originale `cew_source_evidence_workspace.py` è recuperato nel repository GitHub, ma non è stato eseguito localmente in questo collaudo.
+- La navigazione HTTP `127.0.0.1` è bloccata dal criterio dell'ambiente Chromium (`ERR_BLOCKED_BY_ADMINISTRATOR`). Il collaudo nel navigatore è stato eseguito caricando *l'HTML realmente generato dalla funzione originale* con `page.set_content`, quindi assegnando al tag immagine SVG una `data:` URI ottenuta **dall'immagine originale con SHA verificato** e ridotta soltanto per la visualizzazione.
+- **PASS 390 px e 1200 px**: tre marcatori, due interassi, selezioni 31→33→32, zoom/rotazione originali, azioni del pannello per il tocco mobile con pulsanti alti almeno 44 px, navigazione tramite tastiera, assenza di errori JavaScript e scorrimento orizzontale mobile.
+- **14/14 prove Python locali PASS** per integrità sorgente, registrazione provvisoria, API di sola lettura e casi negativi.
+- **Non è prova di distribuzione né collaudo del server HTTP completo su Android**. Il PDF originale è verificato su archivio GitHub ma non presente nel pacchetto di test locale, quindi il comando per aprirlo resta disabilitato e la route risponde 503.
+
+## Dimostratore grafico portabile
+
+Il file `CEW_NODE02C_VISUALIZZATORE_VERIFICATO.html` integra **l'HTML generato dal codice originale** con una copia ridotta dell'immagine derivata verificata. Non dipende da server, rete o PDF locali: è una prova della navigazione e della selezione documentale. Non è il prodotto CEW distribuito.
+
+La vista mobile include pulsanti di selezione dei pilastri utilizzabili con il tocco, un avviso sulla registrazione provvisoria della Page e la disattivazione dell'accesso al PDF originale quando quest'ultimo non è presente nel dispositivo. Il pacchetto diagnostico conserva un modulo `cew_source_evidence_workspace.py` **di sola prova**. Il modulo originale completo e i registri storici sono stati ripristinati su GitHub nel ramo della PR #187, non sono sostituiti da questa copia di prova.

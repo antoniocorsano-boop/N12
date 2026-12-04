@@ -134,6 +134,47 @@ def prepare_real_viewer(legacy_scripts: Path, raster_zip: Path, graph: dict, pdf
         source_workspace.maps = original_maps
     if 'id="cewNodeOverlay"' not in rendered or 'id="drawingSvg"' not in rendered:
         raise ValueError("LEGACY_VIEWER_INTEGRATION_FAILED")
+    # The source page is a reversible review-only projection, not a canonical
+    # Page registry change. Show that distinction in the existing viewer.
+    rendered = rendered.replace(' · Page READY</div>', ' · pagina pronta per la sola lettura</div>', 1)
+    notice = (
+        '<div id="cewNodeSourceGate" role="status" '
+        'style="background:#fff7e6;border-left:4px solid #95620d;padding:9px 12px;'
+        'font-size:12px;line-height:1.45;margin:6px 0">'
+        'TAV-02S: pagina registrata temporaneamente per la verifica grafica. '
+        'Il PDF originale e il raster sono collegati a impronte verificate; '
+        'questa vista non approva coordinate strutturali né scrive dati canonici.</div>'
+    )
+    rendered = rendered.replace('<aside>', '<aside>' + notice, 1)
+    selector = (
+        '<nav id="cewNodePicker" aria-label="Seleziona il pilastro" '
+        'style="display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px">'
+        + ''.join(
+            f'<button type="button" data-node="{n}" aria-label="Mostra il pilastro {n}" '
+            f'style="min-width:58px;min-height:44px">{n}</button>'
+            for n in (31, 32, 33)
+        )
+        + '</nav>'
+    )
+    rendered = rendered.replace('<p id="cewNodeSelection">', selector + '<p id="cewNodeSelection">', 1)
+    interaction = (
+        '<script>(()=>{\'use strict\';'
+        'const buttons=[...document.querySelectorAll("#cewNodePicker button")];'
+        'const sync=()=>{const text=document.getElementById("cewNodeSelection").textContent;'
+        'for(const b of buttons)b.setAttribute("aria-pressed",'
+        'String(text.startsWith("Pilastro "+b.dataset.node+" ")));};'
+        'for(const button of buttons){button.addEventListener("click",()=>{'
+        'const node=document.querySelector(".cew-node-tick[data-pillar=\\\""+button.dataset.node+"\\\"]");'
+        'if(node){node.dispatchEvent(new MouseEvent("click",{bubbles:true}));sync();}'
+        '});}sync();})();</script>'
+    )
+    rendered = rendered.replace('</body>', interaction + '</body>', 1)
+    if pdf_path is None:
+        rendered = rendered.replace(
+            '<a class="button primary" href="/api/source/pdf/TAV-02S" target="_blank" rel="noopener">PDF verificato</a>',
+            '<span class="button primary" title="PDF verificato in archivio ma non materializzato in questo dispositivo">PDF originale da acquisire</span>',
+            1,
+        )
     return rendered
 
 

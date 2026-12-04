@@ -48,8 +48,15 @@
   },
   "local_qualification": {
     "unit_and_server_tests": "14/14 PASS",
-    "actual_legacy_viewer_browser_test": "NOT_YET_RUN",
-    "original_pdf_offline_locally_mounted": false
+    "actual_legacy_viewer_html_generator": "PASS; exact original source blob b9ffd46fdf6a9e57c91d5df9ef1b0b461733feaa",
+    "original_viewer_browser_390px": "PASS; source-map fixture only",
+    "original_viewer_browser_1200px": "PASS; source-map fixture only",
+    "source_workspace_exact_module_used_in_local_browser_test": false,
+    "browser_real_http_navigation": "BLOCKED_BY_ADMINISTRATOR",
+    "browser_visual_input": "VERIFIED_RASTER_DATA_URI; display-only derivative",
+    "complete_product_integration": "HOLD; real historical SourceWorkspace not executed in browser replay",
+    "original_pdf_offline_locally_mounted": false,
+    "model_3d_xyz_qualified": false
   },
   "provenance_note": "Original PDF SHA256 calculated over exact bytes returned from immutable GitHub archive. The PDF bytes are not reproduced in the local test host; the primary PDF route fails closed if the exact original is not supplied. Raster verified with local archive SHA256."
 }

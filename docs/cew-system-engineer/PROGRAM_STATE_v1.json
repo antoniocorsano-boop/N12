@@ -5,16 +5,16 @@
   "issue": 196,
   "implementation_pr": 187,
   "implementation_head_at_design_capture": "8892c24342a8f033c7cd4f914486d00a38d54b10",
-  "program_status": "P1_NODE02C_HISTORIC_VIEWER_RECOVERED_EXPERIMENTAL_SOURCE_PAGE_REGISTERED",
+  "program_status": "P1_NODE02C_REAL_LEGACY_VIEWER_BROWSER_LOCAL_FIXTURE_PASS_PRODUCTION_HOLD",
   "execution_rule": "WIP_CODE=1_WITH_TWO_COORDINATED_DESIGN_STREAMS",
   "streams": {
     "technical": {
-      "status": "NODE01_GRAPH_REUSED_TAV02S_IMMUTABLE_PDF_SHA_VERIFIED_AND_VIEW_TRANSFORM_DECLARED_NO_XYZ",
-      "next": "QUALIFY_INDEPENDENT_XY_AND_LEVEL_Z_AFTER_DOCUMENTARY_VIEWER_ACCEPTANCE"
+      "status": "NODE01_GRAPH_ON_REAL_VIEWER_TAV02_SOURCE_VERIFIED_XYZ_UNQUALIFIED",
+      "next": "VERIFY_PRIMARY_LEVEL_Z_AND_INDEPENDENT_XY_ONLY_AFTER_REAL_VIEWER_E2E"
     },
     "professional": {
-      "status": "NODE02C_ORIGINAL_VIEWER_SOURCE_RECOVERED_IN_ISOLATED_RUNTIME_FULL_BROWSER_VALIDATION_PENDING",
-      "next": "EXECUTE_RECOVERED_ORIGINAL_VIEWER_AND_NODE_BRIDGE_E2E_WITH_EXACT_RASTER_ASSET"
+      "status": "NODE02C_REAL_ORIGINAL_VIEWER_BROWSER_390_1200_PASS_SOURCEWORKSPACE_LOCAL_FIXTURE",
+      "next": "TEST_ORIGINAL_RECOVERED_SOURCEWORKSPACE_WITH_7_REGISTRIES_AND_ASSET_ROUTES_IN_FULL_HOST; THEN_ANDROID"
     }
   },
   "facts": {
@@ -62,9 +62,17 @@
     "node02c_raster_png_sha256_verified": true,
     "node02c_transient_view_registration_only": true,
     "node02c_local_unit_server_tests_pass": 14,
-    "node02c_full_original_host_browser_pass": false
+    "node02c_full_original_host_browser_pass": false,
+    "node02c_original_viewer_browser_390_pass": true,
+    "node02c_original_viewer_browser_1200_pass": true,
+    "node02c_original_sourceworkspace_browser_verified": false,
+    "node02c_real_http_browser_navigation_verified": false,
+    "node02c_android_product_verified": false,
+    "node02c_user_mobile_touch_buttons_verified": true,
+    "node02c_actual_product_integration_verified": false,
+    "node02c_portable_html_library_path": "/Civil Existing Workflow/CEW-NODE-02C/CEW_NODE02C_VISUALIZZATORE_VERIFICATO.html"
   },
-  "next_unitary_work": "CEW-NODE02C_REAL_HOST_BROWSER_REPLAY: RUN RECOVERED VERBATIM VIEWER WITH VERIFIED RASTER ZIP AND CHECK 31-32-33; THEN UPDATE SIGNOFF WITHOUT MODEL PROMOTION",
+  "next_unitary_work": "CEW-NODE02D FULL_EXACT_SOURCEWORKSPACE_REPLAY_AND_REAL_HTTP_ASSET_ROUTE_ON_SUPPORTED_ENV; THEN_ANDROID_REVIEW",
   "non_goals": [
     "global_affine_fit",
     "automatic_CAD_write",
