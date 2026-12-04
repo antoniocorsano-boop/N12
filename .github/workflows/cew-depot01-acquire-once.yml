@@ -1,0 +1,64 @@
+name: CEW DEPOT 01 — Acquire immutable source once
+
+on:
+  push:
+    branches:
+      - feat/cew-cal01-primary-metric-calibration
+    paths:
+      - .github/workflows/cew-depot01-acquire-once.yml
+
+permissions:
+  contents: read
+
+jobs:
+  acquire-verified-documentary-depot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout exact candidate
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Checkout immutable source archive
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 78c20a52db4f391ce0d13b9705b9f04737e218c9
+          path: archive_checkout
+          persist-credentials: false
+      - name: Test deterministic depot builder and negative gates
+        run: python -m unittest discover -s tests/cew_depot01 -v
+      - name: Generate the single verified offline source package
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m experiments.cew_depot01.build_depot \
+            --root "$GITHUB_WORKSPACE" \
+            --primary "$GITHUB_WORKSPACE/archive_checkout/archive/documentazione_originaria/tavola2-2.pdf" \
+            --output "$RUNNER_TEMP/CEW_DEPOT_01.zip" \
+            | tee "$RUNNER_TEMP/CEW_DEPOT_01_RECEIPT.json"
+          python - "$RUNNER_TEMP/CEW_DEPOT_01.zip" <<'PY'
+          import json, sys, zipfile, hashlib
+          from pathlib import Path
+          p=Path(sys.argv[1])
+          with zipfile.ZipFile(p) as z:
+              m=json.loads(z.read('MANIFEST.json'))
+              assert m['archive_commit']=='78c20a52db4f391ce0d13b9705b9f04737e218c9'
+              assert m['canonical_structural_write_authorized'] is False
+              assert m['qualified_xyz_nodes']==0
+              assert len(m['materialized_files'])==17
+              assert z.testzip() is None
+              for name, row in m['materialized_files'].items():
+                  data=z.read(name)
+                  assert len(data)==row['bytes']
+                  assert hashlib.sha256(data).hexdigest()==row['sha256']
+          print('VERIFIED_ARCHIVE_AND_17_ENTRIES=PASS')
+          PY
+      - name: Publish durable temporary transfer artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: CEW-DEPOT-01-ORIGINALS-VERIFIED
+          path: |
+            ${{ runner.temp }}/CEW_DEPOT_01.zip
+            ${{ runner.temp }}/CEW_DEPOT_01_RECEIPT.json
+          if-no-files-found: error
+          retention-days: 30
