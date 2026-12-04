@@ -1,0 +1,41 @@
+{
+  "schema": "CEW_NODE02B_VIEWER_HOST_READINESS_v1",
+  "program": "CEW-SYSTEM-ENGINEER-01",
+  "target": "actual historical CEW B1.2 drawing viewer, not new standalone app",
+  "legacy_branch": "checkpoint/cew-professional-document-workbench-v1-94f26d3",
+  "original_viewer": {
+    "path": "scripts/cew_drawing_viewer.py",
+    "blob_sha": "b9ffd46fdf6a9e57c91d5df9ef1b0b461733feaa"
+  },
+  "original_source_registry": {
+    "source_id": "TAV-02S",
+    "pdf_sha256": "cd03839589e60ee46b3fd398d6a9fabca1a446859e6693a47d0f83d0e930520f",
+    "page_registered_ready": false
+  },
+  "source_raster_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+  "implementation": {
+    "module": "experiments/cew_node02b/viewer_bridge.py",
+    "kind": "decoration_of_legacy_build_viewer",
+    "substitutes_original_viewer": false
+  },
+  "qualification": {
+    "contract_tests": "13/13 PASS",
+    "browser_host_markup_fixture": "PASS at 390px and 1200px",
+    "browser_real_original_host": "NOT_TESTED",
+    "real_product_integration": "HOLD",
+    "production_release_authorized": false
+  },
+  "remaining_gates": [
+    "MATERIALIZE_ORIGINAL_CEW_VIEWER_RUNTIME",
+    "VERIFY_TAV02S_SOURCE_PDF_AND_300DPI_RASTER",
+    "REGISTER_AND_QUALIFY_TAV02S_PAGE_AND_TRANSFORM",
+    "RUN_REAL_HOST_INTEGRATION_AND_MOBILE_TEST"
+  ],
+  "authority": {
+    "primary_anchor_count": 0,
+    "metric_calibration_authorized": false,
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "xyz_nodes_qualified": 0
+  }
+}
