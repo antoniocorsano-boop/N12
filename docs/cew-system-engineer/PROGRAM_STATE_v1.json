@@ -5,12 +5,12 @@
   "issue": 196,
   "implementation_pr": 187,
   "implementation_head_at_design_capture": "8892c24342a8f033c7cd4f914486d00a38d54b10",
-  "program_status": "P1_SOURCE_INVENTORY_STARTED",
+  "program_status": "P1_SOURCE_AUDIT_PARTIAL_VERIFIED",
   "execution_rule": "WIP_CODE=1_WITH_TWO_COORDINATED_DESIGN_STREAMS",
   "streams": {
     "technical": {
-      "status": "XYZ00_ARCHIVE_PDF_METADATA_INVENTORIED_Z_EVIDENCE_REVIEW_PENDING",
-      "next": "VERIFY_PRIMARY_PDF_CONTENT_FOR_LEVEL_MARKS_AND_CROSS_VIEW_IDENTITY"
+      "status": "XYZ01_TAV5_FROZEN_PDF_ONE_PAGE_REVIEWED_17_PENDING",
+      "next": "AUDIT_REMAINING_17_PRIMARY_PDFS_FOR_LEVEL_Z_AND_CROSS_SHEET_IDENTITIES"
     },
     "professional": {
       "status": "B0_FIRST_VIEW_BEHAVIOR_SPEC_CAPTURED_NOT_IMPLEMENTED",
@@ -32,10 +32,12 @@
       "prior_diagnostic_budget_px": 10
     },
     "primary_archived_pdf_files_identified": 18,
-    "primary_archived_pdf_content_pages_reviewed_for_z": 0,
-    "cross_view_same_pillar_identity_confirmed_count": 0
+    "primary_archived_pdf_content_pages_reviewed_for_z": 1,
+    "cross_view_same_pillar_identity_confirmed_count": 0,
+    "primary_archived_pdf_files_content_inspected": 1,
+    "primary_archived_pdf_files_pending_content_inspection": 17
   },
-  "next_unitary_work": "CEW-XYZ-01 FROZEN_PRIMARY_PDF_PAGE_ROLE_AND_LEVEL-Z_SOURCE_AUDIT; REUSE_VISUAL_WORKBENCH_FOR_B0",
+  "next_unitary_work": "CEW-XYZ-02 MATERIALIZE_FROZEN_PRIMARY_Z_CANDIDATE_PDFS_AND_REVIEW_PAGES_UNTIL_FIRST_DOCUMENTED_Z_DATUM",
   "non_goals": [
     "global_affine_fit",
     "automatic_CAD_write",
