@@ -5,16 +5,16 @@
   "issue": 196,
   "implementation_pr": 187,
   "implementation_head_at_design_capture": "8892c24342a8f033c7cd4f914486d00a38d54b10",
-  "program_status": "P1_NODE02C_REAL_LEGACY_VIEWER_BROWSER_LOCAL_FIXTURE_PASS_PRODUCTION_HOLD",
+  "program_status": "P1_NODE02D_LOCAL_HTTP_ORIGINAL_VIEWER_VERIFIED_FULL_HISTORICAL_WORKSPACE_HOLD",
   "execution_rule": "WIP_CODE=1_WITH_TWO_COORDINATED_DESIGN_STREAMS",
   "streams": {
     "technical": {
-      "status": "NODE01_GRAPH_ON_REAL_VIEWER_TAV02_SOURCE_VERIFIED_XYZ_UNQUALIFIED",
-      "next": "VERIFY_PRIMARY_LEVEL_Z_AND_INDEPENDENT_XY_ONLY_AFTER_REAL_VIEWER_E2E"
+      "status": "NODE01_GRAPH_REUSED_XYZ_ND_STALE_ARTIFACT_ID_13168600387_404_CAUSE_DIAGNOSED",
+      "next": "RECOVER_PREDECESSOR_INTERSOURCE_ARTIFACT_SAME_DIGEST_BEFORE_RERUN; DO_NOT_USE_UNVERIFIED_REPLACEMENT"
     },
     "professional": {
-      "status": "NODE02C_REAL_ORIGINAL_VIEWER_BROWSER_390_1200_PASS_SOURCEWORKSPACE_LOCAL_FIXTURE",
-      "next": "TEST_ORIGINAL_RECOVERED_SOURCEWORKSPACE_WITH_7_REGISTRIES_AND_ASSET_ROUTES_IN_FULL_HOST; THEN_ANDROID"
+      "status": "NODE02D_LOCAL_REAL_VIEWER_HTTP_200_RASTER_PASS_HISTORICAL_WORKSPACE_IDENTITIES_GATE_ADDED",
+      "next": "EXECUTE_9_BLOB_VERIFIED_ORIGINAL_SOURCE_WORKSPACE_WITH_MATERIALIZED_PRIMARY_PDF_AND_BROWSER"
     }
   },
   "facts": {
@@ -70,9 +70,15 @@
     "node02c_android_product_verified": false,
     "node02c_user_mobile_touch_buttons_verified": true,
     "node02c_actual_product_integration_verified": false,
-    "node02c_portable_html_library_path": "/Civil Existing Workflow/CEW-NODE-02C/CEW_NODE02C_VISUALIZZATORE_VERIFICATO.html"
+    "node02c_portable_html_library_path": "/Civil Existing Workflow/CEW-NODE-02C/CEW_NODE02C_VISUALIZZATORE_VERIFICATO.html",
+    "node02d_local_tests_pass": 17,
+    "node02d_local_tests_skipped": 1,
+    "node02c_existing_regression_tests_pass": 14,
+    "node02d_true_historical_source_workspace_qualified": false,
+    "node02d_immutable_9_file_gate_implemented": true,
+    "node02d_verified_local_http_source_viewer": true
   },
-  "next_unitary_work": "CEW-NODE02D FULL_EXACT_SOURCEWORKSPACE_REPLAY_AND_REAL_HTTP_ASSET_ROUTE_ON_SUPPORTED_ENV; THEN_ANDROID_REVIEW",
+  "next_unitary_work": "CEW-NODE02E MATERIALIZE_EXACT_9_FILES_SOURCE_WORKSPACE_AND_PDF; REAL_BROWSER_HTTP_E2E + RESOLVE_EXPIRED_ARTIFACT_SHA_LOCK",
   "non_goals": [
     "global_affine_fit",
     "automatic_CAD_write",
@@ -88,5 +94,15 @@
     "recovered_into_active_branch": true,
     "source_pdf_sha256": "cd03839589e60ee46b3fd398d6a9fabca1a446859e6693a47d0f83d0e930520f",
     "recovered_isolated_path": "experiments/cew_node02c/legacy/scripts/cew_drawing_viewer.py"
+  },
+  "predecessor_ci_failure": {
+    "job_id": 145250372239,
+    "run_id": 47392800145,
+    "artifact_id": 13168600387,
+    "http_status": 404,
+    "predecessor_sha": "ebac21fc2cc49bff75e0cc7656ee30d219d44f14",
+    "predecessor_workflow_runs_artifacts": 0,
+    "causal_status": "MISSING_PREDECESSOR_DEPENDENCY_BEFORE_ENGINEERING_CHECKS",
+    "rerun_without_dependency_recovery": false
   }
 }

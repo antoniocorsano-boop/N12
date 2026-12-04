@@ -16,6 +16,7 @@ from urllib.parse import urlparse, parse_qs
 from PIL import Image
 
 from .host_runtime import SOURCE_ID, PDF_SHA256, PDF_ARCHIVE_COMMIT, verified_raster, verified_local_pdf, prepare_real_viewer, load_graph
+from experiments.cew_node02d.legacy_workspace_integrity import qualify_historical_workspace
 
 ROOT = Path(__file__).resolve().parents[2]
 LEGACY = Path(__file__).resolve().parent / "legacy" / "scripts"
@@ -87,6 +88,8 @@ def main():
     if not raster_path:
         raise SystemExit("EVIDENCE_REQUIRED: CEW_TAV02S_RASTER_ZIP")
     pdf_path = Path(os.environ["CEW_TAV02S_PDF"]) if os.environ.get("CEW_TAV02S_PDF") else None
+    # Production gate: refuse a fixture, altered legacy viewer or missing registries.
+    qualify_historical_workspace(LEGACY.parent)
     graph = load_graph(ROOT)
     raster = verified_raster(Path(raster_path))
     html = prepare_real_viewer(LEGACY, Path(raster_path), graph, pdf_path)
