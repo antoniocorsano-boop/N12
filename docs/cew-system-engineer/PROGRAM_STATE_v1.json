@@ -5,16 +5,16 @@
   "issue": 196,
   "implementation_pr": 187,
   "implementation_head_at_design_capture": "8892c24342a8f033c7cd4f914486d00a38d54b10",
-  "program_status": "P1_NODE_DOCUMENTARY_GRAPH_FIRST_VERTICAL_SLICE_PROVEN",
+  "program_status": "P1_NODE02_LOCAL_INTERACTIVE_PROTOTYPE_BROWSER_PROVEN_NOT_INTEGRATED",
   "execution_rule": "WIP_CODE=1_WITH_TWO_COORDINATED_DESIGN_STREAMS",
   "streams": {
     "technical": {
-      "status": "NODE01_DOCUMENTARY_GRAPH_ASSEMBLED_PILLAR32_TWO_EDGES_XYZ_BLOCKED",
+      "status": "NODE01_GRAPH_STABLE_NODE02_SELECTED_REVIEW_DEMO_EXPOSED_XYZ_HELD",
       "next": "QUALIFY_INDEPENDENT_XY_AXES_AND_PRIMARY_LEVEL_Z_FOR_PILLAR32"
     },
     "professional": {
-      "status": "B0_FIRST_VIEW_BEHAVIOR_SPEC_CAPTURED_NOT_IMPLEMENTED",
-      "next": "B0_USE_EXISTING_CEW_VIEWER_TO_HIGHLIGHT_PILLAR32_AND_2_EDGES"
+      "status": "NODE02_STANDALONE_READ_ONLY_GRAPHIC_INSPECTION_BROWSER_TESTED_NOT_IN_CEW_APP",
+      "next": "LOCATE_ACTUAL_CEW_PRODUCTION_VIEWER_REPO_AND_INTEGRATE_GRAPH_ADAPTER_WITH_SOURCE_PIXEL_REGISTRATION"
     }
   },
   "facts": {
@@ -43,9 +43,13 @@
     "first_featured_pillar_edge_ids": [
       "SG-T02-01",
       "SG-T02-02"
-    ]
+    ],
+    "node02_local_data_contract_tests": 8,
+    "node02_browser_mobile_interaction_tested": true,
+    "node02_browser_desktop_interaction_tested": true,
+    "node02_cew_main_viewer_integration_verified": false
   },
-  "next_unitary_work": "CEW-NODE-02 REUSE_EXISTING_VIEWER_FOR_TAV02_PILLAR32_AND_BIND_TWO_SOURCE_EDGES; XYZ INDEPENDENT AXES/Z SOURCE AUDIT",
+  "next_unitary_work": "CEW-NODE-02B REAL_CEW_VIEWER_INTEGRATION_WITH_SOURCE-PIXEL_AXIS_REGISTRATION; NO_NEW_GENERIC_VIEWER",
   "non_goals": [
     "global_affine_fit",
     "automatic_CAD_write",
