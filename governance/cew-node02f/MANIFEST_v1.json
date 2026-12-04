@@ -1,0 +1,20 @@
+{
+  "schema": "CEW_NODE02F_OFFLINE_v1",
+  "state": "RUNNER_TESTED_FULL_ORIGINAL_WORKSPACE_E2E_HOLD",
+  "commit": null,
+  "files": {
+    "experiments/cew_node02f/__init__.py": "3b62425f62cccee74fec0f5c3342dab5ff30ba49632f3202f0a7efcdcd9e9db3",
+    "experiments/cew_node02f/real_host_qualification.py": "36fcd03a055b820c3a23a2a314c2ae562b3b33398fcfcc58457c2dc5d966974d",
+    "tests/cew_node02f/test_real_host_qualification.py": "fecd3f0bfd957662c37e0e267240e4b79757efae985e77c59c724eecb9aae5ec",
+    "docs/CEW_NODE02F_ACTUAL_INTEGRATION.md": "0e1ea2fec2b4c85eb58a3e0f92980c27ea6c4c8e019526742c28cf121b45183b",
+    "local_tests.log": "71f69bf54d4cbbd0799f00494a0b296ef2d1383f29c840f319adbeb34c471603"
+  },
+  "scope": {
+    "local_unit_tests": 8,
+    "real_original_source_workspace_e2e": "NOT_RUN",
+    "primary_pdf_materialized_in_current_runtime": false,
+    "original_viewer_historical_9_file_checkout_local": false,
+    "xyz_nodes_qualified": 0,
+    "canonical_write_authorized": false
+  }
+}

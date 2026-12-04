@@ -5,16 +5,16 @@
   "issue": 196,
   "implementation_pr": 187,
   "implementation_head_at_design_capture": "8892c24342a8f033c7cd4f914486d00a38d54b10",
-  "program_status": "P1_NODE02E_EXACT_SOURCE_MATERIALIZER_TESTED_FULL_PRODUCT_HOLD",
+  "program_status": "P1_NODE02F_STRICT_ACTUAL_SOURCE_WORKSPACE_E2E_RUNNER_TESTED_RUNTIME_HOLD",
   "execution_rule": "WIP_CODE=1_WITH_TWO_COORDINATED_DESIGN_STREAMS",
   "streams": {
     "technical": {
-      "status": "NODE01_GRAPH_REUSED_NODE02E_SOURCE_HASH_AND_PAGE_GATES_TESTED_ARTIFACT_CI_404_UNRESOLVED",
-      "next": "RECOVER_ARTIFACT_13168600387_ONLY_IF_EXACT_SHA_MATCH; KEEP_REMOTE_JOB_HOLD"
+      "status": "NODE02F_STRICT_RUNTIME_ATTESTATION_NO_FIXTURE_OR_UNVERIFIED_PDF_ALLOWED",
+      "next": "PRIMARY_PDF_AND_HISTORICAL_SOURCE_WORKSPACE_MATERIALIZATION_REQUIRED; CI_ARTIFACT_404_SEPARATE_HOLD"
     },
     "professional": {
-      "status": "NODE02E_HISTORICAL_WORKSPACE_ISOLATION_AND_PRIMARY_PDF_ACQUISITION_CODE_TESTED",
-      "next": "EXECUTE_9_BLOB_FULL_HOST_ON_CHECKOUT_WITH_REAL_PDF_AND_RASTER_THEN_BROWSER_E2E"
+      "status": "NODE02F_ACTUAL_HISTORICAL_MODULE_IMPORT_GATES_AND_HTTP_BROWSER_RUNNER_IMPLEMENTED",
+      "next": "EXECUTE_RUNNER_IN_CHECKOUT_WITH_9_BLOB_SOURCE_WORKSPACE_AND_660309_BYTE_PRIMARY_PDF"
     }
   },
   "facts": {
@@ -80,9 +80,14 @@
     "node02e_local_tests_pass": 15,
     "node02e_exact_source_materializer_implemented": true,
     "node02e_true_historical_workspace_browser_qualified": false,
-    "node02e_original_pdf_materialized_in_lab": false
+    "node02e_original_pdf_materialized_in_lab": false,
+    "node02f_local_tests_pass": 8,
+    "node02f_original_module_attestation_implemented": true,
+    "node02f_original_http_pdf_byte_identity_gate_implemented": true,
+    "node02f_true_historical_source_workspace_browser_qualified": false,
+    "node02f_real_pdf_http_e2e_pass": false
   },
-  "next_unitary_work": "CEW-NODE02F EXECUTE_SOURCE_WORKSPACE_ORIGINAL_AND_PRIMARY_PDF_HASH_VERIFIED_ON_CHECKOUT; RECORD_HTML_PNG_PDF_E2E; RECOVER_STALE_CI_ARTIFACT_SEPARATELY",
+  "next_unitary_work": "CEW-NODE02F_EXECUTE_EXACT_9_FILES_REAL_HOST_WITH_VERIFIED_PDF_AND_300DPI_SOURCE; NO_REPEAT_OF_UNIT_TESTS_UNLESS_CHANGED",
   "non_goals": [
     "global_affine_fit",
     "automatic_CAD_write",
