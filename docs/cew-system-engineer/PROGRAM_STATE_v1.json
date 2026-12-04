@@ -5,7 +5,7 @@
   "issue": 196,
   "implementation_pr": 187,
   "implementation_head_at_design_capture": "8892c24342a8f033c7cd4f914486d00a38d54b10",
-  "program_status": "P1_CEW_DEPOT01_ONE_SHOT_ARCHIVAL_ACQUISITION_CANDIDATE_COMMITTED_WAITING_RECEIPT",
+  "program_status": "P1_NODE02G_OFFLINE_ORIGINAL_VIEWER_BROWSER_PROVEN_REAL_HTTP_BROWSER_HOLD",
   "execution_rule": "WIP_CODE=1_WITH_TWO_COORDINATED_DESIGN_STREAMS",
   "streams": {
     "technical": {
@@ -13,8 +13,8 @@
       "next": "PRIMARY_PDF_AND_HISTORICAL_SOURCE_WORKSPACE_MATERIALIZATION_REQUIRED; CI_ARTIFACT_404_SEPARATE_HOLD"
     },
     "professional": {
-      "status": "CEW_DEPOT01_REPRODUCIBLE_IMMUTABLE_SOURCE_BUNDLE_JOB_SUBMITTED",
-      "next": "DOWNLOAD_EXACT_17_SOURCE_ARCHIVE_AND_PERSIST_LIBRARY_THEN_RUN_ORIGINAL_HOST"
+      "status": "NODE02G_SOURCE_GOVERNED_OFFLINE_HTML_USER_VIEW_PASS_MOBILE_DESKTOP",
+      "next": "TECHNICIAN_REVIEW_ON_LOCAL_OFFLINE_HTML; REAL_HTTP_BROWSER_ON_ALLOWED_HOST; NO_NEW_SOURCE_RECOVERY"
     }
   },
   "facts": {
@@ -88,10 +88,15 @@
     "node02f_real_pdf_http_e2e_pass": false,
     "depot01_builder_local_tests_pass": 8,
     "depot01_primary_source_archived_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
-    "depot01_verified_archived_pdf_materialized_in_lab": false,
-    "depot01_full_workspace_http_browser_pass": false
+    "depot01_verified_archived_pdf_materialized_in_lab": true,
+    "depot01_full_workspace_http_browser_pass": false,
+    "node02g_offline_browser_tests_pass": 14,
+    "node02g_offline_contract_tests_pass": 8,
+    "node02g_original_pdf_embedded_bytes": 660309,
+    "node02g_portable_html_sha256": "42e7187e08bec243ab47d3ff4525f95af95f90fec023c155d4d27096735309d7",
+    "node02g_browser_real_http": false
   },
-  "next_unitary_work": "CEW_DEPOT01_WAIT_ONE_SHOT_RESULT_DOWNLOAD_VERIFY_RETAIN_IN_LIBRARY_REAL_HOST_E2E",
+  "next_unitary_work": "CEW-NODE02H TECHNICIAN_HUMAN_REVIEW_OF_OFFLINE_SOURCE_VIEWER_AND_REAL_HTTP_BROWSER_ON_SUPPORTED_HOST_THEN_3D_SOURCE_GATES",
   "non_goals": [
     "global_affine_fit",
     "automatic_CAD_write",

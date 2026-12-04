@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "checks": [
+    "390:original_svg",
+    "390:original_raster",
+    "390:embedded_original_pdf",
+    "390:node_31_33_32",
+    "390:zoom_rotate_reset",
+    "390:zero_pageerrors",
+    "390:no_horizontal_scroll",
+    "1200:original_svg",
+    "1200:original_raster",
+    "1200:embedded_original_pdf",
+    "1200:node_31_33_32",
+    "1200:zoom_rotate_reset",
+    "1200:zero_pageerrors",
+    "1200:no_horizontal_scroll"
+  ],
+  "count": 14,
+  "browser": "Chromium, set_content on portable offline original-viewer HTML",
+  "original_HTTP_route_browser": "NOT_TESTED_BLOCKED_BY_ENVIRONMENT"
+}
