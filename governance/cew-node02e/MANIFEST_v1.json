@@ -1,0 +1,32 @@
+{
+  "schema": "CEW_NODE02E_PACKAGE_MANIFEST_v1",
+  "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+  "state": "SOURCE_MATERIALIZATION_TOOL_TESTED_FULL_APP_HOLD",
+  "test_result": "15/15 PASS",
+  "authority": {
+    "canonical_write_authorized": false,
+    "xyz_qualified": false
+  },
+  "files": {
+    "experiments/cew_node02e/__init__.py": {
+      "sha256": "a44a346a42a11579502f697093d6c0b062a0c53287631925bc6d065bbb0c31c2",
+      "bytes": 56
+    },
+    "experiments/cew_node02e/source_materialization.py": {
+      "sha256": "2c347e7c54c80f03a3f397280763c5f0884a77be70695a06d1ddb50c278879e7",
+      "bytes": 8850
+    },
+    "tests/cew_node02e/test_source_materialization.py": {
+      "sha256": "b7d6ca1046c9be8c2ba8d3166c4f59a33bf119863db90471a22075d6c3ae31c6",
+      "bytes": 6028
+    },
+    "docs/CEW_NODE02E_RECOVERY_EXECUTION.md": {
+      "sha256": "5b38241f3f7b9de4e53f016b7b7dec125c27b672455f3dc74da5d9f0c2e8c296",
+      "bytes": 4057
+    },
+    "local_tests.log": {
+      "sha256": "c8d77ae3ba3a1a974cd9b9f21e78c59b0b65a2a1388f7b956ad9f08f79f64688",
+      "bytes": 2360
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "program": "CEW-CAL-01",
+  "stage": "SOURCE_WING_CONTINUITY_RECONCILIATION",
+  "source_image_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+  "test_result": "31/31 PASS on local original source artifact",
+  "files": {
+    "module": {
+      "name": "full_sheet_axis_continuity.py",
+      "bytes": 8814,
+      "sha256": "f176779d95c93b4962f2b5b755e0fbae7bdcc6c4a3c37f2e8925dd986b940ba8"
+    },
+    "tests": {
+      "name": "test_full_sheet_axis_continuity.py",
+      "bytes": 5193,
+      "sha256": "56c9d00ee5f3769c19151e42f508ac041df3d5b5df57b3012bfc2caea6f16a6a"
+    },
+    "witness": {
+      "name": "CEW_CAL01_TAV01_FULL_SHEET_AXIS_CONTINUITY_v1.json",
+      "bytes": 3313,
+      "sha256": "49523150b4c01c59c63cf6cf19daa6bb668f61966045e76e1bba4529e2a983e1"
+    },
+    "reconciliation": {
+      "name": "CEW_CAL01_DOCUMENTED_AXIS_RECONCILIATION_v2.json",
+      "bytes": 4945,
+      "sha256": "ae7d698a281128c70bcaf0270b7b0aa8040b6bb85b438a0fa4e439bbaf4bbab2"
+    },
+    "source_continuity_overlay": {
+      "name": "CEW_CAL01_TAV01_interasse_4_8_contesto_originale.png",
+      "bytes": 924358,
+      "sha256": "70647c3ad0362d95dd519b67632fdc3ddedd2b083ea26d8febe87afea634e679"
+    }
+  },
+  "authority": {
+    "engineering": false,
+    "canonical": false,
+    "metric_calibration": false,
+    "primary_anchor_count": 0
+  }
+}

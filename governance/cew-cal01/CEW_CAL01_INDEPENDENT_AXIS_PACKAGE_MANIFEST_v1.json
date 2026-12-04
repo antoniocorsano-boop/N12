@@ -1,0 +1,51 @@
+{
+  "authority": "DOCUMENTAL_ONLY_NO_PROFESSIONAL_ENGINEERING_SIGNOFF",
+  "date_local": "2026-12-04",
+  "files": {
+    "annotated": {
+      "path": "independent_audit/TAV01_SG_T01_02_independent_reference_review.png",
+      "sha256": "54b8d6d7f77cc40c7bf8ebe9dd447d37285d9d4160a77f1d00a9833d3a1c22d7",
+      "size": 712389
+    },
+    "module": {
+      "path": "code/experiments/cew_cal01/independent_axis_qualification.py",
+      "sha256": "b0b4f931b458d5de8822a142f78ded36d78ddd350201c756240680ee01ad84bb",
+      "size": 11547
+    },
+    "native_crop": {
+      "path": "independent_audit/TAV01_SG_T01_02_unmodified_source_crop.png",
+      "sha256": "ac984936fa39a18e942e5736624f919fa1c39b26be3df74949cdfe1477a8a6e8",
+      "size": 277290
+    },
+    "qualification": {
+      "path": "code/governance/cew-cal01/CEW_CAL01_INDEPENDENT_AXIS_QUALIFICATION_v1.json",
+      "sha256": "3876a6eeaa3fd4d73dc61a604ee13fa8656f4eae839b3daf20460993d43b3cd0",
+      "size": 5556
+    },
+    "source_review": {
+      "path": "code/governance/cew-cal01/CEW_CAL01_INDEPENDENT_AXIS_SOURCE_ATTESTATION_v1.json",
+      "sha256": "7346a17479536825e76ae42a11dd5ed3bc6f6db53ed08f4cd128d586139c7738",
+      "size": 4997
+    },
+    "tests": {
+      "path": "code/tests/cew_cal01/test_independent_axis_qualification.py",
+      "sha256": "b59d05419700d072e651c5b9419dd3842ab7585d2cc512f6623e363c33150fab",
+      "size": 6084
+    },
+    "visualization_script": {
+      "path": "independent_audit/create_visual_evidence.py",
+      "sha256": "0b5598d5470cf04963a5cf3e2553cc03e39fdf2a9262e3b3e951fcdcc03887a4",
+      "size": 1815
+    }
+  },
+  "frozen_source_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+  "ident": "CEW-AXIS-INDEP-01",
+  "python_version": "3.13.5",
+  "schema": "CEW_CAL01_INDEPENDENT_SOURCE_PACKAGE_v1",
+  "source_pixel_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  },
+  "test_outcome": "23 tests / 23 PASS; including 9 new independent source tests",
+  "test_run": "PYTHONPATH=. CEW_CAL01_STRUCTURAL_EVIDENCE_ROOT=<root>/primary CEW_CAL01_RECEIPT_ROOT=<root>/review-receipts python -m unittest discover -s tests/cew_cal01 -p test_*.py -v"
+}

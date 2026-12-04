@@ -1,0 +1,60 @@
+{
+  "program": "CEW-NODE-02C",
+  "files": [
+    {
+      "path": "docs/cew-node02c/README.md",
+      "sha256": "e9b88b5c0a193d673bf66e0cdb2a2f5e0c09bbf85b6eac6e7aba47673a7bedc1",
+      "bytes": 2809
+    },
+    {
+      "path": "experiments/cew_node02c/__pycache__/host_runtime.cpython-313.pyc",
+      "sha256": "5b66904d561e93b9a5c6b0d009ee98cc7292a38fd4d8820ea8c0f42ce64c67d9",
+      "bytes": 8450
+    },
+    {
+      "path": "experiments/cew_node02c/__pycache__/host_server.cpython-313.pyc",
+      "sha256": "e86ddfdfd6e7a4188c219f20cc92f66b29f97657ec3fd86e9d18e90a59e9b410",
+      "bytes": 7373
+    },
+    {
+      "path": "experiments/cew_node02c/host_runtime.py",
+      "sha256": "ea3f4678d7b59123f6f8a42a8504abc2d7e327d1513e74b76607f453209368fe",
+      "bytes": 6050
+    },
+    {
+      "path": "experiments/cew_node02c/host_server.py",
+      "sha256": "f50cd99dff1b1b04e424af38ddbdabda1ecd2c194f3785be1e21d3799b0645a8",
+      "bytes": 4665
+    },
+    {
+      "path": "governance/cew-node02c/CEW_NODE02C_PRIMARY_PAGE_PROVENANCE_v1.json",
+      "sha256": "69de1ebb456e11350f45ede58708f2bfec9f28b09ded805c002c20d5ad1e20f1",
+      "bytes": 2289
+    },
+    {
+      "path": "governance/cew-node02c/local-tests.log",
+      "sha256": "2f4cefaf24d0f2e7728521d9e39b1fc6cd8f2b07524fdf15e333ad0bad634947",
+      "bytes": 518
+    },
+    {
+      "path": "tests/cew_node02c/__pycache__/test_host_runtime.cpython-313.pyc",
+      "sha256": "c0e34082b11009d14505ef27f8f0247ba20db3222e8a67e7229c657b7ead22c4",
+      "bytes": 6932
+    },
+    {
+      "path": "tests/cew_node02c/__pycache__/test_host_server.cpython-313.pyc",
+      "sha256": "662644fc433dab50a4abc133f4112a098fa145ff5fe7c22189c22dd895d3c4c4",
+      "bytes": 5058
+    },
+    {
+      "path": "tests/cew_node02c/test_host_runtime.py",
+      "sha256": "6cb9dd2ae91709c4bda092d4bcb90a45640bde2a63137a74ec6100f42b669ef7",
+      "bytes": 3069
+    },
+    {
+      "path": "tests/cew_node02c/test_host_server.py",
+      "sha256": "8cd160574bc610a5027d91c5e30c99911f4597e1fa158d044174cf12eb25845b",
+      "bytes": 1925
+    }
+  ]
+}

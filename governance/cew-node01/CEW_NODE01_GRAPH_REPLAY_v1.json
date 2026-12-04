@@ -1,0 +1,307 @@
+{
+  "authority": {
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "engineering_authority_effect": "NONE",
+    "m0g_authorized": false,
+    "metric_calibration_authorized": false,
+    "primary_anchor_count": 0
+  },
+  "connected_components": [
+    [
+      "TAV-01S:P18",
+      "TAV-01S:P19"
+    ],
+    [
+      "TAV-01S:P4",
+      "TAV-01S:P8"
+    ],
+    [
+      "TAV-02S:P1",
+      "TAV-02S:P9"
+    ],
+    [
+      "TAV-02S:P31",
+      "TAV-02S:P32",
+      "TAV-02S:P33"
+    ]
+  ],
+  "edges": [
+    {
+      "direction_in_global_frame": "ND",
+      "documented_interaxis_m": 4.05,
+      "edge_id": "SG-T01-01",
+      "from_axis_id": "TAV-01S:P18",
+      "metric_anchor_authorized": false,
+      "relation_state": "DOCUMENTED_WITHIN_SHEET",
+      "source_id": "TAV-01S",
+      "source_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "source_tick_pair_px": [
+        [
+          1024,
+          5726
+        ],
+        [
+          1024,
+          6686
+        ]
+      ],
+      "to_axis_id": "TAV-01S:P19"
+    },
+    {
+      "direction_in_global_frame": "ND",
+      "documented_interaxis_m": 2.0,
+      "edge_id": "SG-T01-02",
+      "from_axis_id": "TAV-01S:P8",
+      "metric_anchor_authorized": false,
+      "relation_state": "DOCUMENTED_WITHIN_SHEET",
+      "source_id": "TAV-01S",
+      "source_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "source_tick_pair_px": [
+        [
+          6346,
+          11837
+        ],
+        [
+          6875,
+          11837
+        ]
+      ],
+      "to_axis_id": "TAV-01S:P4"
+    },
+    {
+      "direction_in_global_frame": "ND",
+      "documented_interaxis_m": 4.95,
+      "edge_id": "SG-T02-01",
+      "from_axis_id": "TAV-02S:P32",
+      "metric_anchor_authorized": false,
+      "relation_state": "DOCUMENTED_WITHIN_SHEET",
+      "source_id": "TAV-02S",
+      "source_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+      "source_tick_pair_px": [
+        [
+          486,
+          7806
+        ],
+        [
+          486,
+          8976
+        ]
+      ],
+      "to_axis_id": "TAV-02S:P33"
+    },
+    {
+      "direction_in_global_frame": "ND",
+      "documented_interaxis_m": 6.25,
+      "edge_id": "SG-T02-02",
+      "from_axis_id": "TAV-02S:P31",
+      "metric_anchor_authorized": false,
+      "relation_state": "DOCUMENTED_WITHIN_SHEET",
+      "source_id": "TAV-02S",
+      "source_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+      "source_tick_pair_px": [
+        [
+          486,
+          6308
+        ],
+        [
+          486,
+          7806
+        ]
+      ],
+      "to_axis_id": "TAV-02S:P32"
+    },
+    {
+      "direction_in_global_frame": "ND",
+      "documented_interaxis_m": 5.6,
+      "edge_id": "SG-T02-05",
+      "from_axis_id": "TAV-02S:P9",
+      "metric_anchor_authorized": false,
+      "relation_state": "DOCUMENTED_WITHIN_SHEET",
+      "source_id": "TAV-02S",
+      "source_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+      "source_tick_pair_px": [
+        [
+          4828,
+          3946
+        ],
+        [
+          6150,
+          3946
+        ]
+      ],
+      "to_axis_id": "TAV-02S:P1"
+    }
+  ],
+  "featured_candidate": {
+    "adjacent_relation_ids": [
+      "SG-T02-01",
+      "SG-T02-02"
+    ],
+    "graphic_inspection_target": "TAV-02S",
+    "level_ref": null,
+    "node_xyz_status": "ND",
+    "pillar_axis_id": "TAV-02S:P32",
+    "review_action": "SHOW_ON_EXISTING_VIEWER",
+    "viewer_implemented_by_this_module": false,
+    "z_m": null
+  },
+  "gates": {
+    "independent_x_y_global_axes_verified": false,
+    "same_pillar_across_sheets_verified": false,
+    "vertical_z_datum_verified": false,
+    "within_sheet_graph_assembled": true,
+    "xyz_nodes_qualified": 0
+  },
+  "nodes": [
+    {
+      "axis_id": "TAV-01S:P18",
+      "cross_sheet_identity_status": "ND",
+      "identity_scope": "WITHIN_SOURCE_SHEET_ONLY",
+      "level_ref": null,
+      "pillar_number_as_printed": 18,
+      "source_id": "TAV-01S",
+      "source_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "x_m": null,
+      "x_status": "ND",
+      "xyz_qualified": false,
+      "y_m": null,
+      "y_status": "ND",
+      "z_m": null,
+      "z_status": "ND"
+    },
+    {
+      "axis_id": "TAV-01S:P19",
+      "cross_sheet_identity_status": "ND",
+      "identity_scope": "WITHIN_SOURCE_SHEET_ONLY",
+      "level_ref": null,
+      "pillar_number_as_printed": 19,
+      "source_id": "TAV-01S",
+      "source_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "x_m": null,
+      "x_status": "ND",
+      "xyz_qualified": false,
+      "y_m": null,
+      "y_status": "ND",
+      "z_m": null,
+      "z_status": "ND"
+    },
+    {
+      "axis_id": "TAV-01S:P4",
+      "cross_sheet_identity_status": "ND",
+      "identity_scope": "WITHIN_SOURCE_SHEET_ONLY",
+      "level_ref": null,
+      "pillar_number_as_printed": 4,
+      "source_id": "TAV-01S",
+      "source_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "x_m": null,
+      "x_status": "ND",
+      "xyz_qualified": false,
+      "y_m": null,
+      "y_status": "ND",
+      "z_m": null,
+      "z_status": "ND"
+    },
+    {
+      "axis_id": "TAV-01S:P8",
+      "cross_sheet_identity_status": "ND",
+      "identity_scope": "WITHIN_SOURCE_SHEET_ONLY",
+      "level_ref": null,
+      "pillar_number_as_printed": 8,
+      "source_id": "TAV-01S",
+      "source_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "x_m": null,
+      "x_status": "ND",
+      "xyz_qualified": false,
+      "y_m": null,
+      "y_status": "ND",
+      "z_m": null,
+      "z_status": "ND"
+    },
+    {
+      "axis_id": "TAV-02S:P1",
+      "cross_sheet_identity_status": "ND",
+      "identity_scope": "WITHIN_SOURCE_SHEET_ONLY",
+      "level_ref": null,
+      "pillar_number_as_printed": 1,
+      "source_id": "TAV-02S",
+      "source_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+      "x_m": null,
+      "x_status": "ND",
+      "xyz_qualified": false,
+      "y_m": null,
+      "y_status": "ND",
+      "z_m": null,
+      "z_status": "ND"
+    },
+    {
+      "axis_id": "TAV-02S:P31",
+      "cross_sheet_identity_status": "ND",
+      "identity_scope": "WITHIN_SOURCE_SHEET_ONLY",
+      "level_ref": null,
+      "pillar_number_as_printed": 31,
+      "source_id": "TAV-02S",
+      "source_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+      "x_m": null,
+      "x_status": "ND",
+      "xyz_qualified": false,
+      "y_m": null,
+      "y_status": "ND",
+      "z_m": null,
+      "z_status": "ND"
+    },
+    {
+      "axis_id": "TAV-02S:P32",
+      "cross_sheet_identity_status": "ND",
+      "identity_scope": "WITHIN_SOURCE_SHEET_ONLY",
+      "level_ref": null,
+      "pillar_number_as_printed": 32,
+      "source_id": "TAV-02S",
+      "source_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+      "x_m": null,
+      "x_status": "ND",
+      "xyz_qualified": false,
+      "y_m": null,
+      "y_status": "ND",
+      "z_m": null,
+      "z_status": "ND"
+    },
+    {
+      "axis_id": "TAV-02S:P33",
+      "cross_sheet_identity_status": "ND",
+      "identity_scope": "WITHIN_SOURCE_SHEET_ONLY",
+      "level_ref": null,
+      "pillar_number_as_printed": 33,
+      "source_id": "TAV-02S",
+      "source_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+      "x_m": null,
+      "x_status": "ND",
+      "xyz_qualified": false,
+      "y_m": null,
+      "y_status": "ND",
+      "z_m": null,
+      "z_status": "ND"
+    },
+    {
+      "axis_id": "TAV-02S:P9",
+      "cross_sheet_identity_status": "ND",
+      "identity_scope": "WITHIN_SOURCE_SHEET_ONLY",
+      "level_ref": null,
+      "pillar_number_as_printed": 9,
+      "source_id": "TAV-02S",
+      "source_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+      "x_m": null,
+      "x_status": "ND",
+      "xyz_qualified": false,
+      "y_m": null,
+      "y_status": "ND",
+      "z_m": null,
+      "z_status": "ND"
+    }
+  ],
+  "result_digest": "sha256:47440f5bba683d166db725e993409b6be50469892e796ebd7d67237bf4a57ef4",
+  "schema": "CEW_NODE01_DOCUMENTARY_GRAPH_v1",
+  "semantic_limit": "DOCUMENTARY_GRAPH_ONLY_NO_3D_COORDINATES_NO_CAD_WRITE",
+  "source_reconciliation_digest": "sha256:b0d2105ee31723d3b603b74f5458509de4a663561380deb002fc4e53f61494d0",
+  "source_schema": "CEW_CAL01_DOCUMENTED_AXIS_RECONCILIATION_v2"
+}

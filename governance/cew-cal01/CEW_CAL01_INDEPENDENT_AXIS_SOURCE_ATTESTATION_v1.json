@@ -1,0 +1,146 @@
+{
+  "authority": {
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "cross_sheet_geometry_equivalence_authorized": false,
+    "engineering_authority_authorized": false,
+    "m0g_authorized": false,
+    "metric_calibration_authorized": false,
+    "primary_anchor_count": 0
+  },
+  "column_interaxes": {
+    "SG-T01-01": {
+      "axis_numbers": [
+        18,
+        19
+      ],
+      "column_axis_numbers_engineering_authority": false,
+      "evidence_crop": "TAV-01S_interaxis_405_longstrip_2.png",
+      "evidence_crop_sha256": "7627ed09cb2fc584f1098038328350b6545b7e0176f773551c197ee91d25a057",
+      "reading_provenance": "NEW_SOURCE_RASTER_VISUAL_REINSPECTION_NO_SECOND_PROFESSIONAL_SIGNOFF",
+      "source_id": "TAV-01S",
+      "source_tick_pair_px": [
+        [
+          1024,
+          5726
+        ],
+        [
+          1024,
+          6686
+        ]
+      ]
+    },
+    "SG-T02-01": {
+      "axis_numbers": [
+        32,
+        33
+      ],
+      "column_axis_numbers_engineering_authority": false,
+      "evidence_crop": "TAV-02S_chain_31_32_33.png",
+      "evidence_crop_sha256": "680024f1aa89f14b50d0ebd968822020bbb9f45ddd64cc1b56dd117531deb6c8",
+      "reading_provenance": "NEW_SOURCE_RASTER_VISUAL_REINSPECTION_NO_SECOND_PROFESSIONAL_SIGNOFF",
+      "source_id": "TAV-02S",
+      "source_tick_pair_px": [
+        [
+          486,
+          7806
+        ],
+        [
+          486,
+          8976
+        ]
+      ]
+    },
+    "SG-T02-02": {
+      "axis_numbers": [
+        31,
+        32
+      ],
+      "column_axis_numbers_engineering_authority": false,
+      "evidence_crop": "TAV-02S_chain_31_32_33.png",
+      "evidence_crop_sha256": "680024f1aa89f14b50d0ebd968822020bbb9f45ddd64cc1b56dd117531deb6c8",
+      "reading_provenance": "NEW_SOURCE_RASTER_VISUAL_REINSPECTION_NO_SECOND_PROFESSIONAL_SIGNOFF",
+      "source_id": "TAV-02S",
+      "source_tick_pair_px": [
+        [
+          486,
+          6308
+        ],
+        [
+          486,
+          7806
+        ]
+      ]
+    },
+    "SG-T02-05": {
+      "axis_numbers": [
+        9,
+        1
+      ],
+      "column_axis_numbers_engineering_authority": false,
+      "evidence_crop": "TAV-02S_horizontal_560.png",
+      "evidence_crop_sha256": "d24cc1d5fddb579672682717e07ba4d0cef0e21bc39f080bc9c91a140a4b4e9a",
+      "reading_provenance": "NEW_SOURCE_RASTER_VISUAL_REINSPECTION_NO_SECOND_PROFESSIONAL_SIGNOFF",
+      "source_id": "TAV-02S",
+      "source_tick_pair_px": [
+        [
+          4828,
+          3946
+        ],
+        [
+          6150,
+          3946
+        ]
+      ]
+    }
+  },
+  "date_local": "2026-12-04",
+  "excluded_measurements": {
+    "SG-T02-03": "BALCONY_PROJECTION_LENGTH",
+    "SG-T02-04": "BEAM_CROSS_SECTION_HEIGHT"
+  },
+  "non_column_interaxis": {
+    "SG-T01-02": {
+      "axis_numbers": [
+        8,
+        null
+      ],
+      "documented_value_m": 2.0,
+      "evidence_annotated_image": "TAV01_SG_T01_02_independent_reference_review.png",
+      "evidence_source_bounds_px": [
+        5600,
+        10850,
+        7350,
+        12850
+      ],
+      "evidence_unmodified_crop": "TAV01_SG_T01_02_unmodified_source_crop.png",
+      "evidence_unmodified_crop_pixel_sha256": "a1aabcab5b3b8dfdbf8e0ecfa8a6d355cf8f9038c4c9b63bf7ddd372282fa584",
+      "evidence_unmodified_crop_sha256": "ac984936fa39a18e942e5736624f919fa1c39b26be3df74949cdfe1477a8a6e8",
+      "note": "The 2.00 m dimension touches the axis of pillar 8 on one end and a further outside dimension/reference line on the other. The inspected extended raster shows no identified support at this second reference. Do not assert balcony projection, beam offset, structural interaxis, or second pillar identity without additional source evidence or professional validation.",
+      "object_kind_at_outboard_reference": "PENDING_TECHNICAL_VERIFICATION",
+      "review_status": "COLUMN_AXIS_TO_UNIDENTIFIED_EXTERNAL_REFERENCE",
+      "source_graphic_axis_at_a": "PILLAR_8_AXIS",
+      "source_graphic_axis_at_b": "OUTBOARD_REFERENCE_LINE_NO_COLUMN_IDENTIFIED_IN_INSPECTED_STRIP",
+      "source_id": "TAV-01S",
+      "source_tick_pair_px": [
+        [
+          6346,
+          11837
+        ],
+        [
+          6875,
+          11837
+        ]
+      ]
+    }
+  },
+  "program": "CEW-CAL-01",
+  "review_scope": "INDEPENDENT_SOURCE_RASTER_VISUAL_REINSPECTION_WITH_FAIL_CLOSED_GEOMETRIC_CONTRACTS",
+  "schema": "CEW_CAL01_INDEPENDENT_AXIS_SOURCE_ATTESTATION_v1",
+  "scope_ruling": "Five valid primary numeric linear readings remain unchanged, but only four have both endpoints source-visually associated with numbered pillar axes; SG-T01-02 is a dimensional offset to an unidentified exterior line, not a proven column-to-column interaxis.",
+  "source_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+  "source_raster_pixel_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  }
+}

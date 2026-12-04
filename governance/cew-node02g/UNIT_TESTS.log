@@ -1,0 +1,13 @@
+test_dpi_gate (test_portable.PortableContract.test_dpi_gate) ... ok
+test_exact_verified_source_routing (test_portable.PortableContract.test_exact_verified_source_routing) ... ok
+test_rejects_bad_main_boundary (test_portable.PortableContract.test_rejects_bad_main_boundary) ... ok
+test_rejects_duplicated_pdf_route (test_portable.PortableContract.test_rejects_duplicated_pdf_route) ... ok
+test_rejects_missing_node_picker (test_portable.PortableContract.test_rejects_missing_node_picker) ... ok
+test_rejects_missing_original_svg (test_portable.PortableContract.test_rejects_missing_original_svg) ... ok
+test_rejects_missing_raster (test_portable.PortableContract.test_rejects_missing_raster) ... ok
+test_rejects_residual_remote_links (test_portable.PortableContract.test_rejects_residual_remote_links) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

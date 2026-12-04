@@ -1,0 +1,13 @@
+test_import_identity_is_staged_and_pinned (test_real_host_qualification.RealHostQualificationContractTests.test_import_identity_is_staged_and_pinned) ... ok
+test_missing_original_workspace_fails_before_network (test_real_host_qualification.RealHostQualificationContractTests.test_missing_original_workspace_fails_before_network) ... ok
+test_no_report_written_on_incomplete_preflight (test_real_host_qualification.RealHostQualificationContractTests.test_no_report_written_on_incomplete_preflight) ... ok
+test_no_unverified_primary_substitute (test_real_host_qualification.RealHostQualificationContractTests.test_no_unverified_primary_substitute) ... ok
+test_original_http_contract_requires_pdf_exact_digest (test_real_host_qualification.RealHostQualificationContractTests.test_original_http_contract_requires_pdf_exact_digest) ... ok
+test_refuse_imported_fixture (test_real_host_qualification.RealHostQualificationContractTests.test_refuse_imported_fixture) ... ok
+test_refuse_wrong_viewer_import (test_real_host_qualification.RealHostQualificationContractTests.test_refuse_wrong_viewer_import) ... ok
+test_source_pins_and_no_auto_network (test_real_host_qualification.RealHostQualificationContractTests.test_source_pins_and_no_auto_network) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.004s
+
+OK

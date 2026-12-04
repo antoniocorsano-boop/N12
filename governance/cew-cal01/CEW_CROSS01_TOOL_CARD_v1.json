@@ -1,0 +1,20 @@
+{
+  "schema": "CEW_CROSS01_TOOL_CARD_v1",
+  "tool_id": "cew.cross.intersections",
+  "version": "1.0.0",
+  "owner_stage": "AXIS_CHAIN_CROSSING",
+  "implementation_module": "experiments.cew_cal01.crossing_engine",
+  "router_module": "experiments.cew_cal01.workflow_router",
+  "purpose": "Intersections between a source-observed structural-column axis extended along the drawing and a bounded dimension chain; each crossing must be close to the matching dimension tick.",
+  "mandatory_inputs": ["source_pixel_sha256", "source_bound_column_axis_centers_and_directions", "dimension_chain_line", "source_tick_pair", "human_verified_dimension_values", "pillar_label_source_witnesses"],
+  "possible_statuses": ["SOURCE_GEOMETRY_MATCH", "PENDING_GEOMETRIC_AXIS_WITNESS"],
+  "fail_closed_errors": ["SOURCE_DIGEST_MISMATCH", "PILLAR_LABEL_PROVENANCE_DRIFT", "AXIS_CHAIN_CROSSING_MISMATCH", "SOURCE_TICK_DRIFT", "UNAUTHORIZED_METRIC_AUTHORITY", "UNREVIEWED_METRIC_VALUE"],
+  "unresolved_source_inputs": ["SG-T01-01", "SG-T02-01", "SG-T02-02", "SG-T02-05"],
+  "qualified_current_source_case": "SG-T01-02",
+  "source_profile": "CEW-CAL-01 frozen primary rasters; generic geometric intersection kernel is reusable outside this profile.",
+  "not_automatic": ["source raster object detection", "professional signoff", "engineering approval", "canonical writing", "calibration", "cross-sheet inference"],
+  "cli": "python -m experiments.cew_cal01.crossing_engine --input INPUT.json --output RESULT.json --source-root FROZEN_RASTERS",
+  "offline": true,
+  "primary_anchor_count": 0,
+  "canonical_geometry_authorized": false
+}

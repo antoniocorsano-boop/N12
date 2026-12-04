@@ -1,0 +1,12 @@
+{
+  "schema": "CEW_NODE02B_PORTABLE_MANIFEST_v1",
+  "files": {
+    "docs/CEW_NODE02B_INTEGRATION_READINESS.md": "1892bea223c070ab59ac647b3f21a5762f84e497af9dce357ee9a936e4f0b154",
+    "experiments/cew_node02b/viewer_bridge.py": "ae288d69334b5da236ac35752508cb818d05e13a266f0f81cf7f82ffa75f2081",
+    "governance/CEW_NODE02B_HOST_READINESS_v1.json": "8bea07c628dd45f0823c4f6e132f81359e99b67291313eec015ed5d462e199c1",
+    "governance/CEW_NODE02B_LOCAL_TESTS.log": "b78b7050ffe2b0b3ff250c80e648de9cb0551771c2fb0638d01ecf0545fd7fef",
+    "governance/cew-node01/CEW_NODE01_GRAPH_REPLAY_v1.json": "45c241f2d698ec6a33dbf3470b08cb03f0545889f93334a494aaa37a3dad2140",
+    "tests/cew_node02b/test_browser.py": "0fdcc9e4560c8291dcfe6c95d3e49de18de23998247fc89fb2fa470df233794c",
+    "tests/cew_node02b/test_viewer_bridge.py": "913f837cb7234f6a8e5e7bb00d8433cb88069848821f61216f5ba549ab65fa9c"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "CEW_CROSS02_OFFLINE_MANIFEST_v1",
+  "files": {
+    "README.md": {
+      "bytes": 3083,
+      "sha256": "4ace790edec81596c2cb749faf2a9a0f4d1aa76cf91ad4316a7141fdeefa6e7f"
+    },
+    "CEW_CROSS02_REPLAY_v1.json": {
+      "bytes": 20371,
+      "sha256": "181edfbb4e6436619501f85532c061a58e4542c1fcc6fcf487d0a69cfe75e4ba"
+    },
+    "CEW_CROSS02_QUALIFICATION_v1.json": {
+      "bytes": 1596,
+      "sha256": "ad6e38b7fb8b8b74d9691c5f36e6b97c9c3f34b345cc275c2cfc8a8859943e51"
+    },
+    "CEW_CROSS02_TOOL_CARD_v1.json": {
+      "bytes": 1361,
+      "sha256": "2ca138ad8a1b90dec99650161d9384f9119e2600564b76f63038829fb5e13285"
+    },
+    "local_test.log": {
+      "bytes": 133,
+      "sha256": "811de12ca8967b7b4b2806c4675f21b4d603e8dbd79ec51574328ec7336771e6"
+    },
+    "portable_test.log": {
+      "bytes": 132,
+      "sha256": "1a67e4abfaeb71f043cbb6583b0aa0e9c21d03638666cf6bf1d2f96bf81a5cf4"
+    },
+    "experiments/cew_cal01/workflow_router.py": {
+      "bytes": 2856,
+      "sha256": "3afc51925810db3d7c1f9cabaa273094c30367298ef60d4b4fb08290ee78569a"
+    },
+    "experiments/cew_cal01/source_axis_bridge.py": {
+      "bytes": 7112,
+      "sha256": "ac2b5c2189facc2169d7a3d2c7d251e5caa435fac2d6d6a8deb0f56e69caad87"
+    },
+    "experiments/cew_cal01/crossing_engine.py": {
+      "bytes": 12499,
+      "sha256": "176690d8ca870063c4279dffff8b6b3f345ee19e8394782be95f3b65e3d3aa34"
+    },
+    "experiments/cew_cal01/source_axis_witness.py": {
+      "bytes": 5531,
+      "sha256": "e59ffa97cc33db48d1815e683c191a278fabd18f25ef41fd0b202c3aee167228"
+    },
+    "experiments/cew_cal01/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/cew_cal01/test_crossing_engine.py": {
+      "bytes": 6694,
+      "sha256": "4857f04917fb0283c2fec320f8b52f8bbfa337b64d69ad035f22b996dbd61dd0"
+    },
+    "tests/cew_cal01/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/cew_cal01/test_source_axis_bridge.py": {
+      "bytes": 7099,
+      "sha256": "042c947f031c3bdad3c99387fc01f90f075d5db78f5a1f48ccac7f186b596773"
+    },
+    "CEW_CROSS02_SG_T01_01_source_overlay.png": {
+      "bytes": 572832,
+      "sha256": "d2e4a183b8edb6976f00592a6c62d73073920ef60543c151d780866eebc92d58"
+    },
+    "CEW_CROSS02_SG_T02_02_source_overlay.png": {
+      "bytes": 498986,
+      "sha256": "ab5f71ece9906565be8b9be5cb63b703e135c4598e93c437e0d0752df6fe2d7d"
+    },
+    "CEW_CROSS02_SG_T02_05_source_overlay.png": {
+      "bytes": 423172,
+      "sha256": "aa4f6161b7924decb3cd014b1921f938985396ee4b59c576e04a9e66c4df76e6"
+    }
+  },
+  "source_rasters_not_bundled": true,
+  "frozen_source_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  }
+}

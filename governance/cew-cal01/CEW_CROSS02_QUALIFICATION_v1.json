@@ -1,0 +1,54 @@
+{
+  "schema": "CEW_CROSS02_QUALIFICATION_v1",
+  "program": "CEW-CAL-01",
+  "tool_id": "cew.cross.source-axis-acquisition",
+  "date_local": "2026-12-04",
+  "head_basis": "5526b6e9135732db3ebcd6e3f077a87ab8cafc84",
+  "new_source_witness_count": 7,
+  "reviewed_interaxes": 5,
+  "source_geometry_match_count": 5,
+  "pending_geometry_count": 0,
+  "fixed_two_metre_baseline_preserved": true,
+  "shared_pillar_32_witness_verified": true,
+  "source_pixel_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  },
+  "residuals_px": {
+    "SG-T01-01": [
+      7.0,
+      6.0
+    ],
+    "SG-T01-02": [],
+    "SG-T02-01": [
+      2.0,
+      0.0
+    ],
+    "SG-T02-02": [
+      4.5,
+      2.0
+    ],
+    "SG-T02-05": [
+      3.0,
+      2.0
+    ]
+  },
+  "high_priority_review": [
+    "SG-T01-01"
+  ],
+  "test_summary": {
+    "with_original_sources": "33/33 PASS",
+    "without_source_env": "20/20 PASS, 1 source-dependent class and 2 individual tests SKIP"
+  },
+  "source_replay_digest": "sha256:d6bc89e484ba3d75bbec1e5da587562cd6ed62ab0b00bc5f58934993b83d20f8",
+  "source_signoff_status": "PENDING_ALL_FIVE_CASES",
+  "authority": {
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "engineering_authority_effect": "NONE",
+    "m0g_authorized": false,
+    "metric_calibration_authorized": false,
+    "primary_anchor_count": 0
+  },
+  "next_gate": "SOURCE_VISUAL_INDEPENDENT_VERIFICATION_AND_PROFESSIONAL_REVIEW_THEN_SEPARATE_CALIBRATION_DECISION"
+}

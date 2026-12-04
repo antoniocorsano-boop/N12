@@ -1,0 +1,4 @@
+13/13 PASS — contract tests
+Chromium 390px: 31 -> 33 -> 32 PASS using original viewer DOM fixture
+Chromium 1200px: 31 -> 33 -> 32 PASS using original viewer DOM fixture
+NOT TESTED: actual legacy viewer runtime, real TAV-02S PageTransform, production deployment

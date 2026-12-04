@@ -1,0 +1,15 @@
+{
+  "schema": "CEW_NODE02_PORTABLE_PACKAGE_v1",
+  "read_only": true,
+  "graph_digest": "sha256:47440f5bba683d166db725e993409b6be50469892e796ebd7d67237bf4a57ef4",
+  "integration_into_cew_main_viewer": false,
+  "files": {
+    "cew_node02/build_review.py": "e92bb0d5c50b641a46aae50c4d8942e5ca65b8e87b1d99c4a48e7d6e7b82525b",
+    "cew_node02/test_review.py": "5fd98ba3df7726044d6c6c0e9e513e1acf7a222e5f23025f26422d1050bf7fbc",
+    "cew_node02/browser_test.py": "29a5a61d67fa28094eda700a8f4289f3de7ce7f250337ec726d40e0e55f06ba1",
+    "cew_node02/README.md": "5f2d27383fc1f677f85093156f80e6e2b04305fb904d3ff19edcaedacce565c1",
+    "CEW_NODE02_VISUAL_REVIEW.html": "68ddeade097100db887d88aa6015ad4dcdd9e5e87cd392039056eea075314e8e",
+    "CEW_NODE02_MOBILE_PROOF.png": "6848d75c76d799a616a0ff9d97d4ac42768430906edb99ffa6e2d1c402276b3c",
+    "CEW_NODE02_DESKTOP_PROOF.png": "afda3098875e21455078fa8df2b4fbdc3e28b51b66a7e0aa58d48a3b8ac4d0b1"
+  }
+}

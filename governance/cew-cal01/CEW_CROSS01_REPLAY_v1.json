@@ -1,0 +1,175 @@
+{
+  "authority": {
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "engineering_authority_effect": "NONE",
+    "m0g_authorized": false,
+    "metric_calibration_authorized": false,
+    "primary_anchor_count": 0
+  },
+  "exclusions": {
+    "SG-T02-03": "BALCONY_PROJECTION_LENGTH",
+    "SG-T02-04": "BEAM_CROSS_SECTION_HEIGHT"
+  },
+  "next_stage": "SOURCE_WITNESS_ACQUISITION_THEN_INDEPENDENT_PROFESSIONAL_REVIEW",
+  "pending_geometry_count": 4,
+  "purpose": "Geometry detection only; not a new signoff or a structural analysis.",
+  "relations": [
+    {
+      "canonical_geometry_authorized": false,
+      "canonical_write_authorized": false,
+      "documented_value_m": 4.05,
+      "eligible_for_metric_calibration": false,
+      "pillar_numbers_in_tick_order": [
+        18,
+        19
+      ],
+      "primary_anchor_authorized": false,
+      "reason": "EXACT_COLUMN_AXIS_CENTER_DIRECTION_AND_CHAIN_WITNESSES_NOT_YET_AVAILABLE",
+      "review_id": "SG-T01-01",
+      "source_id": "TAV-01S",
+      "source_tick_pair_px": [
+        [
+          1024,
+          5726
+        ],
+        [
+          1024,
+          6686
+        ]
+      ],
+      "status": "PENDING_GEOMETRIC_AXIS_WITNESS"
+    },
+    {
+      "axis_ids": [
+        "TAV01_P8_VERTICAL",
+        "TAV01_P4_VERTICAL"
+      ],
+      "canonical_geometry_authorized": false,
+      "canonical_write_authorized": false,
+      "chain_id": "T01_DIM_H_2M",
+      "crossings_px": [
+        [
+          6346.0,
+          11837.0
+        ],
+        [
+          6875.0,
+          11837.0
+        ]
+      ],
+      "documented_value_m": 2.0,
+      "eligible_for_metric_calibration": false,
+      "method": "INFINITE_AXIS_PROJECTION_ON_FINITE_DIMENSION_CHAIN_WITH_TICK_SNAP",
+      "metric_scale_fit": false,
+      "pillar_numbers_in_tick_order": [
+        8,
+        4
+      ],
+      "primary_anchor_authorized": false,
+      "professional_engineering_signoff": false,
+      "review_id": "SG-T01-02",
+      "source_id": "TAV-01S",
+      "source_tick_pair_px": [
+        [
+          6346,
+          11837
+        ],
+        [
+          6875,
+          11837
+        ]
+      ],
+      "status": "SOURCE_GEOMETRY_MATCH",
+      "tick_ids": [
+        "T01_A",
+        "T01_B"
+      ]
+    },
+    {
+      "canonical_geometry_authorized": false,
+      "canonical_write_authorized": false,
+      "documented_value_m": 4.95,
+      "eligible_for_metric_calibration": false,
+      "pillar_numbers_in_tick_order": [
+        32,
+        33
+      ],
+      "primary_anchor_authorized": false,
+      "reason": "EXACT_COLUMN_AXIS_CENTER_DIRECTION_AND_CHAIN_WITNESSES_NOT_YET_AVAILABLE",
+      "review_id": "SG-T02-01",
+      "source_id": "TAV-02S",
+      "source_tick_pair_px": [
+        [
+          486,
+          7806
+        ],
+        [
+          486,
+          8976
+        ]
+      ],
+      "status": "PENDING_GEOMETRIC_AXIS_WITNESS"
+    },
+    {
+      "canonical_geometry_authorized": false,
+      "canonical_write_authorized": false,
+      "documented_value_m": 6.25,
+      "eligible_for_metric_calibration": false,
+      "pillar_numbers_in_tick_order": [
+        31,
+        32
+      ],
+      "primary_anchor_authorized": false,
+      "reason": "EXACT_COLUMN_AXIS_CENTER_DIRECTION_AND_CHAIN_WITNESSES_NOT_YET_AVAILABLE",
+      "review_id": "SG-T02-02",
+      "source_id": "TAV-02S",
+      "source_tick_pair_px": [
+        [
+          486,
+          6308
+        ],
+        [
+          486,
+          7806
+        ]
+      ],
+      "status": "PENDING_GEOMETRIC_AXIS_WITNESS"
+    },
+    {
+      "canonical_geometry_authorized": false,
+      "canonical_write_authorized": false,
+      "documented_value_m": 5.6,
+      "eligible_for_metric_calibration": false,
+      "pillar_numbers_in_tick_order": [
+        9,
+        1
+      ],
+      "primary_anchor_authorized": false,
+      "reason": "EXACT_COLUMN_AXIS_CENTER_DIRECTION_AND_CHAIN_WITNESSES_NOT_YET_AVAILABLE",
+      "review_id": "SG-T02-05",
+      "source_id": "TAV-02S",
+      "source_tick_pair_px": [
+        [
+          4828,
+          3946
+        ],
+        [
+          6150,
+          3946
+        ]
+      ],
+      "status": "PENDING_GEOMETRIC_AXIS_WITNESS"
+    }
+  ],
+  "result_digest": "sha256:60b20fa09b70b0ccc80fba45f2b8437dedd7a10277047600649155299f48a9a0",
+  "reviewed_relation_count": 5,
+  "schema": "CEW_CROSS01_RESULT_v1",
+  "source_geometry_matched_count": 1,
+  "source_pixel_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  },
+  "stage": "AXIS_CHAIN_CROSSING",
+  "tool_id": "cew.cross.intersections"
+}

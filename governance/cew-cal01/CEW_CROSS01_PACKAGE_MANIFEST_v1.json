@@ -1,0 +1,60 @@
+{
+  "schema": "CEW_CROSS01_OFFLINE_PACKAGE_MANIFEST_v1",
+  "task": "CEW-CROSS-01",
+  "date": "2026-12-04",
+  "original_rasters_included": false,
+  "original_rasters_required_for_pixel_replay": true,
+  "frozen_source_pixel_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  },
+  "qualified_test_counts": {
+    "full_previous_and_new": 62,
+    "new": 20
+  },
+  "confirmed_source_crossings": 1,
+  "pending_source_crossings": 4,
+  "primary_anchor_count": 0,
+  "files": {
+    "README.md": {
+      "bytes": 3502,
+      "sha256": "eb52ecd07c73a5638789a57c8af27f591e02d78591741d9a4425fe889e787e38"
+    },
+    "experiments/cew_cal01/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "experiments/cew_cal01/crossing_engine.py": {
+      "bytes": 12499,
+      "sha256": "176690d8ca870063c4279dffff8b6b3f345ee19e8394782be95f3b65e3d3aa34"
+    },
+    "experiments/cew_cal01/workflow_router.py": {
+      "bytes": 2075,
+      "sha256": "236f1f1148d364267c7cabac35096064218166c40204b905a650ac6e82b3b7d3"
+    },
+    "tests/cew_cal01/test_crossing_engine.py": {
+      "bytes": 6694,
+      "sha256": "4857f04917fb0283c2fec320f8b52f8bbfa337b64d69ad035f22b996dbd61dd0"
+    },
+    "governance/cew-cal01/CEW_CROSS01_INPUT_v1.json": {
+      "bytes": 4266,
+      "sha256": "5e7388f0d22ac6aa1a0f241af8ffed357a122b406ce7234965ebc47f40d99b89"
+    },
+    "governance/cew-cal01/CEW_CROSS01_TOOL_CARD_v1.json": {
+      "bytes": 1607,
+      "sha256": "e023501e44736bf2914615e19f6449fda829614aa8d6dc504f1680e773ef70c6"
+    },
+    "evidence/CEW_CROSS01_REPLAY_v1.json": {
+      "bytes": 4669,
+      "sha256": "7ddd5ce9429c5a034eb935dfd30fde541061ea543effcb4ef99ab943cf1f0e09"
+    },
+    "evidence/CEW_CROSS01_TAV01_8_4_crossings.png": {
+      "bytes": 320547,
+      "sha256": "aad26d4f2c58d0669e59f29f989b363075d0c3cd14a6ce664488f636fe255bb7"
+    },
+    "evidence/combined_tests.log": {
+      "bytes": 9648,
+      "sha256": "496320846eaa4f941159d181210db9814f782eb0e249961e21d52f85778c981f"
+    }
+  }
+}

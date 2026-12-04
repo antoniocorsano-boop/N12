@@ -1,0 +1,30 @@
+{
+  "schema": "CEW_CROSS04_QUALIFICATION_v1",
+  "source_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  },
+  "local_unittest": "55/55 PASS with original frozen rasters",
+  "method": "nonoverlapping independent pixel strips near source-column section center; no dimension tick as fit target",
+  "source_witness_counts": {
+    "T01_P18": 3,
+    "T01_P19": 4
+  },
+  "findings": {
+    "T01_P18": {
+      "tick_discrepancy_px": 12.0651,
+      "leave_one_out_spread_px": 8.535
+    },
+    "T01_P19": {
+      "tick_discrepancy_px": 3.4221,
+      "leave_one_out_spread_px": 8.9182
+    }
+  },
+  "precision_clearance": "HOLD_TAV01_405_LONG_PROJECTION",
+  "other_cases": "CROSS03 classifications unchanged",
+  "professional_visual_confirmation_preserved": true,
+  "primary_anchor_count": 0,
+  "metric_calibration_authorized": false,
+  "canonical_geometry_authorized": false,
+  "engineering_authority_effect": "NONE"
+}

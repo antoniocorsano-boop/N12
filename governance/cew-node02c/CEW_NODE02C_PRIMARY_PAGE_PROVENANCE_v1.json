@@ -1,0 +1,62 @@
+{
+  "schema": "CEW_NODE02C_PRIMARY_PAGE_PROVENANCE_v1",
+  "primary_source": {
+    "source_id": "TAV-02S",
+    "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+    "path": "archive/documentazione_originaria/tavola2-2.pdf",
+    "git_blob_sha": "f29554feb301886888e018c51b163f3ee72f4bac",
+    "sha256": "cd03839589e60ee46b3fd398d6a9fabca1a446859e6693a47d0f83d0e930520f",
+    "size_bytes": 660309,
+    "content_hash_verified_via_github_exact_bytes": true,
+    "pdf_header": "%PDF-1.5",
+    "page_count": 1,
+    "media_box_pt": [
+      0,
+      0,
+      1683.72,
+      3099.24
+    ]
+  },
+  "derived_raster": {
+    "source_archive_file": "cew-cal01-structural-grid-primary-sources-02c637e4.zip",
+    "archive_entry": "TAV-02S-primary-300dpi.png",
+    "png_sha256": "3859ec89efdf40d6b3d1279d3509784849bb47f7c949a6a8113835e6586d642f",
+    "pixel_sha256_from_qualified_manifest": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+    "dimensions_px": [
+      7016,
+      12914
+    ],
+    "dpi": 300,
+    "verified_current_local_png_bytes": true
+  },
+  "view_only_registration": {
+    "kind": "TRANSIENT_AND_NONCANONICAL",
+    "page_review_readiness": "READY_WITH_SOURCE_PROVENANCE_AND_DISPLAY_FRAME",
+    "status": "NO_CROSS_VIEW_IDENTITY_NO_METRIC_GLOBAL_XYZ",
+    "canonical_page_registry_mutated": false,
+    "structural_xy_calibration_authorized": false,
+    "z_level_qualified": false,
+    "xyz_nodes_qualified": 0,
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false
+  },
+  "legacy_viewer": {
+    "branch": "checkpoint/cew-professional-document-workbench-v1-94f26d3",
+    "original_source_path": "scripts/cew_drawing_viewer.py",
+    "git_blob_sha": "b9ffd46fdf6a9e57c91d5df9ef1b0b461733feaa",
+    "recovery_policy": "VERBATIM_IN_ISOLATED_LEGACY_WORKSPACE"
+  },
+  "local_qualification": {
+    "unit_and_server_tests": "14/14 PASS",
+    "actual_legacy_viewer_html_generator": "PASS; exact original source blob b9ffd46fdf6a9e57c91d5df9ef1b0b461733feaa",
+    "original_viewer_browser_390px": "PASS; source-map fixture only",
+    "original_viewer_browser_1200px": "PASS; source-map fixture only",
+    "source_workspace_exact_module_used_in_local_browser_test": false,
+    "browser_real_http_navigation": "BLOCKED_BY_ADMINISTRATOR",
+    "browser_visual_input": "VERIFIED_RASTER_DATA_URI; display-only derivative",
+    "complete_product_integration": "HOLD; real historical SourceWorkspace not executed in browser replay",
+    "original_pdf_offline_locally_mounted": false,
+    "model_3d_xyz_qualified": false
+  },
+  "provenance_note": "Original PDF SHA256 calculated over exact bytes returned from immutable GitHub archive. The PDF bytes are not reproduced in the local test host; the primary PDF route fails closed if the exact original is not supplied. Raster verified with local archive SHA256."
+}

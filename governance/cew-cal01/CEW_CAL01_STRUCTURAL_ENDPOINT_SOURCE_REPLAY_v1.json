@@ -1,0 +1,357 @@
+{
+  "authority": {
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "engineering_authority_effect": "NONE",
+    "m0g_authorized": false,
+    "metric_calibration_authorized": false,
+    "primary_anchor_count": 0,
+    "structural_identity_authorized": false
+  },
+  "evidence_sha256": "sha256:8fae12c62176a254d60418558bab9194902512e14665bddfd0af7f015df43d51",
+  "graphic_tick_pair_observed_count": 5,
+  "machine_legacy_disagreement_count": 2,
+  "pending_source_object_identity_count": 5,
+  "program": "CEW-CAL-01",
+  "reviewed_location_count": 7,
+  "reviewed_relations": [
+    {
+      "binding": {
+        "binding_status": "SOURCE_TICK_PAIR_OBSERVED",
+        "endpoint_coords_px": [
+          [
+            1024,
+            5726
+          ],
+          [
+            1024,
+            6686
+          ]
+        ],
+        "metric_anchor_authorized": false,
+        "source_marker_scores": [
+          52,
+          53
+        ],
+        "span_px": 960,
+        "structural_reference_binding_status": "PENDING_OBJECT_IDENTIFICATION"
+      },
+      "corridor_id": "TAV-01S-EXT-V",
+      "legacy_detector_comparison": {
+        "consistent": true,
+        "endpoint_displacements_px": [
+          1.0,
+          1.0
+        ],
+        "tolerance_px": 12
+      },
+      "metric_anchor_authorized": false,
+      "orientation": "VERTICAL",
+      "property": "STRUCTURAL_GRID_LINEAR_DIMENSION",
+      "review_id": "SG-T01-01",
+      "reviewed_value_m": 4.05,
+      "source": "TAV-01S",
+      "source_object_authorized": false
+    },
+    {
+      "binding": {
+        "binding_status": "SOURCE_TICK_PAIR_OBSERVED",
+        "endpoint_coords_px": [
+          [
+            6346,
+            11837
+          ],
+          [
+            6875,
+            11837
+          ]
+        ],
+        "metric_anchor_authorized": false,
+        "source_marker_scores": [
+          40,
+          40
+        ],
+        "span_px": 529,
+        "structural_reference_binding_status": "PENDING_OBJECT_IDENTIFICATION"
+      },
+      "corridor_id": "TAV-01S-EXT-H",
+      "legacy_detector_comparison": {
+        "consistent": true,
+        "endpoint_displacements_px": [
+          1.0,
+          1.0
+        ],
+        "tolerance_px": 12
+      },
+      "metric_anchor_authorized": false,
+      "orientation": "HORIZONTAL",
+      "property": "STRUCTURAL_GRID_LINEAR_DIMENSION",
+      "review_id": "SG-T01-02",
+      "reviewed_value_m": 2.0,
+      "source": "TAV-01S",
+      "source_object_authorized": false
+    },
+    {
+      "binding": {
+        "binding_status": "SOURCE_TICK_PAIR_OBSERVED",
+        "endpoint_coords_px": [
+          [
+            486,
+            7806
+          ],
+          [
+            486,
+            8976
+          ]
+        ],
+        "metric_anchor_authorized": false,
+        "source_marker_scores": [
+          43,
+          37
+        ],
+        "span_px": 1170,
+        "structural_reference_binding_status": "PENDING_OBJECT_IDENTIFICATION"
+      },
+      "corridor_id": "TAV-02S-CHAIN-V",
+      "legacy_detector_comparison": {
+        "consistent": false,
+        "endpoint_displacements_px": [
+          555.16,
+          555.61
+        ],
+        "tolerance_px": 12
+      },
+      "metric_anchor_authorized": false,
+      "orientation": "VERTICAL",
+      "property": "STRUCTURAL_GRID_LINEAR_DIMENSION",
+      "review_id": "SG-T02-01",
+      "reviewed_value_m": 4.95,
+      "source": "TAV-02S",
+      "source_object_authorized": false
+    },
+    {
+      "binding": {
+        "binding_status": "SOURCE_TICK_PAIR_OBSERVED",
+        "endpoint_coords_px": [
+          [
+            486,
+            6308
+          ],
+          [
+            486,
+            7806
+          ]
+        ],
+        "metric_anchor_authorized": false,
+        "source_marker_scores": [
+          44,
+          43
+        ],
+        "span_px": 1498,
+        "structural_reference_binding_status": "PENDING_OBJECT_IDENTIFICATION"
+      },
+      "corridor_id": "TAV-02S-CHAIN-V",
+      "legacy_detector_comparison": {
+        "consistent": false,
+        "endpoint_displacements_px": [
+          699.72,
+          712.9
+        ],
+        "tolerance_px": 12
+      },
+      "metric_anchor_authorized": false,
+      "orientation": "VERTICAL",
+      "property": "STRUCTURAL_GRID_LINEAR_DIMENSION",
+      "review_id": "SG-T02-02",
+      "reviewed_value_m": 6.25,
+      "source": "TAV-02S",
+      "source_object_authorized": false
+    },
+    {
+      "metric_anchor_authorized": false,
+      "property": "BALCONY_PROJECTION_LENGTH",
+      "review_id": "SG-T02-03",
+      "reviewed_value": "1.5",
+      "source": "TAV-02S",
+      "source_object_authorized": false,
+      "status": "SOURCE_ENDPOINT_PENDING_NON_GRID"
+    },
+    {
+      "metric_anchor_authorized": false,
+      "property": "BEAM_CROSS_SECTION_HEIGHT",
+      "review_id": "SG-T02-04",
+      "reviewed_value": "70",
+      "source": "TAV-02S",
+      "source_object_authorized": false,
+      "status": "EXCLUDED_SECTION"
+    },
+    {
+      "binding": {
+        "binding_status": "SOURCE_TICK_PAIR_OBSERVED",
+        "endpoint_coords_px": [
+          [
+            4828,
+            3946
+          ],
+          [
+            6150,
+            3946
+          ]
+        ],
+        "metric_anchor_authorized": false,
+        "source_marker_scores": [
+          45,
+          43
+        ],
+        "span_px": 1322,
+        "structural_reference_binding_status": "PENDING_OBJECT_IDENTIFICATION"
+      },
+      "corridor_id": "TAV-02S-EXT-H",
+      "legacy_detector_comparison": {
+        "consistent": true,
+        "endpoint_displacements_px": [
+          0.0,
+          1.0
+        ],
+        "tolerance_px": 12
+      },
+      "metric_anchor_authorized": false,
+      "orientation": "HORIZONTAL",
+      "property": "STRUCTURAL_GRID_LINEAR_DIMENSION",
+      "review_id": "SG-T02-05",
+      "reviewed_value_m": 5.6,
+      "source": "TAV-02S",
+      "source_object_authorized": false
+    }
+  ],
+  "schema": "CEW_CAL01_PRIMARY_SOURCE_ENDPOINT_OBSERVATIONS_v1",
+  "source_corridors": {
+    "TAV-01S-EXT-H": {
+      "axis": "HORIZONTAL",
+      "axis_window": [
+        6000,
+        7200
+      ],
+      "cross_coordinate_px": 11837,
+      "cross_strip": [
+        11820,
+        11860
+      ],
+      "min_ink": 28,
+      "source_id": "TAV-01S",
+      "ticks": [
+        {
+          "axis_coordinate_px": 6346,
+          "ink_score": 40
+        },
+        {
+          "axis_coordinate_px": 6875,
+          "ink_score": 40
+        }
+      ]
+    },
+    "TAV-01S-EXT-V": {
+      "axis": "VERTICAL",
+      "axis_window": [
+        5400,
+        6850
+      ],
+      "cross_coordinate_px": 1024,
+      "cross_strip": [
+        980,
+        1050
+      ],
+      "min_ink": 38,
+      "source_id": "TAV-01S",
+      "ticks": [
+        {
+          "axis_coordinate_px": 5726,
+          "ink_score": 52
+        },
+        {
+          "axis_coordinate_px": 6686,
+          "ink_score": 53
+        }
+      ]
+    },
+    "TAV-02S-CHAIN-V": {
+      "axis": "VERTICAL",
+      "axis_window": [
+        5100,
+        9300
+      ],
+      "cross_coordinate_px": 486,
+      "cross_strip": [
+        440,
+        510
+      ],
+      "min_ink": 34,
+      "source_id": "TAV-02S",
+      "ticks": [
+        {
+          "axis_coordinate_px": 5348,
+          "ink_score": 60
+        },
+        {
+          "axis_coordinate_px": 6308,
+          "ink_score": 44
+        },
+        {
+          "axis_coordinate_px": 7806,
+          "ink_score": 43
+        },
+        {
+          "axis_coordinate_px": 8976,
+          "ink_score": 37
+        }
+      ]
+    },
+    "TAV-02S-EXT-H": {
+      "axis": "HORIZONTAL",
+      "axis_window": [
+        4600,
+        6400
+      ],
+      "cross_coordinate_px": 3946,
+      "cross_strip": [
+        3910,
+        4000
+      ],
+      "min_ink": 32,
+      "source_id": "TAV-02S",
+      "ticks": [
+        {
+          "axis_coordinate_px": 4828,
+          "ink_score": 45
+        },
+        {
+          "axis_coordinate_px": 6150,
+          "ink_score": 43
+        }
+      ]
+    }
+  },
+  "source_pixel_digests": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  },
+  "tav02_shared_chain": {
+    "cross_sheet_equivalence_authorized": false,
+    "relation_ids": [
+      "SG-T02-02",
+      "SG-T02-01"
+    ],
+    "shared_terminal_tick": true,
+    "source_grid_identity_status": "PENDING_SOURCE_OBJECT_VALIDATION",
+    "source_pixel_ratio_check": {
+      "calibration_authorized": false,
+      "ratios_px_per_m": [
+        239.68,
+        236.36364
+      ],
+      "relative_spread": 0.013933,
+      "status": "SOURCE_PIXEL_RATIO_CONSISTENT_DIAGNOSTIC_ONLY",
+      "tolerance": 0.03
+    }
+  }
+}
