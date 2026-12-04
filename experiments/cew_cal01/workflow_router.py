@@ -13,6 +13,17 @@ from experiments.cew_cal01.crossing_engine import cross_axes_and_chains,select_s
 def route(request:dict)->dict:
     stage=request.get('stage')
     if not isinstance(stage,str):raise ValueError('STAGE_REQUIRED')
+    if stage=='DIRECTION_SENSITIVITY_QUALIFICATION':
+        evidence=request.get('source_replay')
+        if evidence is None:
+            return {'status':'EVIDENCE_REQUIRED',
+                    'tool_id':'cew.cross.direction-sensitivity',
+                    'mandatory_evidence':['source_replay_with_frozen_source_sha'],
+                    'metric_calibration_authorized':False}
+        if not isinstance(evidence,dict):raise ValueError('SOURCE_REPLAY_INVALID')
+        from experiments.cew_cal01.crossing_engine import SOURCE_SHA
+        from experiments.cew_cal01.direction_sensitivity import qualify_directions
+        return qualify_directions(evidence,expected_source_sha=SOURCE_SHA)
     if stage=='SOURCE_AXIS_WITNESS_ACQUISITION':
         evidence=request.get('source_evidence')
         source_root=request.get('source_root')

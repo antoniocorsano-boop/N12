@@ -1,0 +1,32 @@
+{
+  "authority": {
+    "canonical_geometry_authorized": false,
+    "metric_calibration_authorized": false,
+    "primary_anchor_count": 0
+  },
+  "controls": [
+    "no_auto_global_scale_fit",
+    "no_historical_affine",
+    "no_automatic_pillar_label_guess",
+    "no_engineering_signoff",
+    "no_canonical_write"
+  ],
+  "limitation": "The ±1 pixel per source-stroke endpoint sensitivity is a scenario, not a measured confidence bound; source direction uncertainty remains a separate professional consideration.",
+  "module": "experiments.cew_cal01.direction_sensitivity",
+  "produces": [
+    "one_pixel_endpoint_direction_sensitivity",
+    "long_projection_risk",
+    "per_relation_review_hold"
+  ],
+  "requires": [
+    "complete_CROSS02_source_replay",
+    "frozen_source_pixel_sha",
+    "source_axis_witnesses",
+    "original_engineering_authority_closed"
+  ],
+  "routed_by": "experiments.cew_cal01.workflow_router.route",
+  "schema": "CEW_TOOL_CARD_v1",
+  "stage": "DIRECTION_SENSITIVITY_QUALIFICATION",
+  "tool_id": "cew.cross.direction-sensitivity",
+  "version": "1.0.0"
+}

@@ -85,7 +85,7 @@
     "code_sha256": "4a3311ce4231fb2742ffd79747f14bf0c70ccb8500a8c51e9f9c72c44280275c",
     "test_sha256": "521d54202225e21c68c7b40b6c3e49ca1c5a142663b268477b0bc3ffa04a88d1"
   },
-  "next_priority": "INDEPENDENT_SOURCE_AXIS_DIRECTION_AND_LONG_RANGE_EXTRAPOLATION_REVIEW_THEN_EXPLICIT_PROFESSIONAL_FIVE_RELATION_SIGNOFF; NO_GLOBAL_FIT",
+  "next_priority": "SOURCE_BASED_LONG_RANGE_AXIS_ORIENTATION_WITH_SPATIALLY_SEPARATED_WITNESSES_FOR_18_19_AND_8_4; CONTINUE_PROFESSIONAL_DOCUMENTAL_REVIEW; NO_METRIC_FIT",
   "semantic_confirmation": {
     "human_receipt_path": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json",
     "reviewed_relation_count": 5,
@@ -316,5 +316,54 @@
     "canonical_geometry_authorized": false,
     "library_path": "/Civil Existing Workflow/CEW-CROSS-02",
     "archive_sha256": "5c5ddf09be759cd89f391a799bbd4c8e080ad98702001ad7855ee94494e833fa"
+  },
+  "crossing_engine_v3": {
+    "tool_id": "cew.cross.direction-sensitivity",
+    "version": "1.0.0",
+    "stage": "DIRECTION_SENSITIVITY_QUALIFICATION",
+    "tool_card_path": "governance/cew-cal01/CEW_CROSS03_TOOL_CARD_v1.json",
+    "source_module": "experiments/cew_cal01/direction_sensitivity.py",
+    "router_module": "experiments/cew_cal01/workflow_router.py",
+    "evidence_path": "governance/cew-cal01/CEW_CROSS03_DIRECTION_SENSITIVITY_v1.json",
+    "visual_confirmation_receipt_path": "governance/cew-cal01/CEW_CROSS03_HUMAN_VISUAL_FEEDBACK_v1.json",
+    "outcome_digest": "sha256:5a65b0e852a6f662616a1cbaf7235944e9a77d4aaa3eebe4487352b153937c91",
+    "professional_visual_confirmations": 4,
+    "visual_confirmed_ids": [
+      "SG-T01-01",
+      "SG-T02-02",
+      "SG-T02-01",
+      "SG-T02-05"
+    ],
+    "earlier_source_review": [
+      "SG-T01-02"
+    ],
+    "hold_long_projection": [
+      "SG-T01-01"
+    ],
+    "short_projection_diagnostic_stable": [
+      "SG-T02-01",
+      "SG-T02-02",
+      "SG-T02-05"
+    ],
+    "direction_not_independently_stress_tested": [
+      "SG-T01-02"
+    ],
+    "local_tests": "47/47 PASS (raster-backed historical tests and new sensitivity tests)",
+    "source_raster_integrity": "Previously qualified full raster and ROI hashes still checked by original test suite",
+    "qualification_scope": "DIAGNOSTIC_DIRECTION_SENSITIVITY_ONLY",
+    "presumed_endpoint_position_error_px": 1,
+    "sensitivity_budget_px": 12,
+    "long_projection_envelope_px": {
+      "T01_P18": 113.1613,
+      "T01_P19": 75.5714
+    },
+    "precision_claim": "NONE; sensitivity assumption is not measured uncertainty",
+    "engineering_signoff_authorized": false,
+    "professional_review_packet_unchanged": true,
+    "metric_calibration_authorized": false,
+    "primary_anchor_count": 0,
+    "canonical_geometry_authorized": false,
+    "package_sha256": "a5a8e2aaa5c642a4a39404b5cc4b82afc49ac0332ae6c84897e20b513936cc1b",
+    "library_path": "/Civil Existing Workflow/CEW-CROSS-03"
   }
 }

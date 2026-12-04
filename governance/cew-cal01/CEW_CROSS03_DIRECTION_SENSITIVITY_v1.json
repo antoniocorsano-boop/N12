@@ -1,0 +1,209 @@
+{
+  "authority": {
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "engineering_authority_effect": "NONE",
+    "m0g_authorized": false,
+    "metric_calibration_authorized": false,
+    "primary_anchor_count": 0
+  },
+  "diagnostic_budget_px": 12.0,
+  "endpoint_localization_assumption_px": 1.0,
+  "hold_long_projection_count": 1,
+  "not_independently_stress_tested_count": 1,
+  "previous_replay_digest": "sha256:d6bc89e484ba3d75bbec1e5da587562cd6ed62ab0b00bc5f58934993b83d20f8",
+  "professional_statement_type": "SOURCE_OVERLAY_CORRECTNESS_NOT_STRUCTURAL_DESIGN_SIGNOFF",
+  "result_digest": "sha256:5a65b0e852a6f662616a1cbaf7235944e9a77d4aaa3eebe4487352b153937c91",
+  "results": [
+    {
+      "canonical_write_authorized": false,
+      "direction_sensitivity_verdict": "HOLD_LONG_PROJECTION_DIRECTION_EVIDENCE_INSUFFICIENT",
+      "documented_interaxis_m": 4.05,
+      "endpoint_checks": [
+        {
+          "assumed_endpoint_pixel_localization_px": 1.0,
+          "diagnostic_direction_displacement_px": 105.1613,
+          "diagnostic_max_angle_error_degrees": 1.84761,
+          "diagnostic_total_envelope_px": 113.1613,
+          "observed_tick_residual_px": 7.0,
+          "pillar_number": 18,
+          "projection_length_px": 3260.0,
+          "sensitivity_model": "NON_PROBABILISTIC_ONE_PIXEL_ENDPOINT_PERTURBATION",
+          "source_based_orientation_fully_validated": false,
+          "source_roi_sha256": "4559c0891b119974426a47bdc6e3923db9c5f1a8d7d3afb287b4c4990a7ed3df",
+          "source_stroke_span_px": 62.0,
+          "witness_key": "T01_P18"
+        },
+        {
+          "assumed_endpoint_pixel_localization_px": 1.0,
+          "diagnostic_direction_displacement_px": 68.5714,
+          "diagnostic_max_angle_error_degrees": 1.169139,
+          "diagnostic_total_envelope_px": 75.5714,
+          "observed_tick_residual_px": 6.0,
+          "pillar_number": 19,
+          "projection_length_px": 3360.0,
+          "sensitivity_model": "NON_PROBABILISTIC_ONE_PIXEL_ENDPOINT_PERTURBATION",
+          "source_based_orientation_fully_validated": false,
+          "source_roi_sha256": "c571c88545a81120851450bdd1b93352c145c118be084f38c4f0990eef015ec9",
+          "source_stroke_span_px": 98.0,
+          "witness_key": "T01_P19"
+        }
+      ],
+      "engineering_signoff_authorized": false,
+      "metric_calibration_authorized": false,
+      "primary_anchor_authorized": false,
+      "review_id": "SG-T01-01",
+      "source_id": "TAV-01S",
+      "visual_confirmation_status": "EXPLICIT_USER_VISUAL_CONFIRMATION_OF_SHOWN_OVERLAY"
+    },
+    {
+      "canonical_write_authorized": false,
+      "direction_sensitivity_verdict": "VISUAL_VALIDATED_DIRECTION_WITNESS_NOT_INDEPENDENTLY_STRESS_TESTED",
+      "documented_interaxis_m": 2.0,
+      "endpoint_checks": [],
+      "engineering_signoff_authorized": false,
+      "metric_calibration_authorized": false,
+      "primary_anchor_authorized": false,
+      "review_id": "SG-T01-02",
+      "source_id": "TAV-01S",
+      "visual_confirmation_status": "PREVIOUS_SOURCE_REVIEW_CORROBORATION"
+    },
+    {
+      "canonical_write_authorized": false,
+      "direction_sensitivity_verdict": "SHORT_PROJECTION_DIAGNOSTIC_STABLE_PENDING_ENGINEERING_REVIEW",
+      "documented_interaxis_m": 4.95,
+      "endpoint_checks": [
+        {
+          "assumed_endpoint_pixel_localization_px": 1.0,
+          "diagnostic_direction_displacement_px": 3.3435,
+          "diagnostic_max_angle_error_degrees": 0.874677,
+          "diagnostic_total_envelope_px": 6.3435,
+          "observed_tick_residual_px": 2.0,
+          "pillar_number": 32,
+          "projection_length_px": 219.0,
+          "sensitivity_model": "NON_PROBABILISTIC_ONE_PIXEL_ENDPOINT_PERTURBATION",
+          "source_based_orientation_fully_validated": false,
+          "source_roi_sha256": "ea4439290e44aa393f958b2a86f8dc29811edadca1f5a17bac0db306a35e42e2",
+          "source_stroke_span_px": 131.0,
+          "witness_key": "T02_P32"
+        },
+        {
+          "assumed_endpoint_pixel_localization_px": 1.0,
+          "diagnostic_direction_displacement_px": 8.449,
+          "diagnostic_max_angle_error_degrees": 2.337306,
+          "diagnostic_total_envelope_px": 9.449,
+          "observed_tick_residual_px": 0.0,
+          "pillar_number": 33,
+          "projection_length_px": 207.0,
+          "sensitivity_model": "NON_PROBABILISTIC_ONE_PIXEL_ENDPOINT_PERTURBATION",
+          "source_based_orientation_fully_validated": false,
+          "source_roi_sha256": "e1d0d95e74f356e00f90892d4d9513d76b77ffd77c83b5f7d6f9170843879cc3",
+          "source_stroke_span_px": 49.0,
+          "witness_key": "T02_P33"
+        }
+      ],
+      "engineering_signoff_authorized": false,
+      "metric_calibration_authorized": false,
+      "primary_anchor_authorized": false,
+      "review_id": "SG-T02-01",
+      "source_id": "TAV-02S",
+      "visual_confirmation_status": "EXPLICIT_USER_VISUAL_CONFIRMATION_OF_SHOWN_OVERLAY"
+    },
+    {
+      "canonical_write_authorized": false,
+      "direction_sensitivity_verdict": "SHORT_PROJECTION_DIAGNOSTIC_STABLE_PENDING_ENGINEERING_REVIEW",
+      "documented_interaxis_m": 6.25,
+      "endpoint_checks": [
+        {
+          "assumed_endpoint_pixel_localization_px": 1.0,
+          "diagnostic_direction_displacement_px": 4.9524,
+          "diagnostic_max_angle_error_degrees": 1.363928,
+          "diagnostic_total_envelope_px": 10.4524,
+          "observed_tick_residual_px": 4.5,
+          "pillar_number": 31,
+          "projection_length_px": 208.0,
+          "sensitivity_model": "NON_PROBABILISTIC_ONE_PIXEL_ENDPOINT_PERTURBATION",
+          "source_based_orientation_fully_validated": false,
+          "source_roi_sha256": "10c98015a112f90f9eaee1617a474711a039da5b007a5fc8ad8d316b5538ef91",
+          "source_stroke_span_px": 84.0,
+          "witness_key": "T02_P31"
+        },
+        {
+          "assumed_endpoint_pixel_localization_px": 1.0,
+          "diagnostic_direction_displacement_px": 3.3435,
+          "diagnostic_max_angle_error_degrees": 0.874677,
+          "diagnostic_total_envelope_px": 6.3435,
+          "observed_tick_residual_px": 2.0,
+          "pillar_number": 32,
+          "projection_length_px": 219.0,
+          "sensitivity_model": "NON_PROBABILISTIC_ONE_PIXEL_ENDPOINT_PERTURBATION",
+          "source_based_orientation_fully_validated": false,
+          "source_roi_sha256": "ea4439290e44aa393f958b2a86f8dc29811edadca1f5a17bac0db306a35e42e2",
+          "source_stroke_span_px": 131.0,
+          "witness_key": "T02_P32"
+        }
+      ],
+      "engineering_signoff_authorized": false,
+      "metric_calibration_authorized": false,
+      "primary_anchor_authorized": false,
+      "review_id": "SG-T02-02",
+      "source_id": "TAV-02S",
+      "visual_confirmation_status": "EXPLICIT_USER_VISUAL_CONFIRMATION_OF_SHOWN_OVERLAY"
+    },
+    {
+      "canonical_write_authorized": false,
+      "direction_sensitivity_verdict": "SHORT_PROJECTION_DIAGNOSTIC_STABLE_PENDING_ENGINEERING_REVIEW",
+      "documented_interaxis_m": 5.6,
+      "endpoint_checks": [
+        {
+          "assumed_endpoint_pixel_localization_px": 1.0,
+          "diagnostic_direction_displacement_px": 7.1429,
+          "diagnostic_max_angle_error_degrees": 1.363928,
+          "diagnostic_total_envelope_px": 11.1429,
+          "observed_tick_residual_px": 3.0,
+          "pillar_number": 9,
+          "projection_length_px": 300.0,
+          "sensitivity_model": "NON_PROBABILISTIC_ONE_PIXEL_ENDPOINT_PERTURBATION",
+          "source_based_orientation_fully_validated": false,
+          "source_roi_sha256": "d947b7e32b41485c25155a1b7a47c97e5fdfc489c0252e0a81ef6bdc6adbbc5a",
+          "source_stroke_span_px": 84.0,
+          "witness_key": "T02_P9"
+        },
+        {
+          "assumed_endpoint_pixel_localization_px": 1.0,
+          "diagnostic_direction_displacement_px": 4.9189,
+          "diagnostic_max_angle_error_degrees": 0.77422,
+          "diagnostic_total_envelope_px": 7.9189,
+          "observed_tick_residual_px": 2.0,
+          "pillar_number": 1,
+          "projection_length_px": 364.0,
+          "sensitivity_model": "NON_PROBABILISTIC_ONE_PIXEL_ENDPOINT_PERTURBATION",
+          "source_based_orientation_fully_validated": false,
+          "source_roi_sha256": "5f422b635869b028247cde027000502c77e47832bc93765310943a2c17f45202",
+          "source_stroke_span_px": 148.0,
+          "witness_key": "T02_P1"
+        }
+      ],
+      "engineering_signoff_authorized": false,
+      "metric_calibration_authorized": false,
+      "primary_anchor_authorized": false,
+      "review_id": "SG-T02-05",
+      "source_id": "TAV-02S",
+      "visual_confirmation_status": "EXPLICIT_USER_VISUAL_CONFIRMATION_OF_SHOWN_OVERLAY"
+    }
+  ],
+  "schema": "CEW_CROSS03_DIRECTION_SENSITIVITY_v1",
+  "short_projection_diagnostic_stable_count": 3,
+  "source_pixel_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  },
+  "tool_id": "cew.cross.direction-sensitivity",
+  "visual_confirmation_scope": [
+    "SG-T01-01",
+    "SG-T02-01",
+    "SG-T02-02",
+    "SG-T02-05"
+  ],
+  "visual_confirmed_count": 4
+}

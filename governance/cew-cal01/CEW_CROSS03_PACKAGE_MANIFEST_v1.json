@@ -1,0 +1,44 @@
+{
+  "files": {
+    "README.md": {
+      "sha256": "aae83a45f35fdb862917149f77224f5a6af68032f672d40edb4aa632332b21f8",
+      "size": 1441
+    },
+    "evidence/cumulative_test.log": {
+      "sha256": "1caa229677a3974c1c4312a147b00115e6eb5c635661c5c022d9e6aaf6c22b68",
+      "size": 99
+    },
+    "experiments/cew_cal01/direction_sensitivity.py": {
+      "sha256": "38c0ba1724f925423604d5a753c62307e58af9cf46626d0535db09c665e45215",
+      "size": 8896
+    },
+    "experiments/cew_cal01/workflow_router.py": {
+      "sha256": "6186bfbf5c9042bbd99f05e273f952a85b8dc94ec73bc1532f3b0943acf92dbb",
+      "size": 3551
+    },
+    "governance/cew-cal01/CEW_CROSS03_DIRECTION_SENSITIVITY_v1.json": {
+      "sha256": "4830423df0a8cf3e34d7bcc192fb6a55ed3ee86117b37241db8d886df66b1071",
+      "size": 9221
+    },
+    "governance/cew-cal01/CEW_CROSS03_HUMAN_VISUAL_FEEDBACK_v1.json": {
+      "sha256": "4ff8a4dfe6b840e5b2e02c8fcbb6152ed6f75034aae4b0f028a20098ee43acb0",
+      "size": 1851
+    },
+    "governance/cew-cal01/CEW_CROSS03_QUALIFICATION_v1.json": {
+      "sha256": "5fc327dec933dba34911e543e2f4e5b03aee100070d3d843e47b3dd80dc4d389",
+      "size": 2106
+    },
+    "governance/cew-cal01/CEW_CROSS03_TOOL_CARD_v1.json": {
+      "sha256": "fd5ee44c0b536068e17ca911ed3a90cccaae164f7e8eb507ff8e34fa90a7f34b",
+      "size": 1078
+    },
+    "tests/cew_cal01/test_direction_sensitivity.py": {
+      "sha256": "9180b7bb29234ad032a196584ae43c8a2d8817e1fd93578286fd159639398f32",
+      "size": 5466
+    }
+  },
+  "primary_anchor_count": 0,
+  "schema": "CEW_CROSS03_LOCAL_MANIFEST_v1",
+  "status": "LOCAL_VALIDATED",
+  "test_count": 47
+}
