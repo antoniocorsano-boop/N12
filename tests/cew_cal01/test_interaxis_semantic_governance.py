@@ -31,19 +31,31 @@ class TestColumnInteraxisHumanGovernance(unittest.TestCase):
         self.assertEqual(groups["SG-T02-04"]["property"], "BEAM_CROSS_SECTION_HEIGHT")
         self.assertEqual(groups["SG-T02-04"]["calibration_role"], "SECTION_MEASURE")
 
-    def test_all_interaxis_groups_reconcile_without_promoting_anchors(self):
+    def test_original_human_semantics_and_source_exception_remain_traceable(self):
         rows = self.receipt["confirmed_relations"]
         groups = {r["review_group_id"]: r for source in self.summary["sources"] for r in source["candidate_location_groups"]}
+        self.assertEqual(len(rows), 5)
         for row in rows:
             group = groups[row["review_id"]]
             self.assertEqual(group["source_tick_pair_px"], row["source_tick_pair_px"])
-            self.assertEqual(group["human_interaxis_semantics"], "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING")
-            self.assertEqual(group["human_semantic_confirmation"], "CONFIRMED")
+            if row["review_id"] == "SG-T01-02":
+                self.assertEqual(group["previous_human_general_interaxis_assertion"], "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING")
+                self.assertEqual(group["human_interaxis_semantics"], "NOT_DEMONSTRATED_AS_COLUMN_TO_COLUMN_INTERAXIS")
+                self.assertEqual(group["source_independent_qualification"], "COLUMN_AXIS_8_TO_UNIDENTIFIED_OUTBOARD_REFERENCE_HOLD")
+                self.assertEqual(group["human_reading"], "2.00 m")
+                self.assertIsNone(group["second_pillar_number"])
+            else:
+                self.assertEqual(group["human_interaxis_semantics"], "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING")
+                self.assertEqual(group["human_semantic_confirmation"], "CONFIRMED")
             self.assertFalse(group["eligible_for_structural_grid_spacing"])
             self.assertFalse(group["eligible_for_metric_calibration"])
             self.assertFalse(group["primary_anchor_authorized"])
-        self.assertEqual(self.summary["human_review"]["column_interaxis_semantics_confirmed_count"], 5)
-        self.assertEqual(self.summary["human_review"]["structural_grid_spacing_promoted_count"], 0)
+        review = self.summary["human_review"]
+        self.assertTrue(review["original_general_interaxis_human_statement_preserved"])
+        self.assertEqual(review["original_general_interaxis_candidate_count"], 5)
+        self.assertEqual(review["column_interaxis_semantics_confirmed_count"], 4)
+        self.assertEqual(review["column_axis_to_external_reference_count"], 1)
+        self.assertEqual(review["structural_grid_spacing_promoted_count"], 0)
 
     def test_closed_geometry_and_source_axis_identity(self):
         self.assertEqual(self.checkpoint["blocked"]["primary_anchor_count"], 0)
