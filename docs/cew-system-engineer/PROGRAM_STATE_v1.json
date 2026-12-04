@@ -5,16 +5,16 @@
   "issue": 196,
   "implementation_pr": 187,
   "implementation_head_at_design_capture": "8892c24342a8f033c7cd4f914486d00a38d54b10",
-  "program_status": "P1_NODE02D_LOCAL_HTTP_ORIGINAL_VIEWER_VERIFIED_FULL_HISTORICAL_WORKSPACE_HOLD",
+  "program_status": "P1_NODE02E_EXACT_SOURCE_MATERIALIZER_TESTED_FULL_PRODUCT_HOLD",
   "execution_rule": "WIP_CODE=1_WITH_TWO_COORDINATED_DESIGN_STREAMS",
   "streams": {
     "technical": {
-      "status": "NODE01_GRAPH_REUSED_XYZ_ND_STALE_ARTIFACT_ID_13168600387_404_CAUSE_DIAGNOSED",
-      "next": "RECOVER_PREDECESSOR_INTERSOURCE_ARTIFACT_SAME_DIGEST_BEFORE_RERUN; DO_NOT_USE_UNVERIFIED_REPLACEMENT"
+      "status": "NODE01_GRAPH_REUSED_NODE02E_SOURCE_HASH_AND_PAGE_GATES_TESTED_ARTIFACT_CI_404_UNRESOLVED",
+      "next": "RECOVER_ARTIFACT_13168600387_ONLY_IF_EXACT_SHA_MATCH; KEEP_REMOTE_JOB_HOLD"
     },
     "professional": {
-      "status": "NODE02D_LOCAL_REAL_VIEWER_HTTP_200_RASTER_PASS_HISTORICAL_WORKSPACE_IDENTITIES_GATE_ADDED",
-      "next": "EXECUTE_9_BLOB_VERIFIED_ORIGINAL_SOURCE_WORKSPACE_WITH_MATERIALIZED_PRIMARY_PDF_AND_BROWSER"
+      "status": "NODE02E_HISTORICAL_WORKSPACE_ISOLATION_AND_PRIMARY_PDF_ACQUISITION_CODE_TESTED",
+      "next": "EXECUTE_9_BLOB_FULL_HOST_ON_CHECKOUT_WITH_REAL_PDF_AND_RASTER_THEN_BROWSER_E2E"
     }
   },
   "facts": {
@@ -76,9 +76,13 @@
     "node02c_existing_regression_tests_pass": 14,
     "node02d_true_historical_source_workspace_qualified": false,
     "node02d_immutable_9_file_gate_implemented": true,
-    "node02d_verified_local_http_source_viewer": true
+    "node02d_verified_local_http_source_viewer": true,
+    "node02e_local_tests_pass": 15,
+    "node02e_exact_source_materializer_implemented": true,
+    "node02e_true_historical_workspace_browser_qualified": false,
+    "node02e_original_pdf_materialized_in_lab": false
   },
-  "next_unitary_work": "CEW-NODE02E MATERIALIZE_EXACT_9_FILES_SOURCE_WORKSPACE_AND_PDF; REAL_BROWSER_HTTP_E2E + RESOLVE_EXPIRED_ARTIFACT_SHA_LOCK",
+  "next_unitary_work": "CEW-NODE02F EXECUTE_SOURCE_WORKSPACE_ORIGINAL_AND_PRIMARY_PDF_HASH_VERIFIED_ON_CHECKOUT; RECORD_HTML_PNG_PDF_E2E; RECOVER_STALE_CI_ARTIFACT_SEPARATELY",
   "non_goals": [
     "global_affine_fit",
     "automatic_CAD_write",

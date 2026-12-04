@@ -1,0 +1,23 @@
+test_cli_rejects_missing_pdf_destination_argument (test_source_materialization.CliGateTests.test_cli_rejects_missing_pdf_destination_argument) ... usage: python -m unittest [-h] [--repo-root REPO_ROOT] [--pdf-cache PDF_CACHE]
+                          [--raster-zip RASTER_ZIP] [--acquire-primary-pdf]
+python -m unittest: error: --acquire-primary-pdf richiede --pdf-cache
+ok
+test_cli_requires_full_historical_workspace (test_source_materialization.CliGateTests.test_cli_requires_full_historical_workspace) ... ok
+test_authority_always_false (test_source_materialization.MaterializationTests.test_authority_always_false) ... ok
+test_corrupt_network_rejected_without_cache (test_source_materialization.MaterializationTests.test_corrupt_network_rejected_without_cache) ... ok
+test_existing_cache_exact_digest (test_source_materialization.MaterializationTests.test_existing_cache_exact_digest) ... ok
+test_existing_corrupt_cache_fails_closed (test_source_materialization.MaterializationTests.test_existing_corrupt_cache_fails_closed) ... ok
+test_existing_symlink_fails_closed (test_source_materialization.MaterializationTests.test_existing_symlink_fails_closed) ... ok
+test_explicit_acquisition_exact_digest (test_source_materialization.MaterializationTests.test_explicit_acquisition_exact_digest) ... ok
+test_missing_workspace_blocks_before_host (test_source_materialization.MaterializationTests.test_missing_workspace_blocks_before_host) ... ok
+test_preflight_missing_historical_workspace_blocks (test_source_materialization.MaterializationTests.test_preflight_missing_historical_workspace_blocks) ... ok
+test_primary_source_url_is_immutable_commit (test_source_materialization.MaterializationTests.test_primary_source_url_is_immutable_commit) ... ok
+test_source_url_cannot_switch_unchecked (test_source_materialization.MaterializationTests.test_source_url_cannot_switch_unchecked) ... ok
+test_truncated_pdf_rejected (test_source_materialization.MaterializationTests.test_truncated_pdf_rejected) ... ok
+test_workspace_stage_requires_all_exact_blobs (test_source_materialization.MaterializationTests.test_workspace_stage_requires_all_exact_blobs) ... ok
+test_wrong_magic_rejected (test_source_materialization.MaterializationTests.test_wrong_magic_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.007s
+
+OK
