@@ -1,0 +1,317 @@
+{
+  "schema": "CEW_XYZ00_SOURCE_AND_VERTICAL_EVIDENCE_INVENTORY_v1",
+  "date_local": "2026-12-04",
+  "program": "CEW-SYSTEM-ENGINEER-01",
+  "source_archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+  "method": "GITHUB_IMMUTABLE_TREE_METADATA_PLUS_PRIOR_QUALIFIED_DOCUMENTARY_REGISTERS",
+  "limitations": "An identified archived PDF is NOT evidence its content includes elevation marks. This pass inventories paths/blob IDs and historical pointers, it does not inspect every PDF page or resolve Z.",
+  "sources": [
+    {
+      "path": "archive/documentazione_originaria/tavola 2-3.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "99eb8e6a7a19655398d783cc650ca903667a7ec4",
+      "source_bytes": 973222,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola 3.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "e9a821c698357b777d2ddc330e8aef319c1353d5",
+      "source_bytes": 1457530,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola 4.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "19eb4bb4e1e9535b65f60e29170e289c63b8130d",
+      "source_bytes": 1187948,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola 5-3.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "111542c26192dac0a3a801eb5f2e5d5cdbffe3d3",
+      "source_bytes": 1186994,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola 5.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "ec32cd621877e9037cb26ebc083164140a8e3e68",
+      "source_bytes": 744562,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola 6-1.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "7deb698aa368c07362c0ed18d72842c94e7263e7",
+      "source_bytes": 662908,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola 6.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "c3048472adfdaa5b1e902f84c20ccfb20d679b1f",
+      "source_bytes": 630101,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola1-2.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "64b842fa03b3aa7437e80d2bce90406a66f73827",
+      "source_bytes": 672562,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola1-3.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "9ad6bda28495fc08379bbe4bc82b23d27145534e",
+      "source_bytes": 1118993,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola1.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "e36d6411b5717ef750643a2624370834172e9bb5",
+      "source_bytes": 473408,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola2-2.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "f29554feb301886888e018c51b163f3ee72f4bac",
+      "source_bytes": 660309,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola2.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "08b81dceb78a851c2860aeb74e45605e235bb76f",
+      "source_bytes": 1281496,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola3-2.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "efd0dcb191088ee5939371c219c2c11072cd3bff",
+      "source_bytes": 559804,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola3a-4a.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "f50a035f585b9d622f2571542569470ead01c989",
+      "source_bytes": 1261781,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola4-2.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "7807c32f52e8d6fcefad8abe7eac79ad9dd65efa",
+      "source_bytes": 626660,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola5-2.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "33b53f9fe15c4d88bd4ba4db90dc3e6ded19664f",
+      "source_bytes": 645154,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola6-2.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "6d9584f26fc438239279f872f8551ee6883bf78a",
+      "source_bytes": 595002,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    },
+    {
+      "path": "archive/documentazione_originaria/tavola7.pdf",
+      "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+      "git_blob_sha": "bf92501e723843fd912976b1b711285a61c548d3",
+      "source_bytes": 798816,
+      "content_sha256": null,
+      "document_role": "NOT_YET_VISUALLY_CLASSIFIED_FOR_Z",
+      "vertical_datum_evidence": "NOT_EXAMINED",
+      "pillar_cross_view_evidence": "NOT_EXAMINED",
+      "review_state": "SOURCE_IDENTIFIED_CONTENT_REVIEW_PENDING"
+    }
+  ],
+  "pilot_documented_xy_relations": [
+    {
+      "review_id": "SG-T01-01",
+      "sheet": "TAV-01S",
+      "column_ids": [
+        18,
+        19
+      ],
+      "dimension_m": 4.05,
+      "planimetric_relation": "SOURCE_DOCUMENTARY_CONFIRMED",
+      "cross_sheet_pillar_identity": "NOT_ESTABLISHED",
+      "level_id": null,
+      "z_value_m": null,
+      "z_state": "ND",
+      "xyz_node_authorized": false
+    },
+    {
+      "review_id": "SG-T01-02",
+      "sheet": "TAV-01S",
+      "column_ids": [
+        8,
+        4
+      ],
+      "dimension_m": 2,
+      "planimetric_relation": "SOURCE_DOCUMENTARY_CONFIRMED",
+      "cross_sheet_pillar_identity": "NOT_ESTABLISHED",
+      "level_id": null,
+      "z_value_m": null,
+      "z_state": "ND",
+      "xyz_node_authorized": false
+    },
+    {
+      "review_id": "SG-T02-02",
+      "sheet": "TAV-02S",
+      "column_ids": [
+        31,
+        32
+      ],
+      "dimension_m": 6.25,
+      "planimetric_relation": "SOURCE_DOCUMENTARY_CONFIRMED",
+      "cross_sheet_pillar_identity": "NOT_ESTABLISHED",
+      "level_id": null,
+      "z_value_m": null,
+      "z_state": "ND",
+      "xyz_node_authorized": false
+    },
+    {
+      "review_id": "SG-T02-01",
+      "sheet": "TAV-02S",
+      "column_ids": [
+        32,
+        33
+      ],
+      "dimension_m": 4.95,
+      "planimetric_relation": "SOURCE_DOCUMENTARY_CONFIRMED",
+      "cross_sheet_pillar_identity": "NOT_ESTABLISHED",
+      "level_id": null,
+      "z_value_m": null,
+      "z_state": "ND",
+      "xyz_node_authorized": false
+    },
+    {
+      "review_id": "SG-T02-05",
+      "sheet": "TAV-02S",
+      "column_ids": [
+        9,
+        1
+      ],
+      "dimension_m": 5.6,
+      "planimetric_relation": "SOURCE_DOCUMENTARY_CONFIRMED",
+      "cross_sheet_pillar_identity": "NOT_ESTABLISHED",
+      "level_id": null,
+      "z_value_m": null,
+      "z_state": "ND",
+      "xyz_node_authorized": false
+    }
+  ],
+  "historical_reference_inventory": [
+    {
+      "source": "docs/REGISTRO_MASTER.md",
+      "register_id": "COL-001",
+      "artifact": "MATRICE_PILASTRI_27x5_v22.csv",
+      "role": "HISTORICAL_VERTICAL_MATRIX_REFERENCE_ONLY",
+      "pillar_level_id_authorized": false
+    },
+    {
+      "source": "docs/REGISTRO_MASTER.md",
+      "register_id": "M0G-002",
+      "artifact": "quote Z definitive",
+      "status": "ND",
+      "vertical_datum_authorized": false
+    },
+    {
+      "source": "governance/cew-cal01/CEW_CAL01_DOCUMENTED_AXIS_RECONCILIATION_v2.json",
+      "role": "FIVE_SOURCE_RELATIONS_NOT_GLOBAL_CALIBRATION",
+      "metric_anchor_count": 0
+    }
+  ],
+  "source_differentiation": "Git blob hash is not SHA256; absence of content_sha256 does not make the PDF authoritative for elevation without further exact-source extraction.",
+  "gates": {
+    "all_primary_pdf_pages_z_inspected": false,
+    "vertical_datum_established": false,
+    "cross_view_identity_established": false,
+    "qualified_xyz_nodes": 0,
+    "primary_anchors": 0,
+    "metric_calibration_authorized": false,
+    "canonical_write_authorized": false
+  },
+  "next": "READ_SOURCE_PAGES_IN_FROZEN_ARCHIVE_FOR_ELEVATION_DATUM_AND_VERTICAL_RELATED_COLUMN_IDENTITY"
+}

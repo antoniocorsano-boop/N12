@@ -5,16 +5,16 @@
   "issue": 196,
   "implementation_pr": 187,
   "implementation_head_at_design_capture": "8892c24342a8f033c7cd4f914486d00a38d54b10",
-  "program_status": "ARCHITECTURE_CAPTURED",
+  "program_status": "P1_SOURCE_INVENTORY_STARTED",
   "execution_rule": "WIP_CODE=1_WITH_TWO_COORDINATED_DESIGN_STREAMS",
   "streams": {
     "technical": {
-      "status": "CAL_CROSS_TOOLS_QUALIFIED_LOCALLY_NODE_XYZ_NOT_YET_BUILT",
-      "next": "CEW-XYZ-00_SOURCE_Z_AND_CROSS_VIEW_IDENTITY_INVENTORY"
+      "status": "XYZ00_ARCHIVE_PDF_METADATA_INVENTORIED_Z_EVIDENCE_REVIEW_PENDING",
+      "next": "VERIFY_PRIMARY_PDF_CONTENT_FOR_LEVEL_MARKS_AND_CROSS_VIEW_IDENTITY"
     },
     "professional": {
-      "status": "REVIEW_VISUALIZATIONS_AVAILABLE_PRODUCT_UX_PILOT_NOT_YET_BUILT",
-      "next": "B0_SINGLE_INTERACTIVE_SOURCE_REVIEW_SCREEN_SPEC"
+      "status": "B0_FIRST_VIEW_BEHAVIOR_SPEC_CAPTURED_NOT_IMPLEMENTED",
+      "next": "REUSE_EXISTING_CEW_VIEWER_FOR_TAV02_PILLAR32_TOUCH_WORKFLOW"
     }
   },
   "facts": {
@@ -30,9 +30,12 @@
       "pillar": 18,
       "residual_px": 12.0651,
       "prior_diagnostic_budget_px": 10
-    }
+    },
+    "primary_archived_pdf_files_identified": 18,
+    "primary_archived_pdf_content_pages_reviewed_for_z": 0,
+    "cross_view_same_pillar_identity_confirmed_count": 0
   },
-  "next_unitary_work": "CEW-XYZ-00 INVENTORY PRIMARY LEVEL/Z SOURCES AND SAME-PILLAR CROSS-VIEW IDENTITIES + B0 PAPER UI",
+  "next_unitary_work": "CEW-XYZ-01 FROZEN_PRIMARY_PDF_PAGE_ROLE_AND_LEVEL-Z_SOURCE_AUDIT; REUSE_VISUAL_WORKBENCH_FOR_B0",
   "non_goals": [
     "global_affine_fit",
     "automatic_CAD_write",
