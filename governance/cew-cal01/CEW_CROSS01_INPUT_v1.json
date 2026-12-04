@@ -1,0 +1,198 @@
+{
+  "schema": "CEW_CROSS01_INPUT_v1",
+  "stage": "AXIS_CHAIN_CROSSING",
+  "source_pixel_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  },
+  "authority": {
+    "primary_anchor_count": 0,
+    "canonical_geometry_authorized": false
+  },
+  "exclusions": {
+    "SG-T02-03": "BALCONY_PROJECTION_LENGTH",
+    "SG-T02-04": "BEAM_CROSS_SECTION_HEIGHT"
+  },
+  "tick_snap_tolerance_px": 6,
+  "axes": [
+    {
+      "axis_id": "TAV01_P8_VERTICAL",
+      "source_id": "TAV-01S",
+      "pillar_number": 8,
+      "axis_point_px": [
+        6346,
+        11255
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "source_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "visual_identity_status": "SOURCE_VISUAL_CORROBORATED",
+      "evidence_ref": "CEW_CAL01_TAV01_FULL_SHEET_AXIS_CONTINUITY_v1.json#pillar_8"
+    },
+    {
+      "axis_id": "TAV01_P4_VERTICAL",
+      "source_id": "TAV-01S",
+      "pillar_number": 4,
+      "axis_point_px": [
+        6875,
+        7910
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "source_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "visual_identity_status": "SOURCE_VISUAL_CORROBORATED",
+      "evidence_ref": "CEW_CAL01_TAV01_FULL_SHEET_AXIS_CONTINUITY_v1.json#pillar_4"
+    }
+  ],
+  "chains": [
+    {
+      "chain_id": "T01_DIM_H_2M",
+      "source_id": "TAV-01S",
+      "point_a_px": [
+        6280,
+        11837
+      ],
+      "point_b_px": [
+        6950,
+        11837
+      ],
+      "source_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "source_evidence_ref": "CEW_CAL01_STRUCTURAL_ENDPOINT_SOURCE_REPLAY_v1.json#TAV-01S-EXT-H",
+      "ticks": [
+        {
+          "tick_id": "T01_A",
+          "point_px": [
+            6346,
+            11837
+          ]
+        },
+        {
+          "tick_id": "T01_B",
+          "point_px": [
+            6875,
+            11837
+          ]
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "review_id": "SG-T01-01",
+      "source_id": "TAV-01S",
+      "value_m": 4.05,
+      "pillar_numbers_in_tick_order": [
+        18,
+        19
+      ],
+      "source_tick_pair_px": [
+        [
+          1024,
+          5726
+        ],
+        [
+          1024,
+          6686
+        ]
+      ],
+      "human_value_state": "PRIMARY_VISUAL_VALIDATED",
+      "chain_id": null,
+      "tick_ids": null
+    },
+    {
+      "review_id": "SG-T01-02",
+      "source_id": "TAV-01S",
+      "value_m": 2.0,
+      "pillar_numbers_in_tick_order": [
+        8,
+        4
+      ],
+      "source_tick_pair_px": [
+        [
+          6346,
+          11837
+        ],
+        [
+          6875,
+          11837
+        ]
+      ],
+      "human_value_state": "PRIMARY_VISUAL_VALIDATED",
+      "chain_id": "T01_DIM_H_2M",
+      "tick_ids": [
+        "T01_A",
+        "T01_B"
+      ]
+    },
+    {
+      "review_id": "SG-T02-01",
+      "source_id": "TAV-02S",
+      "value_m": 4.95,
+      "pillar_numbers_in_tick_order": [
+        32,
+        33
+      ],
+      "source_tick_pair_px": [
+        [
+          486,
+          7806
+        ],
+        [
+          486,
+          8976
+        ]
+      ],
+      "human_value_state": "PRIMARY_VISUAL_VALIDATED",
+      "chain_id": null,
+      "tick_ids": null
+    },
+    {
+      "review_id": "SG-T02-02",
+      "source_id": "TAV-02S",
+      "value_m": 6.25,
+      "pillar_numbers_in_tick_order": [
+        31,
+        32
+      ],
+      "source_tick_pair_px": [
+        [
+          486,
+          6308
+        ],
+        [
+          486,
+          7806
+        ]
+      ],
+      "human_value_state": "PRIMARY_VISUAL_VALIDATED",
+      "chain_id": null,
+      "tick_ids": null
+    },
+    {
+      "review_id": "SG-T02-05",
+      "source_id": "TAV-02S",
+      "value_m": 5.6,
+      "pillar_numbers_in_tick_order": [
+        9,
+        1
+      ],
+      "source_tick_pair_px": [
+        [
+          4828,
+          3946
+        ],
+        [
+          6150,
+          3946
+        ]
+      ],
+      "human_value_state": "PRIMARY_VISUAL_VALIDATED",
+      "chain_id": null,
+      "tick_ids": null
+    }
+  ]
+}

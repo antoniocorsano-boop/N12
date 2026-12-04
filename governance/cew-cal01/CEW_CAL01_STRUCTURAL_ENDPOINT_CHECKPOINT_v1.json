@@ -85,7 +85,7 @@
     "code_sha256": "4a3311ce4231fb2742ffd79747f14bf0c70ccb8500a8c51e9f9c72c44280275c",
     "test_sha256": "521d54202225e21c68c7b40b6c3e49ca1c5a142663b268477b0bc3ffa04a88d1"
   },
-  "next_priority": "OBTAIN_INDEPENDENT_PROFESSIONAL_CONFIRM_OR_REWORK_FOR_EACH_OF_FIVE_AXIS_PAIRS; NO_CALIBRATION",
+  "next_priority": "SOURCE_ATTESTATION_OF_REMAINING_FOUR_PILLAR_AXIS_CENTER_LINES_AND_CROSSINGS_THEN_PROFESSIONAL_REVIEW; NO_METRIC_FIT",
   "semantic_confirmation": {
     "human_receipt_path": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json",
     "reviewed_relation_count": 5,
@@ -230,5 +230,46 @@
     "no_automatic_metric_fit": true,
     "reviewed_context_tav01_2m": "SG-T01-02: horizontal source ticks map to pillar 8 (lower wing) and projected pillar 4 (upper wing); source tick pair, not matching numeral alone, is the referent.",
     "source_tav02_chain": "31-32 = 6.25m and 32-33 = 4.95m, shared tick at [486,7806], total 11.20m."
+  },
+  "crossing_engine": {
+    "tool_id": "cew.cross.intersections",
+    "version": "1.0.0",
+    "stage": "AXIS_CHAIN_CROSSING",
+    "descriptor_path": "governance/cew-cal01/CEW_CROSS01_TOOL_CARD_v1.json",
+    "implemented_module": "experiments/cew_cal01/crossing_engine.py",
+    "workflow_router": "experiments/cew_cal01/workflow_router.py",
+    "replay_path": "governance/cew-cal01/CEW_CROSS01_REPLAY_v1.json",
+    "source_input_path": "governance/cew-cal01/CEW_CROSS01_INPUT_v1.json",
+    "frozen_source_hashes_verified": true,
+    "new_unit_tests_passed": 20,
+    "cumulative_local_tests_passed": 62,
+    "source_geometry_matched_count": 1,
+    "source_geometry_matched_ids": [
+      "SG-T01-02"
+    ],
+    "source_geometry_pending_ids": [
+      "SG-T01-01",
+      "SG-T02-01",
+      "SG-T02-02",
+      "SG-T02-05"
+    ],
+    "specifically_verified_intersection_coords_px": [
+      [
+        6346,
+        11837
+      ],
+      [
+        6875,
+        11837
+      ]
+    ],
+    "source_attestation_scope": "PILLAR_8_AND_PILLAR_4_CENTERS_FROM_FROZEN_FULL_SHEET_CONTINUITY",
+    "current_professional_signoffs_collected": 0,
+    "professional_signoff_required": true,
+    "canonical_write_authorized": false,
+    "metric_fit_authorized": false,
+    "primary_anchor_count": 0,
+    "library_path": "/Civil Existing Workflow/CEW-CROSS-01",
+    "local_offline_zip_sha256": "5686e382b61b71b445e8497c75ccb5b05de712fd91c43b44d45ae4484da66930"
   }
 }
