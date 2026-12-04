@@ -1,0 +1,109 @@
+{
+  "schema": "CEW_NODE3D_CANDIDATE_v1",
+  "status": "DESIGN_ONLY_NO_NODE_MATERIALIZED",
+  "source_of_truth": "PRIMARY_DOCUMENTS_AND_GOVERNED_RECEIPTS",
+  "description": "Contratto di un candidato nodo 3D ricostruito collegando due direzioni planimetriche e una quota verticale, non da extrusione o coordinate storiche.",
+  "example_is_schema_template": true,
+  "identity": {
+    "node_id": null,
+    "building_id": null,
+    "pillar_id": null,
+    "level_id": null,
+    "level_relation_state": "ND"
+  },
+  "geometry": {
+    "coordinate_reference_id": null,
+    "x": {
+      "value_m": null,
+      "status": "ND",
+      "source_refs": [],
+      "axis_intersection_receipt": null,
+      "calibration_receipt": null
+    },
+    "y": {
+      "value_m": null,
+      "status": "ND",
+      "source_refs": [],
+      "axis_intersection_receipt": null,
+      "calibration_receipt": null
+    },
+    "z": {
+      "value_m": null,
+      "status": "ND",
+      "source_refs": [],
+      "vertical_datum_id": null,
+      "level_datum_receipt": null
+    },
+    "local_drawing_points_px": [],
+    "cross_view_registration_refs": [],
+    "scan_distortion_model_ref": null,
+    "residual_evidence": [],
+    "global_xyz_qualified": false
+  },
+  "topology": {
+    "incoming_edges": [],
+    "outgoing_edges": [],
+    "connected_pillar_levels": [],
+    "beam_ids": [],
+    "slab_refs": [],
+    "foundation_refs": []
+  },
+  "provenance": {
+    "document_sources": [],
+    "source_group_refs": [],
+    "page_region_refs": [],
+    "pixel_sha256": [],
+    "tool_execution_receipts": [],
+    "human_decision_receipts": [],
+    "historical_model_inputs_used": false
+  },
+  "evidence_semantics": {
+    "allowed": [
+      "DOC",
+      "MIS",
+      "RIF",
+      "INF",
+      "INC",
+      "ND"
+    ],
+    "x": "ND",
+    "y": "ND",
+    "z": "ND",
+    "pillar_identity": "ND",
+    "cross_view_equivalence": "ND",
+    "structural_connection": "ND"
+  },
+  "review": {
+    "visual_reading_confirmed": false,
+    "structural_geometry_signoff": false,
+    "engineer_model_use_authorized": false,
+    "decision_timestamp": null,
+    "reviewer_reference": null,
+    "corrections_history": []
+  },
+  "authority": {
+    "primary_anchor_count": 0,
+    "metric_calibration_authorized": false,
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "m0g_authorized": false,
+    "engineering_authority_effect": "NONE"
+  },
+  "gates": {
+    "xy_requires_two_independent_axis_families": true,
+    "z_requires_primary_level_evidence": true,
+    "cross_sheet_identity_requires_source_tied_reconciliation": true,
+    "scanner_distortion_requires_holdout_validation": true,
+    "node_cannot_be_qualified_if_xyz_missing": true,
+    "automatic_promotion_forbidden": true
+  },
+  "validation_invariants": [
+    "A node without documented x AND y AND z stays CANDIDATE_OR_ND",
+    "Missing level height or datum cannot be manufactured from plan measurements",
+    "Each axis belongs to exactly one source frame before registered conversion",
+    "Source SHA mismatch, conflicting pillar/level identity or ambiguous unit => HOLD",
+    "Tool outputs carry immutable source links and original crop coordinates",
+    "A professional visual reading is not itself a structural safety certification",
+    "No canonical write and no model check in M1 before applicable M0 gates pass"
+  ]
+}

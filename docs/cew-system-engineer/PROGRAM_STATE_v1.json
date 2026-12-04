@@ -1,0 +1,43 @@
+{
+  "schema": "CEW_SYSTEM_ENGINEER_PROGRAM_STATE_v1",
+  "date": "2026-12-04",
+  "program": "CEW-SYSTEM-ENGINEER-01",
+  "issue": 196,
+  "implementation_pr": 187,
+  "implementation_head_at_design_capture": "8892c24342a8f033c7cd4f914486d00a38d54b10",
+  "program_status": "ARCHITECTURE_CAPTURED",
+  "execution_rule": "WIP_CODE=1_WITH_TWO_COORDINATED_DESIGN_STREAMS",
+  "streams": {
+    "technical": {
+      "status": "CAL_CROSS_TOOLS_QUALIFIED_LOCALLY_NODE_XYZ_NOT_YET_BUILT",
+      "next": "CEW-XYZ-00_SOURCE_Z_AND_CROSS_VIEW_IDENTITY_INVENTORY"
+    },
+    "professional": {
+      "status": "REVIEW_VISUALIZATIONS_AVAILABLE_PRODUCT_UX_PILOT_NOT_YET_BUILT",
+      "next": "B0_SINGLE_INTERACTIVE_SOURCE_REVIEW_SCREEN_SPEC"
+    }
+  },
+  "facts": {
+    "documented_pilot_interaxes": 5,
+    "source_crossings_replayed": 5,
+    "professional_visual_confirmation_received": true,
+    "metric_primary_anchors": 0,
+    "full_xyz_nodes_proven": 0,
+    "z_level_data_qualified": false,
+    "canonical_geometry_authorized": false,
+    "long_projection_hold": {
+      "review_id": "SG-T01-01",
+      "pillar": 18,
+      "residual_px": 12.0651,
+      "prior_diagnostic_budget_px": 10
+    }
+  },
+  "next_unitary_work": "CEW-XYZ-00 INVENTORY PRIMARY LEVEL/Z SOURCES AND SAME-PILLAR CROSS-VIEW IDENTITIES + B0 PAPER UI",
+  "non_goals": [
+    "global_affine_fit",
+    "automatic_CAD_write",
+    "premature_3D_extrusion",
+    "structural_safety_signoff",
+    "parallel_product_branches"
+  ]
+}
