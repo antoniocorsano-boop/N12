@@ -1,0 +1,58 @@
+{
+  "schema": "CEW_CAL01_PRIMARY_VISUAL_CLASSIFICATION_STRUCTURAL_GRID_v1",
+  "program": "CEW-CAL-01",
+  "review_date_local": "2026-12-04",
+  "reviewer_role": "HUMAN_PROFESSIONAL_USER",
+  "review_id": "SG-T02-04",
+  "source_document": "TAV-02S",
+  "source_path": "archive/documentazione_originaria/tavola2-2.pdf",
+  "source_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+  "source_sha256": "cd03839589e60ee46b3fd398d6a9fabca1a446859e6693a47d0f83d0e930520f",
+  "source_page": 0,
+  "source_bbox_px": [
+    5805,
+    9146,
+    5873,
+    9342
+  ],
+  "machine_reading": "4.21",
+  "machine_reading_disposition": "REJECTED_BY_HUMAN_REVIEW",
+  "human_reading": "70",
+  "object_class": "EMERGENT_BEAM",
+  "property": "BEAM_CROSS_SECTION_HEIGHT",
+  "calibration_role": "SECTION_MEASURE",
+  "semantic_classification": "EMERGENT_BEAM_SECTION_DIMENSION_NOT_GRID_SPACING",
+  "value": {
+    "documented_height": 70,
+    "source_unit": "NOT_EXPLICITLY_CONFIRMED",
+    "interpreted_height_cm": 70,
+    "interpreted_unit_status": "CONTEXTUAL_PROVISIONAL"
+  },
+  "adjacent_marking": {
+    "text": "25",
+    "status": "VISIBLE_UNCLASSIFIED_NOT_VALIDATED"
+  },
+  "evidence_class": "DOC",
+  "semantic_interpretation_class": "RIF",
+  "metric_relation_state": "PRIMARY_VISUAL_VALIDATED",
+  "metric_source_kind": "PRIMARY_TAV02S_DOCUMENTED_SECTION",
+  "eligible_for_documented_section_inventory": true,
+  "eligible_for_structural_grid_spacing": false,
+  "eligible_for_metric_relation_network": false,
+  "eligible_for_metric_calibration": false,
+  "primary_anchor_authorized": false,
+  "review_note": "Human reviewer reads handwritten 70 and identifies it as the height of the cross-section of an emergent beam (trave emergente). The automated reading 4.21 is rejected. Drawing context suggests centimetres, but unit is not independently confirmed in this review, so interpreted 70 cm is provisional and not fit-eligible. Do not treat 70 as a grid interaxis or engineering-authoritative beam dimension.",
+  "qualified_discovery_basis": {
+    "head_sha": "02c637e401229d3e4b6cad5cdfd369e026f6aeef",
+    "workflow_run_id": 41412272369,
+    "artifact_id": 13126665323,
+    "artifact_digest": "sha256:cec2e4fee5eebbbfec1ab70f4b53735e6b10f27983b2a9ff8b84808d14a9d27f"
+  },
+  "authority": {
+    "structural_identity_authorized": false,
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "m0g_authorized": false,
+    "engineering_authority_effect": "NONE"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "CEW_NODE02D_OFFLINE_PACKAGE_v1",
+  "git_branch": "feat/cew-cal01-primary-metric-calibration",
+  "input_commit": "d2ecd4a8e9d1078f0ddc56ed6214ff5d09544d73",
+  "code_base": "historical_CEW_viewer_reuse",
+  "local_tests": {
+    "passed": 17,
+    "skipped": 1,
+    "failed": 0
+  },
+  "full_product_verified": false,
+  "files": {
+    "experiments/cew_node02d/legacy_workspace_integrity.py": "cca590e08ae29e21eb101013ee2dc326a9e96f528fe9b1aefa3513a33d780ce6",
+    "host_server_patched.py": "e56da79c4ca8b193d0bea6e093aef72351f2583fd7b849b9b9a232385547e43b",
+    "tests/test_legacy_workspace_integrity.py": "be6a357efa12354fdf353906402e29ea151af822490eed89d49389eb17fe36aa",
+    "tests/test_live_source_routes.py": "542aebbf7902c30a303e3b2a0a7f85fe834ccf0294aa4763659112cef5092a22",
+    "tests/test_real_host_deployment_gate.py": "9f6f1e50cd17fafcb558b798bd02dac63909a0fb1a8f8bb2b5defb17c865d5d6",
+    "tests/test_main_real_workspace_gate.py": "1ee57a025acc8f43401a1c542d7c9f04d357092a32e0f0b152fb74e72872c2d7",
+    "local-results.log": "e9ccad7bfd507d886a8d310638bc499d01fa8aa813a29ba06ac21b4460fe77c5",
+    "CEW_NODE02D_DIAGNOSIS.md": "65bbcc165a499d787fe941191629f79941e935138b1c4e1262d4977e5085be66"
+  }
+}

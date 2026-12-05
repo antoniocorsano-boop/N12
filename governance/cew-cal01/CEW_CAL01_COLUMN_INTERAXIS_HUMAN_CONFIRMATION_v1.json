@@ -1,0 +1,175 @@
+{
+  "schema": "CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1",
+  "program": "CEW-CAL-01",
+  "review_date_local": "2026-12-04",
+  "source_kind": "HUMAN_TECHNICAL_INTERPRETATION",
+  "human_statement": "Le tacche delle quote corrispondono agli interassi dei pilastri.",
+  "interpretation": "Nelle catene dimensionali strutturali esaminate, due tacche successive delimitano la distanza asse-asse tra pilastri. La tacca è il marcatore dell'asse di riferimento: non rappresenta la larghezza della sezione del pilastro né una misura filo-filo.",
+  "applies_to": "PREVIOUSLY_OBSERVED_STRUCTURAL_GRID_DIMENSION_TICK_PAIRS",
+  "confirmed_semantic_class": "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING",
+  "confirmed_relations": [
+    {
+      "review_id": "SG-T01-01",
+      "source_id": "TAV-01S",
+      "documented_value_m": 4.05,
+      "source_tick_pair_px": [
+        [
+          1024,
+          5726
+        ],
+        [
+          1024,
+          6686
+        ]
+      ],
+      "graphic_pair_status": "SOURCE_TICK_PAIR_OBSERVED",
+      "human_semantic_status": "COLUMN_INTERAXIS_SEMANTICS_CONFIRMED",
+      "column_axis_id_a": null,
+      "column_axis_id_b": null,
+      "specific_column_number_mapping_status": "PENDING_PRIMARY_DRAWING_VERIFICATION",
+      "eligible_for_absolute_metric_calibration": false,
+      "primary_anchor_authorized": false
+    },
+    {
+      "review_id": "SG-T01-02",
+      "source_id": "TAV-01S",
+      "documented_value_m": 2,
+      "source_tick_pair_px": [
+        [
+          6346,
+          11837
+        ],
+        [
+          6875,
+          11837
+        ]
+      ],
+      "graphic_pair_status": "SOURCE_TICK_PAIR_OBSERVED",
+      "human_semantic_status": "COLUMN_INTERAXIS_SEMANTICS_CONFIRMED",
+      "column_axis_id_a": null,
+      "column_axis_id_b": null,
+      "specific_column_number_mapping_status": "PENDING_PRIMARY_DRAWING_VERIFICATION",
+      "eligible_for_absolute_metric_calibration": false,
+      "primary_anchor_authorized": false
+    },
+    {
+      "review_id": "SG-T02-01",
+      "source_id": "TAV-02S",
+      "documented_value_m": 4.95,
+      "source_tick_pair_px": [
+        [
+          486,
+          7806
+        ],
+        [
+          486,
+          8976
+        ]
+      ],
+      "graphic_pair_status": "SOURCE_TICK_PAIR_OBSERVED",
+      "human_semantic_status": "COLUMN_INTERAXIS_SEMANTICS_CONFIRMED",
+      "column_axis_id_a": null,
+      "column_axis_id_b": null,
+      "specific_column_number_mapping_status": "PENDING_PRIMARY_DRAWING_VERIFICATION",
+      "eligible_for_absolute_metric_calibration": false,
+      "primary_anchor_authorized": false
+    },
+    {
+      "review_id": "SG-T02-02",
+      "source_id": "TAV-02S",
+      "documented_value_m": 6.25,
+      "source_tick_pair_px": [
+        [
+          486,
+          6308
+        ],
+        [
+          486,
+          7806
+        ]
+      ],
+      "graphic_pair_status": "SOURCE_TICK_PAIR_OBSERVED",
+      "human_semantic_status": "COLUMN_INTERAXIS_SEMANTICS_CONFIRMED",
+      "column_axis_id_a": null,
+      "column_axis_id_b": null,
+      "specific_column_number_mapping_status": "PENDING_PRIMARY_DRAWING_VERIFICATION",
+      "eligible_for_absolute_metric_calibration": false,
+      "primary_anchor_authorized": false
+    },
+    {
+      "review_id": "SG-T02-05",
+      "source_id": "TAV-02S",
+      "documented_value_m": 5.6,
+      "source_tick_pair_px": [
+        [
+          4828,
+          3946
+        ],
+        [
+          6150,
+          3946
+        ]
+      ],
+      "graphic_pair_status": "SOURCE_TICK_PAIR_OBSERVED",
+      "human_semantic_status": "COLUMN_INTERAXIS_SEMANTICS_CONFIRMED",
+      "column_axis_id_a": null,
+      "column_axis_id_b": null,
+      "specific_column_number_mapping_status": "PENDING_PRIMARY_DRAWING_VERIFICATION",
+      "eligible_for_absolute_metric_calibration": false,
+      "primary_anchor_authorized": false
+    }
+  ],
+  "excluded_relations": [
+    {
+      "review_id": "SG-T02-03",
+      "documented_value_m": 1.5,
+      "reason": "BALCONY_PROJECTION_LENGTH_NOT_COLUMN_INTERAXIS"
+    },
+    {
+      "review_id": "SG-T02-04",
+      "documented_value": 70,
+      "reason": "EMERGENT_BEAM_SECTION_HEIGHT_NOT_COLUMN_INTERAXIS"
+    }
+  ],
+  "tav02_shared_chain": {
+    "review_ids": [
+      "SG-T02-02",
+      "SG-T02-01"
+    ],
+    "shared_graphic_tick_px": [
+      486,
+      7806
+    ],
+    "semantic_relation": "TWO_CONSECUTIVE_COLUMN_INTERAXES",
+    "shared_tick_column_axis_identity": null,
+    "source_object_ids_confirmed": false
+  },
+  "provenance": {
+    "structural_endpoint_replay_path": "governance/cew-cal01/CEW_CAL01_STRUCTURAL_ENDPOINT_SOURCE_REPLAY_v1.json",
+    "source_replay_digest": "sha256:8fae12c62176a254d60418558bab9194902512e14665bddfd0af7f015df43d51",
+    "frozen_source_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+    "source_sha256": {
+      "TAV-01S": "abd6061c305f2e7222f04659f519d7ee73ed0759b815ac994ff66215f060fec8",
+      "TAV-02S": "cd03839589e60ee46b3fd398d6a9fabca1a446859e6693a47d0f83d0e930520f"
+    },
+    "source_raster_pixel_sha256": {
+      "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+    },
+    "value_validation_receipts": "SEVEN_PREEXISTING_PRIMARY_VISUAL_RECEIPTS_UNMODIFIED"
+  },
+  "limits": {
+    "all_five_semantics_confirmed": true,
+    "single_pillar_number_to_each_tick_verified": false,
+    "grid_object_ids_authorized": false,
+    "grid_axis_endpoints_verified": false,
+    "interaxis_network_topology_authorized": false,
+    "cross_sheet_geometric_equivalence_authorized": false,
+    "metric_calibration_authorized": false,
+    "primary_anchor_count": 0,
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "m0g_authorized": false,
+    "engineering_authority_effect": "NONE"
+  }
+}

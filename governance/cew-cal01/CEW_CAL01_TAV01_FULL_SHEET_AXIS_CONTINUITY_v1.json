@@ -1,0 +1,92 @@
+{
+  "schema": "CEW_CAL01_TAV01_FULL_SHEET_AXIS_CONTINUITY_v1",
+  "program": "CEW-CAL-01",
+  "source_id": "TAV-01S",
+  "source_path": "archive/documentazione_originaria/tavola1-2.pdf",
+  "frozen_source_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+  "source_pdf_sha256": "abd6061c305f2e7222f04659f519d7ee73ed0759b815ac994ff66215f060fec8",
+  "source_raster_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+  "review_id": "SG-T01-02",
+  "documented_value_m": 2.0,
+  "human_context_clarification": "Le tacche esterne sembrano esterne ma si riferiscono alle altre ali dell’edificio che si trovano fuori dalla vista. La tacca corrisponde all’interasse del pilastro immediatamente nell’area superiore.",
+  "original_narrow_crop_diagnostic": "The earlier 2m crop does not contain the upstream wing and therefore cannot exclude a column axis at its outward marker.",
+  "new_source_visual_association": {
+    "orientation_in_frozen_raster": "HORIZONTAL_SOURCE_TICK_PAIR",
+    "source_tick_pair_px": [
+      [
+        6346,
+        11837
+      ],
+      [
+        6875,
+        11837
+      ]
+    ],
+    "lower_wing_column_number": 8,
+    "upper_wing_column_number": 4,
+    "source_tick_order_column_numbers": [
+      8,
+      4
+    ],
+    "column_center_observation_px": {
+      "lower_wing_column_8": [
+        6346,
+        11255
+      ],
+      "upper_wing_column_4": [
+        6875,
+        7910
+      ]
+    },
+    "observation": "The x=6875 axis projects continuously across the sheet to the labelled column 4 in the upper wing; the x=6346 axis passes through labelled column 8 in the adjacent lower wing. The 2.00 m dimension lies between these two axis ticks.",
+    "status": "SOURCE_VISUAL_HUMAN_CONTEXT_CORROBORATED_NO_ENGINEERING_SIGNOFF"
+  },
+  "source_regions": {
+    "full_sheet_continuity": {
+      "bbox_source_px": [
+        6020,
+        5650,
+        7290,
+        12160
+      ],
+      "pixel_sha256": "c1379a8d9ed802632399f4778ea88bb54d945cd2f39e1327872bfe1096c06bb2"
+    },
+    "pillar_4": {
+      "bbox_source_px": [
+        6800,
+        7820,
+        6960,
+        8030
+      ],
+      "pixel_sha256": "ad3c80675dceb07e413e1f87ff47f2bd93f84f811aeaec6dc2d170d262a350a7"
+    },
+    "pillar_8": {
+      "bbox_source_px": [
+        6250,
+        11150,
+        6460,
+        11380
+      ],
+      "pixel_sha256": "048a4714cc31eab03dbd6bb957351ed1044624311f85a7b583eb03aaf48c712e"
+    }
+  },
+  "evidence_image": {
+    "file_name": "CEW_CAL01_TAV01_interasse_4_8_contesto_originale.png",
+    "sha256": "70647c3ad0362d95dd519b67632fdc3ddedd2b083ea26d8febe87afea634e679",
+    "editorial_marks": "Blue: x=6875; red: x=6346; unmodified raster crop is separately attested by pixel SHA-256."
+  },
+  "supersedes_interpretation": "COLUMN_AXIS_TO_UNIDENTIFIED_EXTERNAL_REFERENCE",
+  "immutable_prior_evidence": [
+    "CEW_CAL01_INDEPENDENT_AXIS_QUALIFICATION_v1.json",
+    "CEW_CAL01_INDEPENDENT_AXIS_SOURCE_ATTESTATION_v1.json",
+    "CEW_CAL01_COLUMN_AXIS_SOURCE_BINDING_v1.json"
+  ],
+  "authority": {
+    "engineering_authority_authorized": false,
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "metric_calibration_authorized": false,
+    "cross_sheet_geometry_equivalence_authorized": false,
+    "primary_anchor_count": 0
+  }
+}

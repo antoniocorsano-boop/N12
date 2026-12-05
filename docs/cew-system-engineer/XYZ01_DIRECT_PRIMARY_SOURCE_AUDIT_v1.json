@@ -1,0 +1,79 @@
+{
+  "schema": "CEW_XYZ01_DOCUMENTARY_VERTICAL_SOURCE_GATE_v1",
+  "date_local": "2026-12-04",
+  "frozen_source_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+  "source_inventory_total": 18,
+  "pdfs_content_inspected": 1,
+  "pdfs_pending_content_inspection": 17,
+  "reviewed_source": {
+    "schema": "CEW_XYZ01_PRIMARY_PDF_AUDIT_v1",
+    "archive_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+    "source_path": "archive/documentazione_originaria/tavola 5.pdf",
+    "source_content_sha256": "2143dbcfb101c7a83d0c5c7a59a11ceabdaf7d8b2568a7aeeae61fa60e66f580",
+    "source_bytes": 744562,
+    "pages": [
+      {
+        "page_index": 0,
+        "width_pt": 1683.72,
+        "height_pt": 3007.08,
+        "native_text_characters": 0,
+        "page_role": "STRUCTURAL_PLAN",
+        "role_review_evidence": "DIRECT_RENDERED_SOURCE_EXAMINATION_2026-12-04",
+        "vertical_datum_state": "NOT_VALIDATED"
+      }
+    ],
+    "page_count": 1,
+    "native_text_present": false,
+    "z_datum_documented": false,
+    "cross_view_pillar_identity_verified": false,
+    "qualified_xyz_nodes": 0,
+    "primary_anchor_count": 0,
+    "metric_calibration_authorized": false,
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "review_scope": "PDF_BYTES_PAGES_NATIVE_TEXT_AND_DIRECT_VISUAL_PAGE_ROLE;_NO_CONCLUSIVE_Z_EXTRACTION"
+  },
+  "unreviewed_original_paths": [
+    "archive/documentazione_originaria/tavola 2-3.pdf",
+    "archive/documentazione_originaria/tavola 3.pdf",
+    "archive/documentazione_originaria/tavola 4.pdf",
+    "archive/documentazione_originaria/tavola 5-3.pdf",
+    "archive/documentazione_originaria/tavola 6-1.pdf",
+    "archive/documentazione_originaria/tavola 6.pdf",
+    "archive/documentazione_originaria/tavola1-2.pdf",
+    "archive/documentazione_originaria/tavola1-3.pdf",
+    "archive/documentazione_originaria/tavola1.pdf",
+    "archive/documentazione_originaria/tavola2-2.pdf",
+    "archive/documentazione_originaria/tavola2.pdf",
+    "archive/documentazione_originaria/tavola3-2.pdf",
+    "archive/documentazione_originaria/tavola3a-4a.pdf",
+    "archive/documentazione_originaria/tavola4-2.pdf",
+    "archive/documentazione_originaria/tavola5-2.pdf",
+    "archive/documentazione_originaria/tavola6-2.pdf",
+    "archive/documentazione_originaria/tavola7.pdf"
+  ],
+  "z_and_cross_view_state": {
+    "primary_vertical_datum_qualified": false,
+    "level_z_values_qualified": 0,
+    "confirmed_cross_view_same_pillar_identities": 0
+  },
+  "honest_limitation": "Only the TAV.5 PDF was materially opened/rendered/inspected; remaining 17 were identified in immutable Git tree only. Non-inspection is not absence of vertical evidence.",
+  "historical_register_z_state": "M0G-002=ND",
+  "source_provenance_note": "Source content SHA-256 verified from original PDF retrieved from qualified CEW-CAL-01 artifact. Raster is derivative and visual role is human-examined. No other document's contents were inferred.",
+  "test_evidence": {
+    "tests_with_frozen_pdf": "8/8 PASS",
+    "tests_without_source": "2 PASS / 6 SKIP",
+    "python_source_sha256": "067b876b9d8f3d98e0b9aa6dab2a88e05d0eed18fa6d7cf5d3c94b764c5e5132",
+    "test_source_sha256": "626b48bc6ee130917816638ff557601ec739531848684441686624e0e0b6718f",
+    "source_image_preview_library": "/Civil Existing Workflow/CEW-XYZ-01/tav5_page0_preview.png"
+  },
+  "authority": {
+    "primary_anchor_count": 0,
+    "metric_calibration_authorized": false,
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "m0g_authorized": false,
+    "engineering_authority_effect": "NONE"
+  },
+  "next_gate": "RETRIEVE_SOURCE_CONTENT_FOR_REMAINING_17_PDFS_AT_FROZEN_COMMIT_AND_VISUALLY_AUDIT_ELEVATION_DATUM_AND_VERTICAL_PILLAR_IDENTITY"
+}

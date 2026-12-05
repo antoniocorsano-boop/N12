@@ -1,0 +1,35 @@
+{
+  "schema": "CEW_TOOL_CARD_v1",
+  "tool_id": "cew.cross.multistroke-axis-direction",
+  "stage": "INDEPENDENT_REMOTE_STROKE_DIRECTION",
+  "runner": "experiments.cew_cal01.workflow_router.route",
+  "inputs": [
+    "qualified_cross02_replay",
+    "frozen_TAV01S_raster_300dpi"
+  ],
+  "source_pixel_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  },
+  "outputs": [
+    "source_stroke_windows",
+    "independent_source_fit",
+    "leave_one_out_span",
+    "tick_residual",
+    "unresolved_precision_hold"
+  ],
+  "gates": [
+    "source_sha_match",
+    "three_separated_source_strokes_per_column",
+    "no_dimension_tick_used_as_fit_target",
+    "no_calibration_promotion"
+  ],
+  "forbidden": [
+    "canonical_writes",
+    "engineering_signoff",
+    "automated_metric_fit",
+    "historical_affine_inference"
+  ],
+  "primary_anchor_count": 0,
+  "metric_calibration_authorized": false
+}

@@ -1,0 +1,411 @@
+{
+  "schema": "CEW_CAL01_STRUCTURAL_ENDPOINT_CHECKPOINT_v1",
+  "program": "CEW-CAL-01",
+  "stage": "FIVE_SOURCE_CORROBORATED_COLUMN_INTERAXES_AFTER_FULL_SHEET_WING_RECONCILIATION",
+  "date_local": "2026-12-04",
+  "basis": {
+    "frozen_primary_commit": "78c20a52db4f391ce0d13b9705b9f04737e218c9",
+    "primary_source_sha256": {
+      "TAV-01S": "abd6061c305f2e7222f04659f519d7ee73ed0759b815ac994ff66215f060fec8",
+      "TAV-02S": "cd03839589e60ee46b3fd398d6a9fabca1a446859e6693a47d0f83d0e930520f"
+    },
+    "qualified_discovery_head_sha": "02c637e401229d3e4b6cad5cdfd369e026f6aeef",
+    "qualified_artifact_id": 13126665323,
+    "qualified_artifact_digest": "sha256:cec2e4fee5eebbbfec1ab70f4b53735e6b10f27983b2a9ff8b84808d14a9d27f",
+    "verified_review_receipts": [
+      "SG-T01-01",
+      "SG-T01-02",
+      "SG-T02-01",
+      "SG-T02-02",
+      "SG-T02-03",
+      "SG-T02-04",
+      "SG-T02-05"
+    ],
+    "source_raster_pixel_sha256": {
+      "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+    }
+  },
+  "source_replay": {
+    "report_path": "governance/cew-cal01/CEW_CAL01_STRUCTURAL_ENDPOINT_SOURCE_REPLAY_v1.json",
+    "report_digest": "sha256:8fae12c62176a254d60418558bab9194902512e14665bddfd0af7f015df43d51",
+    "replay_source": "FROZEN_PRIMARY_RASTER_ARTIFACT_AND_HUMAN_REVIEW_TRANSCRIPT_REPRODUCTION",
+    "replay_exactness_note": "Original raster pixel SHA verified; human-reviewed values in local replay fixture were transcribed from the seven GitHub receipts, which were separately retrieved and verified from the current branch.",
+    "reviewed_graphic_locations": 7,
+    "documented_linear_dimensions": 6,
+    "documented_section_dimensions": 1,
+    "observed_source_tick_pairs": 5,
+    "old_geometry_binding_mismatches": 2,
+    "non_grid_linear_relations": 1,
+    "section_excluded": 1,
+    "unbound_linear_relations": 1
+  },
+  "geometry_observation": {
+    "tav02_chain_dimension_ids": [
+      "SG-T02-02",
+      "SG-T02-01"
+    ],
+    "shared_graphic_tick_px": [
+      486,
+      7806
+    ],
+    "pixel_ratio_spread": 0.013933,
+    "pixel_ratio_status": "SOURCE_PIXEL_RATIO_CONSISTENT_DIAGNOSTIC_ONLY",
+    "pixel_ratio_authority": "DIAGNOSTIC_ONLY_NO_METRIC_FIT",
+    "source_observation": "The visible continuous external chain spans 6.25 m and 4.95 m separated by a common perpendicular tick; the historic Hough endpoints for these candidates lie on an adjacent structural line.",
+    "other_dimensions": "Source tick pairs also observed for TAV-01S 4.05 m and 2.00 m and TAV-02S 5.60 m; source-grid object identities and metric anchors not established.",
+    "unreviewed_contiguous_segment": "A neighboring handwritten 4.05 is visible in TAV-02S, but has no human classification receipt for this source and is not included in the documented relation network.",
+    "tav02_chain_interpretation": "Two consecutive column interaxes share one source-graphic axis tick, per human expert; exact column numbers remain unassigned."
+  },
+  "blocked": {
+    "unidentified_structural_objects": 0,
+    "unbound_balcony_endpoints": 1,
+    "beam_section_unit_not_explicitly_confirmed": true,
+    "grid_axis_endpoints_verified": false,
+    "cross_sheet_geometric_equivalence": false,
+    "canonical_geometry_authorized": false,
+    "primary_anchor_count": 0,
+    "metric_calibration_authorized": false,
+    "canonical_write_authorized": false,
+    "m0g_authorized": false,
+    "engineering_authority_effect": "NONE",
+    "interaxis_semantic_classification_pending": false,
+    "column_axis_id_assignment_pending": true,
+    "column_axis_visual_reading_partial_count": 0,
+    "numbered_axis_independent_validation_pending": true,
+    "sg_t01_02_second_reference_unidentified": false,
+    "sg_t01_02_is_not_demonstrated_column_interaxis": false,
+    "pending_professional_identification_of_outboard_reference": false,
+    "independent_professional_axis_number_signoff_pending": true
+  },
+  "local_verification": {
+    "unittest_full": "7/7 PASS on local frozen raster replay; no external CI manually launched",
+    "unittest_contract_without_site_packages": "4 PASS / 3 SKIP; pure checks do not import OpenCV/numpy",
+    "red_green": "RED missing module before implementation, GREEN after source tick binding module",
+    "code_sha256": "4a3311ce4231fb2742ffd79747f14bf0c70ccb8500a8c51e9f9c72c44280275c",
+    "test_sha256": "521d54202225e21c68c7b40b6c3e49ca1c5a142663b268477b0bc3ffa04a88d1"
+  },
+  "next_priority": "SOURCE_INDEPENDENT_MULTISTROKE_DIRECTION_ON_TAV01_8_4_AND_ADDITIONAL_REMOTE_STROKES_IF_AVAILABLE; QUALIFY_SOURCE_STROKE_IDENTITY; NO_METRIC_FIT",
+  "semantic_confirmation": {
+    "human_receipt_path": "governance/cew-cal01/CEW_CAL01_COLUMN_INTERAXIS_HUMAN_CONFIRMATION_v1.json",
+    "reviewed_relation_count": 5,
+    "confirmed_semantic_class": "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING",
+    "relation_ids": [
+      "SG-T01-01",
+      "SG-T01-02",
+      "SG-T02-01",
+      "SG-T02-02",
+      "SG-T02-05"
+    ],
+    "tav02_consecutive_interaxes": [
+      "SG-T02-02",
+      "SG-T02-01"
+    ],
+    "shared_graphic_tick_px": [
+      486,
+      7806
+    ],
+    "specific_column_axis_ids_confirmed": 0,
+    "source_object_identity_status": "PENDING_SOURCE_DRAWING_LABEL_BINDING",
+    "authority_effect": "SEMANTIC_ONLY_NO_METRIC_FIT"
+  },
+  "source_column_axis_visual_association": {
+    "receipt": "governance/cew-cal01/CEW_CAL01_COLUMN_AXIS_SOURCE_BINDING_v1.json",
+    "visual_witness": "governance/cew-cal01/CEW_CAL01_COLUMN_AXIS_VISUAL_WITNESSES_v1.json",
+    "replay_digest": "sha256:bd9aa3de38bea837b0638a1cfef2b690188b85a894ed3ebadb6189ddd3da9ea2",
+    "fully_read_pairs": 4,
+    "partially_read_pairs": 1,
+    "unread_pairs": 0,
+    "TAV-02S": {
+      "SG-T02-02": {
+        "pillars": [
+          31,
+          32
+        ],
+        "length_m": 6.25
+      },
+      "SG-T02-01": {
+        "pillars": [
+          32,
+          33
+        ],
+        "length_m": 4.95
+      },
+      "SG-T02-05": {
+        "pillars": [
+          9,
+          1
+        ],
+        "length_m": 5.6
+      }
+    },
+    "TAV-01S": {
+      "SG-T01-01": {
+        "pillars": [
+          18,
+          19
+        ],
+        "length_m": 4.05
+      },
+      "SG-T01-02": {
+        "pillars": [
+          8,
+          null
+        ],
+        "length_m": 2
+      }
+    },
+    "TAV-02S_shared_pillar_32": true,
+    "source_visual_label_reading": "ASSISTANT_PRIMARY_RASTER_INSPECTION",
+    "named_axes_independent_human_validation": false,
+    "engineering_or_calibration_authority": "NONE"
+  },
+  "independent_source_axis_qualification": {
+    "receipt": "governance/cew-cal01/CEW_CAL01_INDEPENDENT_AXIS_QUALIFICATION_v1.json",
+    "primary_source_review": "governance/cew-cal01/CEW_CAL01_INDEPENDENT_AXIS_SOURCE_ATTESTATION_v1.json",
+    "review_digest": "sha256:8a29855e2746db12b2e9191c80a656a065cf0f1dd699af0077bdfa183fdd2e05",
+    "documented_interaxis_count": 4,
+    "documented_axis_to_external_reference_count": 1,
+    "excluded_balcony_overhang_count": 1,
+    "excluded_emergent_beam_height_count": 1,
+    "full_raster_pixel_sha_verified": true,
+    "original_cropped_raster_pixel_sha_verified": true,
+    "source_numeric_quote_unchanged": true,
+    "original_human_general_semantic_statement_preserved": true,
+    "existing_visual_association_receipt_immutable": true,
+    "independent_professional_number_review_required": true,
+    "canonical_write_authorized": false,
+    "primary_anchor_count": 0,
+    "local_unit_tests": "23/23 PASS, including original frozen raster and source crop integrity checks",
+    "library_path": "/Civil Existing Workflow/CEW-CAL-01/CEW-AXIS-INDEP-01",
+    "superseded_for_SG_T01_02": true,
+    "historical_snapshot_remains_immutable": true
+  },
+  "current_source_axis_reconciliation": {
+    "schema": "CEW_CAL01_DOCUMENTED_AXIS_RECONCILIATION_v2",
+    "reconciliation_receipt": "governance/cew-cal01/CEW_CAL01_DOCUMENTED_AXIS_RECONCILIATION_v2.json",
+    "full_sheet_continuity_receipt": "governance/cew-cal01/CEW_CAL01_TAV01_FULL_SHEET_AXIS_CONTINUITY_v1.json",
+    "manifest": "governance/cew-cal01/CEW_CAL01_TAV01_WING_CONTINUITY_MANIFEST_v1.json",
+    "qualification": "DOCUMENTAL_CORROBORATION_NO_ENGINEERING_SIGNOFF",
+    "source": "TAV-01S",
+    "changed_review_id": "SG-T01-02",
+    "changed_from": "COLUMN_AXIS_8_TO_UNIDENTIFIED_EXTERNAL_REFERENCE_HOLD",
+    "changed_to": "COLUMN_AXIS_TO_COLUMN_AXIS_SPACING_PILLARS_8_AND_4",
+    "source_tick_pair_px": [
+      [
+        6346,
+        11837
+      ],
+      [
+        6875,
+        11837
+      ]
+    ],
+    "source_column_numbers_in_tick_order": [
+      8,
+      4
+    ],
+    "documented_dimension_m": 2,
+    "source_pixel_sha_verified": true,
+    "new_visual_region_pixel_sha_verified_count": 3,
+    "local_regression_tests": "31/31 PASS",
+    "total_documental_column_interaxes": 5,
+    "source_external_reference_pending_count": 0,
+    "professional_engineering_signoff": false,
+    "primary_anchor_count": 0,
+    "metric_calibration_authorized": false,
+    "canonical_geometry_authorized": false
+  },
+  "professional_axis_review": {
+    "stage": "AWAITING_EXPLICIT_PROFESSIONAL_DECISIONS",
+    "packet_path": "governance/cew-cal01/CEW_CAL01_PROFESSIONAL_AXIS_REVIEW_PACKET_v1.json",
+    "image_manifest_path": "governance/cew-cal01/CEW_CAL01_PROFESSIONAL_AXIS_SOURCE_IMAGE_MANIFEST_v1.json",
+    "image_library_path": "/Civil Existing Workflow/CEW-CAL-01/CEW-PROF-AXIS-01",
+    "source_reconciliation_digest": "sha256:b0d2105ee31723d3b603b74f5458509de4a663561380deb002fc4e53f61494d0",
+    "documented_candidate_column_interaxes": 5,
+    "independent_professional_signoffs_collected": 0,
+    "professional_decisions_pending": 5,
+    "source_grayscale_raster_integrity_verified": true,
+    "local_verification": "42/42 PASS: 31 prior causal tests + 11 new fail-closed professional-review tests",
+    "no_automatic_metric_fit": true,
+    "reviewed_context_tav01_2m": "SG-T01-02: horizontal source ticks map to pillar 8 (lower wing) and projected pillar 4 (upper wing); source tick pair, not matching numeral alone, is the referent.",
+    "source_tav02_chain": "31-32 = 6.25m and 32-33 = 4.95m, shared tick at [486,7806], total 11.20m."
+  },
+  "crossing_engine": {
+    "tool_id": "cew.cross.intersections",
+    "version": "1.0.0",
+    "stage": "AXIS_CHAIN_CROSSING",
+    "descriptor_path": "governance/cew-cal01/CEW_CROSS01_TOOL_CARD_v1.json",
+    "implemented_module": "experiments/cew_cal01/crossing_engine.py",
+    "workflow_router": "experiments/cew_cal01/workflow_router.py",
+    "replay_path": "governance/cew-cal01/CEW_CROSS01_REPLAY_v1.json",
+    "source_input_path": "governance/cew-cal01/CEW_CROSS01_INPUT_v1.json",
+    "frozen_source_hashes_verified": true,
+    "new_unit_tests_passed": 20,
+    "cumulative_local_tests_passed": 62,
+    "source_geometry_matched_count": 1,
+    "source_geometry_matched_ids": [
+      "SG-T01-02"
+    ],
+    "source_geometry_pending_ids": [
+      "SG-T01-01",
+      "SG-T02-01",
+      "SG-T02-02",
+      "SG-T02-05"
+    ],
+    "specifically_verified_intersection_coords_px": [
+      [
+        6346,
+        11837
+      ],
+      [
+        6875,
+        11837
+      ]
+    ],
+    "source_attestation_scope": "PILLAR_8_AND_PILLAR_4_CENTERS_FROM_FROZEN_FULL_SHEET_CONTINUITY",
+    "current_professional_signoffs_collected": 0,
+    "professional_signoff_required": true,
+    "canonical_write_authorized": false,
+    "metric_fit_authorized": false,
+    "primary_anchor_count": 0,
+    "library_path": "/Civil Existing Workflow/CEW-CROSS-01",
+    "local_offline_zip_sha256": "5686e382b61b71b445e8497c75ccb5b05de712fd91c43b44d45ae4484da66930"
+  },
+  "crossing_engine_v2": {
+    "tool_id": "cew.cross.source-axis-acquisition",
+    "tool_card": "governance/cew-cal01/CEW_CROSS02_TOOL_CARD_v1.json",
+    "source_axis_extractor": "experiments/cew_cal01/source_axis_witness.py",
+    "tool_executor": "experiments/cew_cal01/source_axis_bridge.py",
+    "workflow_router": "experiments/cew_cal01/workflow_router.py",
+    "stage": "SOURCE_AXIS_WITNESS_ACQUISITION",
+    "frozen_raster_sha256_verified": true,
+    "new_pillar_centerline_witnesses": 7,
+    "source_geometry_matches": 5,
+    "pending_geometry_matches": 0,
+    "numeric_residuals_px": {
+      "SG-T01-01": [
+        7,
+        6
+      ],
+      "SG-T01-02": [],
+      "SG-T02-01": [
+        2,
+        0
+      ],
+      "SG-T02-02": [
+        4.5,
+        2
+      ],
+      "SG-T02-05": [
+        3,
+        2
+      ]
+    },
+    "elevated_independent_review": [
+      "SG-T01-01"
+    ],
+    "long_range_projection_warning": "SG-T01-01 horizontal extrapolation over 3000 pixels; orthogonal line hypothesis is source-consistent, not proof of exact axis geometry",
+    "source_replay": "governance/cew-cal01/CEW_CROSS02_REPLAY_v1.json",
+    "replay_digest": "sha256:d6bc89e484ba3d75bbec1e5da587562cd6ed62ab0b00bc5f58934993b83d20f8",
+    "source_pixel_tolerance_px": 10,
+    "local_tests": "33/33 PASS with frozen source rasters; 20 baseline tests passed offline without raster, source-dependent tests skipped",
+    "professional_signoffs_collected": 0,
+    "primary_anchor_count": 0,
+    "metric_calibration_authorized": false,
+    "canonical_geometry_authorized": false,
+    "library_path": "/Civil Existing Workflow/CEW-CROSS-02",
+    "archive_sha256": "5c5ddf09be759cd89f391a799bbd4c8e080ad98702001ad7855ee94494e833fa"
+  },
+  "crossing_engine_v3": {
+    "tool_id": "cew.cross.direction-sensitivity",
+    "version": "1.0.0",
+    "stage": "DIRECTION_SENSITIVITY_QUALIFICATION",
+    "tool_card_path": "governance/cew-cal01/CEW_CROSS03_TOOL_CARD_v1.json",
+    "source_module": "experiments/cew_cal01/direction_sensitivity.py",
+    "router_module": "experiments/cew_cal01/workflow_router.py",
+    "evidence_path": "governance/cew-cal01/CEW_CROSS03_DIRECTION_SENSITIVITY_v1.json",
+    "visual_confirmation_receipt_path": "governance/cew-cal01/CEW_CROSS03_HUMAN_VISUAL_FEEDBACK_v1.json",
+    "outcome_digest": "sha256:5a65b0e852a6f662616a1cbaf7235944e9a77d4aaa3eebe4487352b153937c91",
+    "professional_visual_confirmations": 4,
+    "visual_confirmed_ids": [
+      "SG-T01-01",
+      "SG-T02-02",
+      "SG-T02-01",
+      "SG-T02-05"
+    ],
+    "earlier_source_review": [
+      "SG-T01-02"
+    ],
+    "hold_long_projection": [
+      "SG-T01-01"
+    ],
+    "short_projection_diagnostic_stable": [
+      "SG-T02-01",
+      "SG-T02-02",
+      "SG-T02-05"
+    ],
+    "direction_not_independently_stress_tested": [
+      "SG-T01-02"
+    ],
+    "local_tests": "47/47 PASS (raster-backed historical tests and new sensitivity tests)",
+    "source_raster_integrity": "Previously qualified full raster and ROI hashes still checked by original test suite",
+    "qualification_scope": "DIAGNOSTIC_DIRECTION_SENSITIVITY_ONLY",
+    "presumed_endpoint_position_error_px": 1,
+    "sensitivity_budget_px": 12,
+    "long_projection_envelope_px": {
+      "T01_P18": 113.1613,
+      "T01_P19": 75.5714
+    },
+    "precision_claim": "NONE; sensitivity assumption is not measured uncertainty",
+    "engineering_signoff_authorized": false,
+    "professional_review_packet_unchanged": true,
+    "metric_calibration_authorized": false,
+    "primary_anchor_count": 0,
+    "canonical_geometry_authorized": false,
+    "package_sha256": "a5a8e2aaa5c642a4a39404b5cc4b82afc49ac0332ae6c84897e20b513936cc1b",
+    "library_path": "/Civil Existing Workflow/CEW-CROSS-03"
+  },
+  "crossing_engine_v4": {
+    "tool_id": "cew.cross.multistroke-axis-direction",
+    "stage": "INDEPENDENT_REMOTE_STROKE_DIRECTION",
+    "source_module": "experiments/cew_cal01/multi_stroke_axis.py",
+    "workflow_router": "experiments/cew_cal01/workflow_router.py",
+    "tool_card_path": "governance/cew-cal01/CEW_CROSS04_TOOL_CARD_v1.json",
+    "result_path": "governance/cew-cal01/CEW_CROSS04_REMOTE_STROKE_RESULT_v1.json",
+    "qualification_path": "governance/cew-cal01/CEW_CROSS04_QUALIFICATION_v1.json",
+    "original_source_sha256": {
+      "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+    },
+    "source_remote_stroke_counts": {
+      "T01_P18": 3,
+      "T01_P19": 4
+    },
+    "source_only_regression": "UNMODIFIED_SOURCE_STROKE_PIXELS_NOT_DIMENSION_TICKS",
+    "observations": [
+      {
+        "pillar": 18,
+        "independent_strokes": 3,
+        "residual_px": 12.0651,
+        "leave_one_out_spread_px": 8.535
+      },
+      {
+        "pillar": 19,
+        "independent_strokes": 4,
+        "residual_px": 3.4221,
+        "leave_one_out_spread_px": 8.9182
+      }
+    ],
+    "long_projection_precision_status": "HOLD; T01_P18 source-stroke direction projected tick discrepancy 12.0651px > former 10px gate",
+    "professional_visual_confirmation_preserved": true,
+    "professional_engineering_signoff_collected": false,
+    "local_test_count": 55,
+    "local_tests": "55/55 PASS with original frozen raster; portable unit checks supported without source dependent tests",
+    "primary_anchor_count": 0,
+    "metric_calibration_authorized": false,
+    "canonical_geometry_authorized": false,
+    "package_file_manifest_sha": "c3bb72138fdf6c740be4711dea7bfd5a377bab4f295e2e59c7ba0d9b3751474f",
+    "library_path": "/Civil Existing Workflow/CEW-CROSS-04"
+  }
+}

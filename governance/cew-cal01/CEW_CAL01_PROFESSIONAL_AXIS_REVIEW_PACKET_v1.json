@@ -1,0 +1,263 @@
+{
+  "authority": {
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "cross_sheet_equivalence_authorized": false,
+    "engineering_authority_effect": "NONE",
+    "m0g_authorized": false,
+    "metric_calibration_authorized": false,
+    "primary_anchor_count": 0
+  },
+  "cases": [
+    {
+      "calibration_eligible": false,
+      "candidate_column_numbers_in_tick_order": [
+        18,
+        19
+      ],
+      "canonical_geometry_authorized": false,
+      "documented_value_m": 4.05,
+      "engineering_authority_authorized": false,
+      "library_image_sha256": "7627ed09cb2fc584f1098038328350b6545b7e0176f773551c197ee91d25a057",
+      "observed_source_tick_pair_px": [
+        [
+          1024,
+          5726
+        ],
+        [
+          1024,
+          6686
+        ]
+      ],
+      "primary_anchor_authorized": false,
+      "primary_ocr_receipt": "governance/cew-cal01/CEW_CAL01_PRIMARY_VISUAL_CLASSIFICATION_SG_T01_01_v1.json",
+      "professional_corrected_column_numbers": null,
+      "professional_decision": "PENDING",
+      "professional_review_evidence": null,
+      "professional_review_timestamp": null,
+      "professional_reviewer_identity": null,
+      "review_id": "SG-T01-01",
+      "source_crop_bounds_px": [
+        2800,
+        5340,
+        5600,
+        7060
+      ],
+      "source_crop_pixel_sha256": "3532f318cdc1b3b8d7134c6ded1f15b2a58108c732c6d12f2eb7b825c0f4e320",
+      "source_dimension_orientation": "VERTICAL",
+      "source_id": "TAV-01S",
+      "source_interpretation_state": "SOURCE_CORROBORATED_CANDIDATE",
+      "source_raster_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "source_region_rotation_ccw_degrees": 90,
+      "source_visualization": "SG-T01-01_source_review.png"
+    },
+    {
+      "calibration_eligible": false,
+      "candidate_column_numbers_in_tick_order": [
+        8,
+        4
+      ],
+      "canonical_geometry_authorized": false,
+      "documented_value_m": 2.0,
+      "engineering_authority_authorized": false,
+      "library_image_sha256": "2b6980faa5f9fa501a61e6ab10d94a36d2eeae234e391f816c2b729727e414af",
+      "observed_source_tick_pair_px": [
+        [
+          6346,
+          11837
+        ],
+        [
+          6875,
+          11837
+        ]
+      ],
+      "primary_anchor_authorized": false,
+      "primary_ocr_receipt": "governance/cew-cal01/CEW_CAL01_PRIMARY_VISUAL_CLASSIFICATION_SG_T01_02_v1.json",
+      "professional_corrected_column_numbers": null,
+      "professional_decision": "PENDING",
+      "professional_review_evidence": null,
+      "professional_review_timestamp": null,
+      "professional_reviewer_identity": null,
+      "review_id": "SG-T01-02",
+      "source_crop_bounds_px": [
+        6020,
+        5650,
+        7290,
+        12160
+      ],
+      "source_crop_pixel_sha256": "c1379a8d9ed802632399f4778ea88bb54d945cd2f39e1327872bfe1096c06bb2",
+      "source_dimension_orientation": "HORIZONTAL",
+      "source_id": "TAV-01S",
+      "source_interpretation_state": "SOURCE_CORROBORATED_CANDIDATE",
+      "source_raster_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "source_region_rotation_ccw_degrees": 90,
+      "source_visualization": "SG-T01-02_source_review.png"
+    },
+    {
+      "calibration_eligible": false,
+      "candidate_column_numbers_in_tick_order": [
+        32,
+        33
+      ],
+      "canonical_geometry_authorized": false,
+      "documented_value_m": 4.95,
+      "engineering_authority_authorized": false,
+      "library_image_sha256": "2798db5b965aec47e37a42b7815c810f766cbe7cd17581491c9996abc5d28995",
+      "observed_source_tick_pair_px": [
+        [
+          486,
+          7806
+        ],
+        [
+          486,
+          8976
+        ]
+      ],
+      "primary_anchor_authorized": false,
+      "primary_ocr_receipt": "governance/cew-cal01/CEW_CAL01_PRIMARY_VISUAL_CLASSIFICATION_SG_T02_01_v1.json",
+      "professional_corrected_column_numbers": null,
+      "professional_decision": "PENDING",
+      "professional_review_evidence": null,
+      "professional_review_timestamp": null,
+      "professional_reviewer_identity": null,
+      "review_id": "SG-T02-01",
+      "source_crop_bounds_px": [
+        350,
+        5100,
+        1600,
+        9700
+      ],
+      "source_crop_pixel_sha256": "01c6ece6ec79cf91f6ae72b8950a4b975068c9a14c1e51576d8df87d7aaa7d27",
+      "source_dimension_orientation": "VERTICAL",
+      "source_id": "TAV-02S",
+      "source_interpretation_state": "SOURCE_CORROBORATED_CANDIDATE",
+      "source_raster_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+      "source_region_rotation_ccw_degrees": 90,
+      "source_visualization": "SG-T02-01_source_review.png"
+    },
+    {
+      "calibration_eligible": false,
+      "candidate_column_numbers_in_tick_order": [
+        31,
+        32
+      ],
+      "canonical_geometry_authorized": false,
+      "documented_value_m": 6.25,
+      "engineering_authority_authorized": false,
+      "library_image_sha256": "2798db5b965aec47e37a42b7815c810f766cbe7cd17581491c9996abc5d28995",
+      "observed_source_tick_pair_px": [
+        [
+          486,
+          6308
+        ],
+        [
+          486,
+          7806
+        ]
+      ],
+      "primary_anchor_authorized": false,
+      "primary_ocr_receipt": "governance/cew-cal01/CEW_CAL01_PRIMARY_VISUAL_CLASSIFICATION_SG_T02_02_v1.json",
+      "professional_corrected_column_numbers": null,
+      "professional_decision": "PENDING",
+      "professional_review_evidence": null,
+      "professional_review_timestamp": null,
+      "professional_reviewer_identity": null,
+      "review_id": "SG-T02-02",
+      "source_crop_bounds_px": [
+        350,
+        5100,
+        1600,
+        9700
+      ],
+      "source_crop_pixel_sha256": "01c6ece6ec79cf91f6ae72b8950a4b975068c9a14c1e51576d8df87d7aaa7d27",
+      "source_dimension_orientation": "VERTICAL",
+      "source_id": "TAV-02S",
+      "source_interpretation_state": "SOURCE_CORROBORATED_CANDIDATE",
+      "source_raster_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+      "source_region_rotation_ccw_degrees": 90,
+      "source_visualization": "SG-T02-02_source_review.png"
+    },
+    {
+      "calibration_eligible": false,
+      "candidate_column_numbers_in_tick_order": [
+        9,
+        1
+      ],
+      "canonical_geometry_authorized": false,
+      "documented_value_m": 5.6,
+      "engineering_authority_authorized": false,
+      "library_image_sha256": "eab302219264f69146f4801a7f9f25f3aad7efa2ffb298ad859c92c99e8ff41b",
+      "observed_source_tick_pair_px": [
+        [
+          4828,
+          3946
+        ],
+        [
+          6150,
+          3946
+        ]
+      ],
+      "primary_anchor_authorized": false,
+      "primary_ocr_receipt": "governance/cew-cal01/CEW_CAL01_PRIMARY_VISUAL_CLASSIFICATION_SG_T02_05_v1.json",
+      "professional_corrected_column_numbers": null,
+      "professional_decision": "PENDING",
+      "professional_review_evidence": null,
+      "professional_review_timestamp": null,
+      "professional_reviewer_identity": null,
+      "review_id": "SG-T02-05",
+      "source_crop_bounds_px": [
+        4400,
+        3300,
+        6700,
+        4800
+      ],
+      "source_crop_pixel_sha256": "8985a93fa9f940a6cf02184ca8a1cec05f95c0e3b0f0c726e3f844bf44145783",
+      "source_dimension_orientation": "HORIZONTAL",
+      "source_id": "TAV-02S",
+      "source_interpretation_state": "SOURCE_CORROBORATED_CANDIDATE",
+      "source_raster_pixel_sha256": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c",
+      "source_region_rotation_ccw_degrees": 90,
+      "source_visualization": "SG-T02-05_source_review.png"
+    }
+  ],
+  "evidence_manifest_path": "governance/cew-cal01/CEW_CAL01_PROFESSIONAL_AXIS_SOURCE_IMAGE_MANIFEST_v1.json",
+  "frozen_source_raster_pixel_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  },
+  "next_gate": "RECORD_FIVE_EXPLICIT_HUMAN_COLUMN_ID_DECISIONS_THEN_INDEPENDENT_QUALIFICATION_NO_AUTOMATIC_METRIC_FIT",
+  "other_documented_measurements": {
+    "SG-T02-03": "BALCONY_PROJECTION_LENGTH",
+    "SG-T02-04": "BEAM_CROSS_SECTION_HEIGHT"
+  },
+  "outstanding_review_count": 5,
+  "packet_digest": "sha256:b4a88253e9b34bfe0dc5c2e88f1ed55898f8bc4a933d181b7708636541a1ce06",
+  "professional_signoff_collected": false,
+  "program": "CEW-CAL-01",
+  "review_scope": "FIVE_SOURCE_CORROBORATED_COLUMN_NUMBER_AND_AXIS_ASSOCIATIONS",
+  "review_status": "AWAITING_EXPLICIT_PROFESSIONAL_DECISIONS",
+  "review_unit": "ONE_GRAPHIC_INTERAXIS_PER_DECISION",
+  "schema": "CEW_CAL01_INDEPENDENT_PROFESSIONAL_COLUMN_AXIS_REVIEW_v1",
+  "shared_chain_validation": {
+    "candidate_interaxes_m": [
+      6.25,
+      4.95
+    ],
+    "column_numbers": [
+      31,
+      32,
+      33
+    ],
+    "documented_total_m": 11.2,
+    "professional_confirmation": "PENDING",
+    "shared_tick_px": [
+      486,
+      7806
+    ],
+    "source": "TAV-02S"
+  },
+  "source_illustrations_in_library": "/Civil Existing Workflow/CEW-CAL-01/CEW-PROF-AXIS-01",
+  "source_reconciliation": "governance/cew-cal01/CEW_CAL01_DOCUMENTED_AXIS_RECONCILIATION_v2.json",
+  "source_reconciliation_digest": "sha256:b0d2105ee31723d3b603b74f5458509de4a663561380deb002fc4e53f61494d0",
+  "work_unit": "CEW-PROF-AXIS-01"
+}

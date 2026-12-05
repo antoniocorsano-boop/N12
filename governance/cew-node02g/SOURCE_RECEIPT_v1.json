@@ -1,0 +1,36 @@
+{
+  "schema": "CEW_NODE02G_PORTABLE_ORIGINAL_VIEWER_v1",
+  "source": "TAV-02S",
+  "original_pdf_sha256": "cd03839589e60ee46b3fd398d6a9fabca1a446859e6693a47d0f83d0e930520f",
+  "original_pdf_bytes": 660309,
+  "original_raster_sha256": "3859ec89efdf40d6b3d1279d3509784849bb47f7c949a6a8113835e6586d642f",
+  "embedded_view_raster_sha256": "dd1f710524691c3ab4db33a11ada38064d8c99086610056409e322c89ad51267",
+  "portable_html_sha256": "42e7187e08bec243ab47d3ff4525f95af95f90fec023c155d4d27096735309d7",
+  "portable_html_bytes": 2702944,
+  "historical_modules": {
+    "cew_source_evidence_workspace": {
+      "path": "scripts/cew_source_evidence_workspace.py",
+      "git_blob_sha": "dac501dc11bd1986ea67fe8ecc6c5388ee709d6b",
+      "trusted": true
+    },
+    "cew_drawing_viewer": {
+      "path": "scripts/cew_drawing_viewer.py",
+      "git_blob_sha": "b9ffd46fdf6a9e57c91d5df9ef1b0b461733feaa",
+      "trusted": true
+    },
+    "original_registry_counts": {
+      "sources": 18,
+      "tasks": 4,
+      "bindings": 4,
+      "regions": 4,
+      "pages": 3,
+      "transforms": 4,
+      "derived": 4
+    },
+    "page_tav02s_registered_canonically": false
+  },
+  "original_viewer_code_reused": true,
+  "full_http_browser_test": false,
+  "canonical_write_authorized": false,
+  "structural_xyz_qualified": false
+}

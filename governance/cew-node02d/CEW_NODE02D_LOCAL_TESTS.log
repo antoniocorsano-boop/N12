@@ -1,0 +1,35 @@
+test_empty_pins_rejected (test_legacy_workspace_integrity.HistoricalWorkspaceTests.test_empty_pins_rejected) ... ok
+test_exact_historical_workspace_if_present (test_legacy_workspace_integrity.HistoricalWorkspaceTests.test_exact_historical_workspace_if_present) ... skipped 'Original SourceWorkspace registries not mounted in local fixture'
+test_missing_original_is_not_accepted (test_legacy_workspace_integrity.HistoricalWorkspaceTests.test_missing_original_is_not_accepted) ... ok
+test_modified_bytes_rejected (test_legacy_workspace_integrity.HistoricalWorkspaceTests.test_modified_bytes_rejected) ... ok
+test_path_traversal_rejected (test_legacy_workspace_integrity.HistoricalWorkspaceTests.test_path_traversal_rejected) ... ok
+test_symlink_rejected (test_legacy_workspace_integrity.HistoricalWorkspaceTests.test_symlink_rejected) ... ok
+test_synthetic_exact_blobs_accepted (test_legacy_workspace_integrity.HistoricalWorkspaceTests.test_synthetic_exact_blobs_accepted) ... ok
+test_exact_original_viewer_code_loaded (test_live_source_routes.RealDrawingHttpTests.test_exact_original_viewer_code_loaded) ... ok
+test_original_pdf_unavailable_is_explicit_503_not_fake (test_live_source_routes.RealDrawingHttpTests.test_original_pdf_unavailable_is_explicit_503_not_fake) ... 127.0.0.1 - - [04/Dec/2026 18:46:51] "GET /api/source/pdf/TAV-02S HTTP/1.1" 503 -
+ok
+test_original_viewer_redirect (test_live_source_routes.RealDrawingHttpTests.test_original_viewer_redirect) ... 127.0.0.1 - - [04/Dec/2026 18:46:51] "GET / HTTP/1.1" 303 -
+127.0.0.1 - - [04/Dec/2026 18:46:51] "GET /drawings/TAV-02S HTTP/1.1" 200 -
+ok
+test_png_route_corresponds_to_registered_300dpi_frame (test_live_source_routes.RealDrawingHttpTests.test_png_route_corresponds_to_registered_300dpi_frame) ... /opt/pyvenv/lib/python3.13/site-packages/PIL/Image.py:3578: DecompressionBombWarning: Image size (90604624 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+127.0.0.1 - - [04/Dec/2026 18:46:52] "GET /api/drawing/render/TAV-02S?dpi=90 HTTP/1.1" 200 -
+ok
+test_primary_provenance_endpoint_no_authority (test_live_source_routes.RealDrawingHttpTests.test_primary_provenance_endpoint_no_authority) ... 127.0.0.1 - - [04/Dec/2026 18:46:52] "GET /sources/TAV-02S HTTP/1.1" 200 -
+ok
+test_raster_sha_matches_immutable_manifest (test_live_source_routes.RealDrawingHttpTests.test_raster_sha_matches_immutable_manifest) ... ok
+test_real_viewer_http_html_and_content_type (test_live_source_routes.RealDrawingHttpTests.test_real_viewer_http_html_and_content_type) ... 127.0.0.1 - - [04/Dec/2026 18:46:52] "GET /drawings/TAV-02S HTTP/1.1" 200 -
+ok
+test_unsupported_dpi_and_unknown_page_closed (test_live_source_routes.RealDrawingHttpTests.test_unsupported_dpi_and_unknown_page_closed) ... 127.0.0.1 - - [04/Dec/2026 18:46:52] "GET /api/drawing/render/TAV-02S?dpi=300 HTTP/1.1" 400 -
+127.0.0.1 - - [04/Dec/2026 18:46:52] "GET /api/drawing/render/TAV-02S?dpi=invalid HTTP/1.1" 400 -
+127.0.0.1 - - [04/Dec/2026 18:46:52] "GET /drawings/TAV-05S HTTP/1.1" 404 -
+127.0.0.1 - - [04/Dec/2026 18:46:52] "GET /api/source/pdf/TAV-05S HTTP/1.1" 404 -
+ok
+test_main_rejects_missing_exact_historical_registries (test_main_real_workspace_gate.MainGateTests.test_main_rejects_missing_exact_historical_registries) ... ok
+test_incomplete_historical_workspace_cannot_pass_release_gate (test_real_host_deployment_gate.DeploymentIntegrityTests.test_incomplete_historical_workspace_cannot_pass_release_gate) ... ok
+test_pins_are_nine_immutable_blobs (test_real_host_deployment_gate.DeploymentIntegrityTests.test_pins_are_nine_immutable_blobs) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 2.526s
+
+OK (skipped=1)

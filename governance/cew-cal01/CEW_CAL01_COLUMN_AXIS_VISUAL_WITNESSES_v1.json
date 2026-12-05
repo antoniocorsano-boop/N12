@@ -1,0 +1,95 @@
+{
+  "authority": "SOURCE_VISUAL_EVIDENCE_ONLY_NO_INDEPENDENT_PILLAR_MAPPING_HUMAN_RECEIPT",
+  "crop_rotation_ccw_degrees": 90,
+  "crop_source_bounds_px": {
+    "TAV-01S_horizontal_200.png": [
+      5600,
+      10850,
+      7350,
+      12850
+    ],
+    "TAV-01S_interaxis_405_longstrip_2.png": [
+      2800,
+      5340,
+      5600,
+      7060
+    ],
+    "TAV-01S_vertical_405.png": [
+      720,
+      5150,
+      2800,
+      7210
+    ],
+    "TAV-02S_chain_31_32_33.png": [
+      350,
+      5100,
+      1600,
+      9700
+    ],
+    "TAV-02S_horizontal_560.png": [
+      4400,
+      3300,
+      6700,
+      4800
+    ]
+  },
+  "cross_sheet_identity_equivalence_authorized": false,
+  "kind": "ASSISTANT_PRIMARY_RASTER_VISUAL_ATTESTATION",
+  "no_auto_fit": true,
+  "pending_notes": {
+    "SG-T01-01": "Source-wide secondary strip at original x=2800..5600 reveals two aligned numbered column supports 18 and 19 at the 4.05 m tick axes; earlier narrow strip had ambiguous first-axis labelling. Association remains source-visual only.",
+    "SG-T01-02": "Column 8 is visible at source tick [6346,11837]; no independently readable column number at opposite tick [6875,11837].",
+    "SG-T02-05": "Tick [4828,3946] aligns with pillar 9; tick [6150,3946] aligns with pillar 1. Pixel coordinate order is 9->1, not the ascending numerical order."
+  },
+  "program": "CEW-CAL-01",
+  "review_date_local": "2026-12-04",
+  "schema": "CEW_CAL01_COLUMN_AXIS_VISUAL_WITNESSES_v1",
+  "source_pixel_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  },
+  "source_visual_crop_sha256": {
+    "TAV-01S_horizontal_200.png": "ac984936fa39a18e942e5736624f919fa1c39b26be3df74949cdfe1477a8a6e8",
+    "TAV-01S_interaxis_405_longstrip_2.png": "7627ed09cb2fc584f1098038328350b6545b7e0176f773551c197ee91d25a057",
+    "TAV-01S_vertical_405.png": "c822950a7f7f8e391316d36568bad3dc617640b3843fa62950248b5afcc27911",
+    "TAV-02S_chain_31_32_33.png": "680024f1aa89f14b50d0ebd968822020bbb9f45ddd64cc1b56dd117531deb6c8",
+    "TAV-02S_horizontal_560.png": "d24cc1d5fddb579672682717e07ba4d0cef0e21bc39f080bc9c91a140a4b4e9a"
+  },
+  "visual_axis_records": {
+    "SG-T01-01": {
+      "axis_numbers": [
+        18,
+        19
+      ],
+      "evidence_crop": "TAV-01S_interaxis_405_longstrip_2.png"
+    },
+    "SG-T01-02": {
+      "axis_numbers": [
+        8,
+        null
+      ],
+      "evidence_crop": "TAV-01S_horizontal_200.png"
+    },
+    "SG-T02-01": {
+      "axis_numbers": [
+        32,
+        33
+      ],
+      "evidence_crop": "TAV-02S_chain_31_32_33.png"
+    },
+    "SG-T02-02": {
+      "axis_numbers": [
+        31,
+        32
+      ],
+      "evidence_crop": "TAV-02S_chain_31_32_33.png"
+    },
+    "SG-T02-05": {
+      "axis_numbers": [
+        9,
+        1
+      ],
+      "evidence_crop": "TAV-02S_horizontal_560.png"
+    }
+  }
+}

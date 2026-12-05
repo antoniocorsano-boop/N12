@@ -1,0 +1,57 @@
+{
+  "canonical_geometry_authorized": false,
+  "date_local": "2026-12-04",
+  "independent_source_direction_stability_certified": false,
+  "meaning": "Explicit visual confirmation of source drawing overlays shown for CROSS-02; excludes any implicit structural design safety certificate or permission to recalibrate canonical geometry.",
+  "metric_calibration_authorized": false,
+  "original_statement": "Le tavole che ho visto, gli incroci che mi hai mostrato sono effettivamente corretti sul piano professionale.",
+  "previously_reviewed_not_in_latest_visual_set": [
+    "SG-T01-02"
+  ],
+  "primary_anchor_count": 0,
+  "professional_design_signoff": false,
+  "program": "CEW-CAL-01",
+  "reviewer_role": "PROFESSIONAL_HUMAN_USER",
+  "schema": "CEW_CROSS03_HUMAN_VISUAL_FEEDBACK_v1",
+  "source_replay_digest": "sha256:d6bc89e484ba3d75bbec1e5da587562cd6ed62ab0b00bc5f58934993b83d20f8",
+  "verification_digest": "sha256:5a65b0e852a6f662616a1cbaf7235944e9a77d4aaa3eebe4487352b153937c91",
+  "visual_confirmation_status": "HUMAN_VISUAL_CORRECTNESS_CONFIRMED_FOR_SHOWN_OVERLAYS",
+  "visually_confirmed_shown_cases": [
+    {
+      "pillars": [
+        18,
+        19
+      ],
+      "review_id": "SG-T01-01",
+      "shown_overlay": "CEW_CROSS02_SG_T01_01_source_overlay.png",
+      "value_m": 4.05
+    },
+    {
+      "pillars": [
+        31,
+        32
+      ],
+      "review_id": "SG-T02-02",
+      "shown_overlay": "CEW_CROSS02_SG_T02_02_source_overlay.png",
+      "value_m": 6.25
+    },
+    {
+      "pillars": [
+        32,
+        33
+      ],
+      "review_id": "SG-T02-01",
+      "shown_overlay": "CEW_CROSS02_SG_T02_02_source_overlay.png",
+      "value_m": 4.95
+    },
+    {
+      "pillars": [
+        9,
+        1
+      ],
+      "review_id": "SG-T02-05",
+      "shown_overlay": "CEW_CROSS02_SG_T02_05_source_overlay.png",
+      "value_m": 5.6
+    }
+  ]
+}

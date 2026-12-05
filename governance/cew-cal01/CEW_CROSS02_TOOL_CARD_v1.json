@@ -1,0 +1,40 @@
+{
+  "schema": "CEW_TOOL_CARD_v1",
+  "tool_id": "cew.cross.source-axis-acquisition",
+  "stage": "SOURCE_AXIS_WITNESS_ACQUISITION",
+  "entrypoint": "experiments.cew_cal01.source_axis_bridge",
+  "router": "experiments.cew_cal01.workflow_router.route",
+  "inputs": [
+    "frozen TAV-01S and TAV-02S 300dpi grayscale rasters",
+    "qualified CEW-CROSS-01 input with source digest and human-reviewed quote"
+  ],
+  "output_schema": "CEW_CROSS02_SOURCE_WITNESS_REPLAY_v1",
+  "preconditions": [
+    "source pixel SHA matches frozen record",
+    "identification of pillar numbers from entire source",
+    "explicit bounded pillar section image region"
+  ],
+  "failure_policy": "FAIL_CLOSED_SOURCE_DIGEST_OR_TICK_RESIDUAL_DRIFT",
+  "allowed": [
+    "record per-pillar observed centerline segment",
+    "project axes to chain",
+    "measure residual",
+    "produce diagnostic overlays"
+  ],
+  "forbidden": [
+    "pixel_to_metre_global_fit",
+    "inferred_engineering_signoff",
+    "write_canonical_geometry",
+    "activate_primary_anchor",
+    "cross_sheet_equivalence"
+  ],
+  "professional_signoff_collected": false,
+  "authority": {
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "engineering_authority_effect": "NONE",
+    "m0g_authorized": false,
+    "metric_calibration_authorized": false,
+    "primary_anchor_count": 0
+  }
+}

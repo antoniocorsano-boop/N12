@@ -1,0 +1,163 @@
+{
+  "axis_direction_verdict": "SOURCE_MULTI_STROKE_CORROBORATED_PRECISION_REVIEW_PENDING",
+  "canonical_geometry_authorized": false,
+  "canonical_write_authorized": false,
+  "metric_calibration_authorized": false,
+  "pillar_axis_stroke_evidence": [
+    {
+      "authority": {
+        "canonical_geometry_authorized": false,
+        "engineering_signoff": false,
+        "metric_calibration_authorized": false,
+        "primary_anchor_authorized": false
+      },
+      "documented_tick_y_px": 5726.0,
+      "fit_intercept_px": 5739.9076,
+      "fit_slope_y_per_x": -0.0017993,
+      "fit_status": "DIAGNOSTIC_SOURCE_STROKE_DIRECTION_NOT_METRIC_FIT",
+      "leave_one_window_out_predicted_y_px": [
+        5743.535,
+        5737.5927,
+        5735.0
+      ],
+      "leave_one_window_out_spread_px": 8.535,
+      "observations": [
+        {
+          "ink_support_px": 125,
+          "window_pixel_sha256": "deb6fb3e7eccf198da6f629f7cdcfd0afbd36874739e04bf7e71c3f34f34dd1d",
+          "window_source_px": [
+            2200,
+            5721,
+            2700,
+            5746
+          ],
+          "x_px": 2450.0,
+          "y_px": 5735.0
+        },
+        {
+          "ink_support_px": 128,
+          "window_pixel_sha256": "7da50d21acc32dd90631949d210fa29882110cf4a2eb5aecdbbf94e2726e2439",
+          "window_source_px": [
+            3100,
+            5721,
+            3500,
+            5746
+          ],
+          "x_px": 3300.0,
+          "y_px": 5735.0
+        },
+        {
+          "ink_support_px": 156,
+          "window_pixel_sha256": "c8d41e26e207bf7014d3e10e78742a5063e6bdb438749692a402d433b5efcb06",
+          "window_source_px": [
+            3900,
+            5721,
+            4300,
+            5746
+          ],
+          "x_px": 4100.0,
+          "y_px": 5732.0
+        }
+      ],
+      "pillar_key": "T01_P18",
+      "pillar_number": 18,
+      "projected_y_px": 5738.0651,
+      "projection_chain_x_px": 1024.0,
+      "section_center_y_px": 5733.0,
+      "selection_basis": "SOURCE_STROKE_NEAR_COLUMN_CENTER_NOT_DIMENSION_TICK",
+      "source_id": "TAV-01S",
+      "source_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "tick_discrepancy_px": 12.0651
+    },
+    {
+      "authority": {
+        "canonical_geometry_authorized": false,
+        "engineering_signoff": false,
+        "metric_calibration_authorized": false,
+        "primary_anchor_authorized": false
+      },
+      "documented_tick_y_px": 6686.0,
+      "fit_intercept_px": 6688.5607,
+      "fit_slope_y_per_x": 0.0008411,
+      "fit_status": "DIAGNOSTIC_SOURCE_STROKE_DIRECTION_NOT_METRIC_FIT",
+      "leave_one_window_out_predicted_y_px": [
+        6696.455,
+        6688.2433,
+        6689.3516,
+        6687.5368
+      ],
+      "leave_one_window_out_spread_px": 8.9182,
+      "observations": [
+        {
+          "ink_support_px": 131,
+          "window_pixel_sha256": "bcf28bddd64626a565f33d611af6b7d0a9ec956dc1c41ece82d4c27f886473b6",
+          "window_source_px": [
+            1200,
+            6688,
+            1600,
+            6713
+          ],
+          "x_px": 1400.0,
+          "y_px": 6688.0
+        },
+        {
+          "ink_support_px": 128,
+          "window_pixel_sha256": "f46a7e9819788411c87fa67348b4f24310292786bc2f23fe24fe8297c5801311",
+          "window_source_px": [
+            2400,
+            6688,
+            2800,
+            6713
+          ],
+          "x_px": 2600.0,
+          "y_px": 6693.0
+        },
+        {
+          "ink_support_px": 132,
+          "window_pixel_sha256": "0a6248f325bb2d15ac0e76c736469596c431780aeef0c9cd7bdc4b448c0aec5b",
+          "window_source_px": [
+            3200,
+            6688,
+            3600,
+            6713
+          ],
+          "x_px": 3400.0,
+          "y_px": 6693.0
+        },
+        {
+          "ink_support_px": 78,
+          "window_pixel_sha256": "55ae1aa5b54d0f6596af30e208728f8eac6a42fb3612f97a7b9651108dc602ed",
+          "window_source_px": [
+            4000,
+            6688,
+            4400,
+            6713
+          ],
+          "x_px": 4200.0,
+          "y_px": 6690.0
+        }
+      ],
+      "pillar_key": "T01_P19",
+      "pillar_number": 19,
+      "projected_y_px": 6689.4221,
+      "projection_chain_x_px": 1024.0,
+      "section_center_y_px": 6699.5,
+      "selection_basis": "SOURCE_STROKE_NEAR_COLUMN_CENTER_NOT_DIMENSION_TICK",
+      "source_id": "TAV-01S",
+      "source_pixel_sha256": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+      "tick_discrepancy_px": 3.4221
+    }
+  ],
+  "pixel_to_metre_fit_performed": false,
+  "primary_anchor_count": 0,
+  "professional_visual_confirmation_preserved": true,
+  "relation_m": 4.05,
+  "review_id": "SG-T01-01",
+  "schema": "CEW_CROSS04_REMOTE_STROKE_DIRECTION_REVIEW_v1",
+  "source_based_orientation_clearance": false,
+  "source_pixel_sha256": {
+    "TAV-01S": "4f29df671e2f641315ad23a1e01ce3d5271b8a3aba8674c5aaae0269c02559a0",
+    "TAV-02S": "8f8a66a3d158b2d6ee64d9f9d64c7fd63122fef528eab05d22babd8916b7b82c"
+  },
+  "tool_id": "cew.cross.multistroke-axis-direction"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "CEW_CROSS01_QUALIFICATION_v1",
+  "task": "CEW-CROSS-01",
+  "date_local": "2026-12-04",
+  "test_status": "LOCAL_PASS",
+  "previous_and_new_test_count": 62,
+  "new_engine_and_router_test_count": 20,
+  "source_pixel_integrity": "BOTH_PRIMARY_RASTERS_SHA256_MATCHED",
+  "source_geometry_match_count": 1,
+  "pending_witness_count": 4,
+  "matched_relation_ids": [
+    "SG-T01-02"
+  ],
+  "pending_relation_ids": [
+    "SG-T01-01",
+    "SG-T02-01",
+    "SG-T02-02",
+    "SG-T02-05"
+  ],
+  "engine_digest": "sha256:60b20fa09b70b0ccc80fba45f2b8437dedd7a10277047600649155299f48a9a0",
+  "workflow_stage": "AXIS_CHAIN_CROSSING",
+  "authority": {
+    "canonical_geometry_authorized": false,
+    "canonical_write_authorized": false,
+    "engineering_authority_effect": "NONE",
+    "m0g_authorized": false,
+    "metric_calibration_authorized": false,
+    "primary_anchor_count": 0
+  },
+  "global_metric_fit_performed": false,
+  "developer_warning": "Local tests verified; independent review and remote CI not yet acquired; no plugin/tool installed for automatic ChatGPT invocation."
+}
