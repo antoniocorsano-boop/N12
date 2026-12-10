@@ -57,6 +57,12 @@ Ultimo master geometrico attestato: **R63**, https://github.com/antoniocorsano-b
 - Fasce fronte sud G2–G4: sei sottili residui tamponamento disattivati e conservati, 42/90 campioni occultati prima, 0 dopo. G1 separato per occlusione soletta/balcone; altri prospetti e pilastri ancora da indagare. 2128 geometrie e trasformazioni originali conservate, 17 nuovi solidi chiusi, 2145 oggetti; riapertura Blender PASS. Riserve R65/R64 invariate.
 - Prossimo: riscontro visivo, verifica contorno/raccordi cornicione e terrazze, parapetto del nuovo balcone, diagnosi causale fasce/pilastri degli altri fronti. Nessuna modifica portante, CI o spesa. Non ripetere controlli già superati a parità di evidenze.
 
+### R67 — ultima candidata di studio (10 dicembre 2026)
+- Verbale: https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7587407802. Completamento architettonico parziale, non approvato. Base R66 conservata.
+- Libreria: `/N12_R67_studio.blend`, 1427096 byte, SHA-256 `0bfbed22caf3e3bf241445ff1d6034f3d96fddee6d349c7e1d16a02235502fd3`; `/N12_R67_fascicolo.zip`, 2473351 byte, SHA-256 `9821aa8d40c2b6c96e6de6a137366c1a01e34a0282ea85fc8c785a6ca23402d6`, 34/34 impronte e CRC PASS.
+- Parapetto grafico G1 sud: 9 curve omologhe R55 G2; non verifica protezione. Audit 930 facce laterali nominali: tre residui sottili disattivati davanti a P3–P4 G2/G3/G4, RED/GREEN 30 campioni occultati prima, 0 dopo su 45 ravvicinati; altre occlusioni non escluse. 2145 geometrie/trasformazioni originarie conservate, 2154 ID univoci. Cornicione: confronto XY con terrazze positivo nel perimetro numerico, profilo reale e contorno S05 integrale non qualificati. Viste integrali/architettoniche e sezioni diagnostiche nel fascicolo. Muro curvo HOLD, nessuna nuova fonte; riserve R65/R64 invariate.
+- Prossimo: riscontro visivo e confronto documentale mirato prima di R68, senza ripetere audit a parità di evidenza. Nessuna modifica portante, CI, spesa o validazione strutturale/esecutiva.
+
 ## 5. Vincoli tecnici e di evidenza
 - Stati DOC, MIS, RIF, INF, INC, ND secondo README. Una provenienza, un modello geometrico o una concordanza nominale non equivalgono a una misura in opera.
 - La sezione architettonica storica non rappresenta lo stato reale; il modulo nominale 300+20 cm (320 cm) è un riscontro storico, non una conferma di quota posa fondazioni, garage, finiture o mansarda reale. Non modificare la configurazione reale già acquisita sulla base di quella sezione.
