@@ -1,0 +1,31 @@
+name: CEW public IFC dependency acquisition
+on:
+  push:
+    branches: [diagnostic/cew-ifc-dependency-r79]
+    paths: ['.github/workflows/cew-ifc-dependency-r79.yml']
+permissions: {}
+jobs:
+  acquire:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Acquire public binary wheels only
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir wheels
+          cat > requirements.txt <<'EOF'
+          ifcopenshell==0.8.5 --hash=sha256:c03c47abbfd0afddcbc91b510d984d7c017a222877460da5e0a6496d89f185e4
+          isodate==0.7.2 --hash=sha256:28009937d8031054830160fce6d409ed342816b543597cece116d966c6d99e15
+          EOF
+          python3 -m pip download --index-url https://pypi.org/simple --no-deps --only-binary=:all: --require-hashes --platform manylinux_2_31_x86_64 --python-version 3.13 --implementation py --abi none -r requirements.txt -d wheels
+          cd wheels
+          printf '%s  %s\n' c03c47abbfd0afddcbc91b510d984d7c017a222877460da5e0a6496d89f185e4 ifcopenshell-0.8.5-py313-none-manylinux_2_31_x86_64.whl 28009937d8031054830160fce6d409ed342816b543597cece116d966c6d99e15 isodate-0.7.2-py3-none-any.whl > SHA256SUMS
+          sha256sum -c SHA256SUMS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cew-ifc-public-wheels-r79
+          path: wheels/
+          retention-days: 1
+          if-no-files-found: error
