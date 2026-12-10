@@ -84,6 +84,12 @@ Ultimo master geometrico attestato: **R63**, https://github.com/antoniocorsano-b
 - S03/S04 e confronto R69 lungo P9–P17: cinque campioni per livello, sporgenze firmate G2 -0,71/+1,56 cm, G3 +4,44/+8,45 cm, non confermate come reali. Nessun taglio di solaio. Terrapieno HOLD, schema R68 conservato e R54 non riattivata.
 - Prossimo: riscontro visivo, acquisizione del tracciato terreno con annotazione ortofoto o foto idonee e confronto documentale mirato delle riserve facciate. Non reiterare verifiche in assenza di nuove evidenze. Nessuna modifica portante, CI, spesa o validazione strutturale/esecutiva.
 
+### R73 — ultima candidata di studio (10 dicembre 2026)
+- Verbale: https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7592417732. Base R70 conservata; variante grafica non approvata.
+- Libreria: `/N12_R73_studio.blend`, 1475462 byte, SHA-256 `d4f820b35136751c895cb1987a983edd7e748498e0f73a4068e68aa5ec494690`; `/N12_R73_fascicolo.zip`, 726616 byte, SHA-256 `0e77628d02141052628fa0acc6b1adbf15cd1267b8d8149145e842ef80c2b4a2`, 15/15 impronte e CRC PASS. RIF annotato in Libreria privata CEW-N12-GEOREF-01.
+- Tracciato grafico ovest/nord, curva ingresso degradante fino a zero locale, piazzale da lettura visiva. H=2,2 m nominale riusata R42, non misura; datum locale R42 -3,2 m da confermare. Quattro superfici di studio, 2186 geometrie originarie invariate, 2190 ID univoci, riapertura PASS. R54 non riattivata. Nessun dimensionamento o validazione esecutiva.
+- Prossimo riscontro visivo e affinamento morfologico, quote e aiuole da verificare. Riserve R70/R72 invariate. Nessuna nuova acquisizione WMTS, CI, spesa o modifica portante.
+
 ## 5. Vincoli tecnici e di evidenza
 - Stati DOC, MIS, RIF, INF, INC, ND secondo README. Una provenienza, un modello geometrico o una concordanza nominale non equivalgono a una misura in opera.
 - La sezione architettonica storica non rappresenta lo stato reale; il modulo nominale 300+20 cm (320 cm) è un riscontro storico, non una conferma di quota posa fondazioni, garage, finiture o mansarda reale. Non modificare la configurazione reale già acquisita sulla base di quella sezione.
