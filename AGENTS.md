@@ -63,6 +63,13 @@ Ultimo master geometrico attestato: **R63**, https://github.com/antoniocorsano-b
 - Parapetto grafico G1 sud: 9 curve omologhe R55 G2; non verifica protezione. Audit 930 facce laterali nominali: tre residui sottili disattivati davanti a P3–P4 G2/G3/G4, RED/GREEN 30 campioni occultati prima, 0 dopo su 45 ravvicinati; altre occlusioni non escluse. 2145 geometrie/trasformazioni originarie conservate, 2154 ID univoci. Cornicione: confronto XY con terrazze positivo nel perimetro numerico, profilo reale e contorno S05 integrale non qualificati. Viste integrali/architettoniche e sezioni diagnostiche nel fascicolo. Muro curvo HOLD, nessuna nuova fonte; riserve R65/R64 invariate.
 - Prossimo: riscontro visivo e confronto documentale mirato prima di R68, senza ripetere audit a parità di evidenza. Nessuna modifica portante, CI, spesa o validazione strutturale/esecutiva.
 
+### R68 — ultima candidata di studio (10 dicembre 2026)
+- Verbale: https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7588184220. Revisione mirata parziale, non definitiva. Base R67 conservata.
+- Libreria: `/N12_R68_studio.blend`, 1441527 byte, SHA-256 `b5c13a8faa8a384b4e4ca3cfcc7684fa377be65e0b67d7371379ce09884bc7dd`; `/N12_R68_fascicolo.zip`, 2312146 byte, SHA-256 `0bc47bfa2a26f96a6456fc05a65ad9e6a51744179fc33a031d559f01c3156e15`, 26/26 impronte e CRC PASS.
+- S05 originale quota locale 120 cm, 16 raccordi 45°; variante uniforme 1,20 m e altezza grafica A06 0,88 m, inferiore al parapetto nominale. Sovrapposizioni XY con terrazze 2,697/2,209/1,077 m²: raccordo HOLD. Ovest: 12 tamponamenti ritagliati, nove elementi verificati su 135 campioni ravvicinati: 72 occultazioni da tamponamenti prima, 0 dopo; 7 da solette restano. Nessuna modifica portante.
+- Terreno RIF: continuità ovest e nord fino al termine ala sinistra, seminterrato, accesso anteriore libero, uscita garage destra a quota zero riferita (distinguere datum PT da quota accesso locale). Solo schema funzionale; tracciato e quote HOLD, nessun nuovo solido terreno. R54 respinta.
+- Prossimo: riscontro visivo, raccordo cornice/terrazze, verifica sporgenze solette e coperture pilastri residue, fonte tracciato terreno. Riserve precedenti invariate; nessuna CI, spesa o validazione strutturale/esecutiva.
+
 ## 5. Vincoli tecnici e di evidenza
 - Stati DOC, MIS, RIF, INF, INC, ND secondo README. Una provenienza, un modello geometrico o una concordanza nominale non equivalgono a una misura in opera.
 - La sezione architettonica storica non rappresenta lo stato reale; il modulo nominale 300+20 cm (320 cm) è un riscontro storico, non una conferma di quota posa fondazioni, garage, finiture o mansarda reale. Non modificare la configurazione reale già acquisita sulla base di quella sezione.
