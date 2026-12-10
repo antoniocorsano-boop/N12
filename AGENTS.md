@@ -77,6 +77,13 @@ Ultimo master geometrico attestato: **R63**, https://github.com/antoniocorsano-b
 - Sette occlusioni residue P9–P17: solette R40 G2/G3 nei 20 cm superiori nominali delle travi; nessun taglio senza evidenza. Terreno HOLD: tracciato non leggibile continuativamente; datum locale uscita garage destro da riconciliare con PT e R42 -3,20 m. Nessuna nuova geometria terreno.
 - Prossimo riscontro visivo e sezione reale cornice/parapetto, documentazione sporgenze solette e acquisizione tracciato/quote terreno; non ripetere verifiche a parità di evidenza. Nessuna modifica portante, CI, spesa o validazione strutturale/esecutiva.
 
+### R70 — ultima candidata di studio (10 dicembre 2026)
+- Verbale: https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7589263367. Variante grafica non approvata; base R69 conservata.
+- Libreria: `/N12_R70_studio.blend`, 1451954 byte, SHA-256 `cc24875ef127eb7999f837291760a815d3fdc0b8f4816e82fe2637ccdb818dce`; `/N12_R70_fascicolo.zip`, 1204399 byte, SHA-256 `629e5be3caa1e07e21c323cd54e3216096b4e106cb0d0ae0f200e1802e29e453`, 20/20 impronte CRC PASS.
+- A06 profilo triangolare cavo in variante grafica, contorno e mitre R68/R69 conservati; 2185 geometrie originali invariate, una nuova mesh chiusa, 2186 ID, riapertura PASS. Non spessori materiali accertati.
+- S03/S04 e confronto R69 lungo P9–P17: cinque campioni per livello, sporgenze firmate G2 -0,71/+1,56 cm, G3 +4,44/+8,45 cm, non confermate come reali. Nessun taglio di solaio. Terrapieno HOLD, schema R68 conservato e R54 non riattivata.
+- Prossimo: riscontro visivo, acquisizione del tracciato terreno con annotazione ortofoto o foto idonee e confronto documentale mirato delle riserve facciate. Non reiterare verifiche in assenza di nuove evidenze. Nessuna modifica portante, CI, spesa o validazione strutturale/esecutiva.
+
 ## 5. Vincoli tecnici e di evidenza
 - Stati DOC, MIS, RIF, INF, INC, ND secondo README. Una provenienza, un modello geometrico o una concordanza nominale non equivalgono a una misura in opera.
 - La sezione architettonica storica non rappresenta lo stato reale; il modulo nominale 300+20 cm (320 cm) è un riscontro storico, non una conferma di quota posa fondazioni, garage, finiture o mansarda reale. Non modificare la configurazione reale già acquisita sulla base di quella sezione.
