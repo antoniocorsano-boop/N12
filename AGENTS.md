@@ -121,6 +121,12 @@ Ultimo master geometrico attestato: **R63**, https://github.com/antoniocorsano-b
 - RIF nuove foto: prospetto anteriore e angolo destro; conservare riseghe reali del cornicione, compatibili con raccordi a 45°. S05/R70 presentano già rientranze; ulteriori posizione/profondità non accertate. Foto in Libreria privata. Nessuna modifica geometrica.
 - Prossimo: risolvere eccezioni rientri, mansarda e frammenti multi-campata; consolidare relazioni parete-vano-serramento; acquisire esportatore standard. IfcOpenShell/Bonsai non individuati localmente, IFC non prodotto. Nessuna CI, spesa o modifica portante.
 
+### R79 — ultima candidata pre-IFC (10 dicembre 2026)
+- Verbale: https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7595830756. Base R78 conservata; priorità consegna IFC, non sviluppo applicativo.
+- Libreria: `/N12_R79_preIFC.blend`, 1884088 byte, SHA-256 `550cd2fa05a066af3174a729ddf03647419a27e4aff6756a4a2811ba140ebc64`; `/N12_R79_preIFC_fascicolo.zip`, 323584 byte, SHA-256 `74f3bc206f5ef3f0bf4bee5515fac3bd503574924d5f92a33135e8fe848670cc`, 11/11 impronte e CRC PASS.
+- Regole cumulative: impilamento, unione multicampata, pannelli R53 e facce R65. 332/414 frammenti, 119 aggregazioni candidate, 72/90 aperture associate. Residui 82 e 18. Payload 1071 oggetti, 29212 triangoli, 123 curve valutate a mesh; 822 mesh a incidenza degli spigoli due, 249 aperte o non manifold; tre riferimenti R40 non promuovere a solai definitivi. Riapertura: 2275 firme geometriche, 504 assegnazioni, 1071 mesh riprodotte esattamente.
+- IfcOpenShell e Isodate assenti localmente; trasferimento diretto fallito. Candidato offline ifc-dependency-candidate.yml nel fascicolo: acquisizione esclusivamente pacchetti pubblici IfcOpenShell 0.8.5 e Isodate 0.7.2 per CPython 3.13, SHA256 ufficiali, Ubuntu 24.04, timeout 4 min, nessun dato N12. YAML/bash PASS; non applicato, non eseguito. Prossimo: autorizzazione pertinente per un solo run pubblico standard gratuito, poi qualificazione locale IFC4 ed esportazione. Nessuna CI, spesa o modifica geometrica; IFC non prodotto.
+
 ## 5. Vincoli tecnici e di evidenza
 - Stati DOC, MIS, RIF, INF, INC, ND secondo README. Una provenienza, un modello geometrico o una concordanza nominale non equivalgono a una misura in opera.
 - La sezione architettonica storica non rappresenta lo stato reale; il modulo nominale 300+20 cm (320 cm) è un riscontro storico, non una conferma di quota posa fondazioni, garage, finiture o mansarda reale. Non modificare la configurazione reale già acquisita sulla base di quella sezione.
