@@ -9,6 +9,8 @@ Questo file è il punto di ingresso obbligatorio per ogni agente e ogni nuova co
 - Git conserva lo stato canonico; i depositi riservati conservano originali, ambienti, master Blender, fascicoli e ricevute. La chat non è la fonte di verità.
 - Prima di ogni modifica verificare repository, ramo, HEAD, stato locale e lavorazioni parallele. Non sovrascrivere candidati o originali.
 
+- Quadro architetturale permanente CEW: [CEW-WORKFLOW-REFERENCE-01](docs/CEW-WORKFLOW-REFERENCE-01.md), schema versionato della filiera e ciclo di collaudo; consultarlo per le decisioni architetturali. Lo stato operativo resta nel piano #196.
+
 ## 2. Procedura obbligatoria di ripresa
 1. Leggere questo file, README e il piano #196 con gli ultimi commenti. Identificare ultima revisione attestata, prossimo intervento, riserve, autorizzazioni e lavori in corso.
 2. Cercare i materiali per nome e percorso nel deposito autorizzato (Libreria ChatGPT o archivio locale già recuperato); non chiedere nuovi caricamenti prima di avere verificato le fonti disponibili. Non presumere che /mnt/data o altre directory temporanee persistano.
