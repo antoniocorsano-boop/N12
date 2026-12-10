@@ -1,6 +1,6 @@
 # CEW-WORKFLOW-REFERENCE-01 — Quadro di riferimento
 
-**Versione 1.0 — 10 dicembre 2026.** Quadro operativo evolutivo del Civil Existing Workflow (CEW), derivato dall'esperienza pilota N12. Non costituisce attestazione di completezza né validazione professionale del modello.
+**Versione 1.1 — 10 dicembre 2026.** Quadro operativo evolutivo del Civil Existing Workflow (CEW), derivato dall'esperienza pilota N12. Non costituisce attestazione di completezza né validazione professionale del modello.
 
 ## Architettura della filiera
 
@@ -76,6 +76,12 @@ flowchart LR
 
 Fonte canonica geometrica: master Blender e regole semantiche versionate. IFC derivato. Le correzioni semantiche approvate rientrano nella fonte o nelle regole. Conservare identificativi, originali e motivazioni delle differenze. Non archiviare ogni esportazione temporanea; conservare i candidati consolidati, gli esiti e le riserve.
 
+### Aggiornamenti incrementali: principio permanente
+
+Il modello precedente resta integro. Prima di ogni lotto si dichiarano gli identificativi e i campi da modificare, le aggiunte/rimozioni e la base. Gli elementi direttamente interessati sono aggiornati selettivamente; quelli correlati vengono controllati senza autorizzazione implicita a modificarli; gli altri sono protetti dal confronto delle regressioni. Il salvataggio IFC può riscrivere il file ma non richiede la rigenerazione delle geometrie.
+
+Il controllo CEW-INCREMENTAL-01, referenziato in AGENTS.md, integra l'audit IFC esistente. Relazioni effettive, gruppi candidati e vicinanza geometrica costituiscono un primo perimetro di controllo, non un grafo esaustivo. Restano obbligatori i controlli di lotto, il riscontro visivo, l'audit e la conservazione del candidato consolidato. Nessuna nuova installazione, servizio o CI per il collaudo ordinario.
+
 ## Continuità operativa
 
 - Entrata obbligatoria: [AGENTS.md](../AGENTS.md), [README](../README.md), [piano permanente N12](https://github.com/antoniocorsano-boop/N12/issues/196).
@@ -97,3 +103,4 @@ Il modello di studio non equivale a rilievo metrico, verifica strutturale, proge
 | Versione | Data | Decisione |
 | --- | --- | --- |
 | 1.0 | 2026-12-10 | Quadro iniziale e ciclo incrementale, riferiti a R80 e CEW-BIM-RECOVERY-01 |
+| 1.1 | 2026-12-10 | Principio di aggiornamento incrementale e controllo delle variazioni dichiarate; CEW-INCREMENTAL-01 |
