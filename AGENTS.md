@@ -102,6 +102,12 @@ Ultimo master geometrico attestato: **R63**, https://github.com/antoniocorsano-b
 - Audit 930 facce, 13950 campioni; 478 occultazioni esterne da tamponamento entro 10 cm; 63 tamponamenti sostituiti da 73 solidi chiusi, 7 gruppi respinti. GREEN: 356/478 risolti, 122 residui. Conteggio esterno target 1954→2310 senza riduzione per faccia. Sei falde con materiale grafico terracotta indicativo, materiali mesh originali preservati; copia del terreno con sola ombreggiatura continua. 2192 geometrie originarie conservate, 74 nuovi oggetti, 2266 ID univoci, riapertura PASS.
 - Prossimo: diagnosi selettiva dei 122 residui, poi coordinamento aperture/cornicione; riserve solette R40, tre gruppi aperture R65, profilo R70, quote terreno/aiuola/piazzale, copertura e lucernario ancora aperte. Nessuna CI, spesa o modifica portante.
 
+### R76 — ultima candidata di studio (10 dicembre 2026)
+- Verbale: https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7593550239. Coordinamento fotografico parziale, base R75 conservata.
+- Libreria: `/N12_R76_studio.blend`, 1558204 byte, SHA-256 `c2702396f04b41b59892427713b837a2a73908a53f277ee51d2b7927c3694281`; `/N12_R76_fascicolo.zip`, 686769 byte, SHA-256 `f0c67b6b5e24a2a568bea919c8353501f848b069e5f8e4fd37635e3ffe7aa2e8`, 17/17 impronte e CRC PASS.
+- Recuperate 13 immagini dalla relazione preliminare con allegati: 3 viste giugno 2024, 6 dettagli, 4 tavole, catalogo nel fascicolo. F03: finestra stretta con davanzale, corrispondenza A3-01/P9 inferita; variante nominale 0,65 x 1,20 m e davanzale 0,90 m. 3 serramenti sostituiti, 6 solidi grafici; 2266 geometrie originarie conservate, 2275 ID. Audit 66 aperture, 9 campioni ciascuna: 9→6 aperture con interferenze, 39→30 campioni bloccati, altre 63 immutate; riapertura PASS.
+- Prossimo: associazione foto-campate, A3-06/P6 e A3-15/P32, portali/finestra alta F05, continuità fasce e pilastri. Riserve R75 conservate; nessuna CI, spesa o modifica portante.
+
 ## 5. Vincoli tecnici e di evidenza
 - Stati DOC, MIS, RIF, INF, INC, ND secondo README. Una provenienza, un modello geometrico o una concordanza nominale non equivalgono a una misura in opera.
 - La sezione architettonica storica non rappresenta lo stato reale; il modulo nominale 300+20 cm (320 cm) è un riscontro storico, non una conferma di quota posa fondazioni, garage, finiture o mansarda reale. Non modificare la configurazione reale già acquisita sulla base di quella sezione.
