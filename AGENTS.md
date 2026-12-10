@@ -90,6 +90,12 @@ Ultimo master geometrico attestato: **R63**, https://github.com/antoniocorsano-b
 - Tracciato grafico ovest/nord, curva ingresso degradante fino a zero locale, piazzale da lettura visiva. H=2,2 m nominale riusata R42, non misura; datum locale R42 -3,2 m da confermare. Quattro superfici di studio, 2186 geometrie originarie invariate, 2190 ID univoci, riapertura PASS. R54 non riattivata. Nessun dimensionamento o validazione esecutiva.
 - Prossimo riscontro visivo e affinamento morfologico, quote e aiuole da verificare. Riserve R70/R72 invariate. Nessuna nuova acquisizione WMTS, CI, spesa o modifica portante.
 
+### R74 — ultima candidata di studio (10 dicembre 2026)
+- Verbale: https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7592581845. Priorità completamento rappresentazione architettonica e morfologica, separata dal dimensionamento. Base R73 conservata.
+- Libreria: `/N12_R74_studio.blend`, 1492635 byte, SHA-256 `f4fc18ff4ce3655d182d9e1cc4750f56bd9847c8a78c36f3b330b8889b09be50`; `/N12_R74_fascicolo.zip`, 466547 byte, SHA-256 `02e1215be6e5321eeecc0a87d996d0a315bd51253b897fad309769517a1069a4`, 12/12 impronte e CRC PASS.
+- Spessore grafico 30 cm verso il verde, tracciato esterno XY invariato, raccordo curvo a zero. Due porzioni chiuse, semplificazione locale nominale 0,03437 m sul ramo rettilineo presso giunzione. Terreno grafico ritagliato e raccordato. 2190 geometrie originarie conservate; due superfici disattivate, due oggetti nuovi, 2192 ID univoci, riapertura PASS.
+- Prossimo riscontro visivo e affinamento della rappresentazione, inclusa triangolazione del terreno. Quote R73 nominali, riserve R70/R72 invariate. Nessuna CI, spesa o modifica portante.
+
 ## 5. Vincoli tecnici e di evidenza
 - Stati DOC, MIS, RIF, INF, INC, ND secondo README. Una provenienza, un modello geometrico o una concordanza nominale non equivalgono a una misura in opera.
 - La sezione architettonica storica non rappresenta lo stato reale; il modulo nominale 300+20 cm (320 cm) è un riscontro storico, non una conferma di quota posa fondazioni, garage, finiture o mansarda reale. Non modificare la configurazione reale già acquisita sulla base di quella sezione.
