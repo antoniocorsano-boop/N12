@@ -31,16 +31,16 @@ Blender è una capacità già acquisita e qualificata nell'ecosistema; non è ne
 
 Riferimenti di filiera: https://github.com/antoniocorsano-boop/trama-ecosistema/issues/340 e https://github.com/antoniocorsano-boop/trama-ecosistema/issues/354; repository https://github.com/antoniocorsano-boop/Curriculum-Atlas.
 
-Il pacchetto di recupero Blender è stato individuato in Libreria (391606634 byte); recuperarlo e verificare il suo manifesto prima dell'esecuzione. Versione riferita nell'ultima sessione: Blender 5.2.3 LTS; confermarla mediante il binario effettivo. Utilizzare avvio locale senza interfaccia ove appropriato, sola lettura per gli audit, copia distinta per eventuali modifiche autorizzate. Non considerare disponibile un ambiente soltanto perché documentato. Se il deposito non è accessibile, registrare il blocco specifico; non sostituire il software con simulazioni.
+Il pacchetto di recupero Blender è stato individuato in Libreria (391606634 byte); recuperarlo e verificare il suo manifesto prima dell'esecuzione. Versione verificata R64: Blender 5.2.3 LTS; ZIP di recupero SHA-256 `e630126b853d188a376a5dbb44b593796b686a7c9f1fd17c5539811eb10928fe`, manifesto 6/6 PASS. Confermare versione e avvio mediante il binario effettivo al ripristino. Utilizzare avvio locale senza interfaccia ove appropriato, sola lettura per gli audit, copia distinta per eventuali modifiche autorizzate. Non considerare disponibile un ambiente soltanto perché documentato. Se il deposito non è accessibile, registrare il blocco specifico; non sostituire il software con simulazioni.
 
 ## 4. Checkpoint di recupero — 10 dicembre 2026
-Ultima revisione attestata nel piano: **R63**, https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7584536647.
+Ultimo master geometrico attestato: **R63**, https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7584536647.
 - Fascicolo: /N12_R63_fascicolo.zip (radice Libreria, 1410081 byte).
 - SHA-256: 477690fb6f8deb3b4b5f41dde05b8504d44ba88767dcc5b8fd9b3cbe6e4b944e.
 - Master: /N12_R63_informativo.blend; verificarne l'identità col membro del fascicolo.
 - Base di confronto: /N12_R62_fascicolo.zip; SHA-256 21bdf02a255387a2cdef1ece86da963226a2e71a83aef68bb1286d41c7f8dfab; verbale https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7584335628.
 - 1929 oggetti Blender (non 1929 componenti edilizie distinte), 18 tavole originali, 254 provenienze residue ricondotte ai registri di gruppo/revisione, 1 camera non edilizia, 11 famiglie di riserve conservate. Il collegamento di gruppo non equivale a fonte metrica puntuale.
-- R64: qualificazione generale del modello di studio, macrointervento C, avviata secondo il resoconto di sessione; non ancora chiusa o attestata da un fascicolo R64 nel piano al momento della redazione. Riprendere dal più recente esito verificabile, senza attribuire PASS non documentati.
+- **R64: ultimo fascicolo di verifica attestato**, primo lotto C: https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7585372509. Libreria `/N12_R64_fascicolo.zip`, 800514 byte, SHA-256 `4e86e8c354e32feedf931a838d88770c359d48b98b4d21c9e588a7bfa8ac155d`, 19/19 impronte e CRC PASS. Master R63 invariato SHA-256 `d33b6cf5dd1406faf528bf232b18f1b03c41025fa04f2ce9de88cd31e7f029e2`; non cercare un nuovo .blend R64. PASS integrità/fruibilità/inventario di studio; HOLD validazione metrica, raccordi puntuali e uso strutturale/esecutivo. Undici riserve conservate. Prossimo lotto C: raccordi falde/torrino, elementi emergenti e completezza rappresentativa, riuso R25/R47/R49/R58. Non ripetere l'audit R64 a parità di base.
 - Se il materiale viene spostato, aggiornare i riferimenti di deposito nel piano #196; cercare prima il nome esatto e verificare le impronte, non ricostruire per analogia.
 
 ## 5. Vincoli tecnici e di evidenza
