@@ -108,6 +108,12 @@ Ultimo master geometrico attestato: **R63**, https://github.com/antoniocorsano-b
 - Recuperate 13 immagini dalla relazione preliminare con allegati: 3 viste giugno 2024, 6 dettagli, 4 tavole, catalogo nel fascicolo. F03: finestra stretta con davanzale, corrispondenza A3-01/P9 inferita; variante nominale 0,65 x 1,20 m e davanzale 0,90 m. 3 serramenti sostituiti, 6 solidi grafici; 2266 geometrie originarie conservate, 2275 ID. Audit 66 aperture, 9 campioni ciascuna: 9→6 aperture con interferenze, 39→30 campioni bloccati, altre 63 immutate; riapertura PASS.
 - Prossimo: associazione foto-campate, A3-06/P6 e A3-15/P32, portali/finestra alta F05, continuità fasce e pilastri. Riserve R75 conservate; nessuna CI, spesa o modifica portante.
 
+### R77 — ultima candidata pre-IFC (10 dicembre 2026)
+- Verbale: https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7594443748. Priorità: completamento modello IFC, non sviluppo di applicazione autonoma. Base R76 conservata.
+- Libreria: `/N12_R77_preIFC.blend`, 1811106 byte, SHA-256 `c30dab5947df0966e96be32fa27f8e1067ff2eeee5c8b15852c8f8568c31bdf4`; `/N12_R77_preIFC_fascicolo.zip`, 152759 byte, SHA-256 `0296b06ad88fb22d44587446785332cce0922232b32db1f5dab661ebaa3731b3`, 8 impronte, CRC PASS.
+- 2275 oggetti, 1077 attivi, 1198 archiviati, 6 riferimenti attivi non edilizi esclusi. Proprietà candidate CEW_IFC_* e registro CSV: 165 pilastri, 200 travi/fasce, 58 fondazioni, 414 frammenti di involucro, 123 tratti parapetti, 90 superfici serramenti/vani, 8 falde, 6 solai/terrazze/cornicione, 3 sagome solai R40, 4 sistemazioni esterne. Verificati 22 gruppi A3 x 3 livelli. Geometrie, visibilità, trasformazioni, ID e proprietà precedenti conservati; riapertura PASS.
+- Prossimo: aggregazione logica pareti per campata/livello/faccia e associazione vano-parete-serramento; regole cumulative ed eccezioni documentate, esportazione standard e riapertura IFC. IfcOpenShell/Bonsai non individuati localmente; IFC non prodotto. Riserve R75/R76 invariate. Nessuna CI, spesa o modifica geometrica.
+
 ## 5. Vincoli tecnici e di evidenza
 - Stati DOC, MIS, RIF, INF, INC, ND secondo README. Una provenienza, un modello geometrico o una concordanza nominale non equivalgono a una misura in opera.
 - La sezione architettonica storica non rappresenta lo stato reale; il modulo nominale 300+20 cm (320 cm) è un riscontro storico, non una conferma di quota posa fondazioni, garage, finiture o mansarda reale. Non modificare la configurazione reale già acquisita sulla base di quella sezione.
