@@ -1,0 +1,56 @@
+# AGENTS.md — N12 / Civil Existing Workflow (CEW)
+
+## 1. Mandato permanente
+Questo file è il punto di ingresso obbligatorio per ogni agente e ogni nuova conversazione che opera su N12. Leggerlo prima di proporre modifiche, ripetere verifiche o chiedere all'utente di recuperare materiali. Non sostituisce il Registro Master, il piano permanente o i fascicoli tecnici.
+
+- Repository canonico: https://github.com/antoniocorsano-boop/N12
+- Piano permanente e cronologia operativa: https://github.com/antoniocorsano-boop/N12/issues/196 (leggere anche gli ultimi commenti).
+- Riferimenti di struttura e regole di evidenza: README.md, docs/, data/raw/, data/canonical/, evidence/, archive/, scripts/, model/.
+- Git conserva lo stato canonico; i depositi riservati conservano originali, ambienti, master Blender, fascicoli e ricevute. La chat non è la fonte di verità.
+- Prima di ogni modifica verificare repository, ramo, HEAD, stato locale e lavorazioni parallele. Non sovrascrivere candidati o originali.
+
+## 2. Procedura obbligatoria di ripresa
+1. Leggere questo file, README e il piano #196 con gli ultimi commenti. Identificare ultima revisione attestata, prossimo intervento, riserve, autorizzazioni e lavori in corso.
+2. Cercare i materiali per nome e percorso nel deposito autorizzato (Libreria ChatGPT o archivio locale già recuperato); non chiedere nuovi caricamenti prima di avere verificato le fonti disponibili. Non presumere che /mnt/data o altre directory temporanee persistano.
+3. Recuperare il fascicolo dell'ultima revisione, il master relativo e solo le basi necessarie al confronto. Verificare SHA-256, manifesto, CRC e identità del master rispetto al fascicolo. Se le evidenze divergono, diagnosticare prima di procedere; non tornare a una revisione precedente senza registrare la ragione.
+4. Recuperare l'ambiente qualificato secondo §3; verificarne impronte, versione, compatibilità, avvio reale e accesso ai file. Usare l'ambiente già disponibile se verificabile. Nessuna nuova installazione o dipendenza per mera dimenticanza.
+5. Eseguire esclusivamente le verifiche pertinenti al lotto attivo, riusando risultati precedenti se candidato, condizioni e perimetro coincidono. Distinguere controlli ereditati, nuovi controlli eseguiti e controlli non eseguiti.
+6. Conservare output, manifesti, log, versioni, decisioni, riserve, ricevute e istruzioni di riproduzione nel fascicolo; aggiornare #196 con riferimento esatto al deposito, SHA-256, esiti, prossimo passo e stato effettivo. Aggiornare questo file soltanto quando cambiano le regole permanenti, i riferimenti di recupero o il checkpoint sintetico. Nessuna duplicazione dei piani.
+7. Alla ripresa successiva, privilegiare il checkpoint più recente documentato e verificato; la tabella §4 è una base di recupero, non una sostituzione del piano aggiornato.
+
+## 3. Ambiente condiviso — riuso TRAMA / Atlas
+Blender è una capacità già acquisita e qualificata nell'ecosistema; non è necessario creare un nuovo motore per N12. Non confondere gli script artistici Atlas con validatori geometrici specifici di CEW.
+
+| Risorsa | Deposito autorizzato (percorso Libreria ChatGPT) |
+| --- | --- |
+| Ambiente di recupero Blender | /TRAMA/TRAMA-BLENDER-DEPENDENCY-RECOVERY-01.zip |
+| Qualificazione Blender | /TRAMA/TRAMA-BLENDER-QUALIFICATION-01-R3.zip |
+| Integrazione Atlas | /TRAMA/TRAMA-BLENDER-ATLAS-INTEGRATION-01-R5.zip |
+| Corpus originale CEW | /Civil Existing Workflow/CEW-ORIGINAL-CORPUS-01/CEW_ORIGINAL_CORPUS_01.zip |
+| Persistenza Git e recupero CEW | /Civil Existing Workflow/CEW-PERSISTENCE-01/ |
+
+Riferimenti di filiera: https://github.com/antoniocorsano-boop/trama-ecosistema/issues/340 e https://github.com/antoniocorsano-boop/trama-ecosistema/issues/354; repository https://github.com/antoniocorsano-boop/Curriculum-Atlas.
+
+Il pacchetto di recupero Blender è stato individuato in Libreria (391606634 byte); recuperarlo e verificare il suo manifesto prima dell'esecuzione. Versione riferita nell'ultima sessione: Blender 5.2.3 LTS; confermarla mediante il binario effettivo. Utilizzare avvio locale senza interfaccia ove appropriato, sola lettura per gli audit, copia distinta per eventuali modifiche autorizzate. Non considerare disponibile un ambiente soltanto perché documentato. Se il deposito non è accessibile, registrare il blocco specifico; non sostituire il software con simulazioni.
+
+## 4. Checkpoint di recupero — 10 dicembre 2026
+Ultima revisione attestata nel piano: **R63**, https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7584536647.
+- Fascicolo: /N12_R63_fascicolo.zip (radice Libreria, 1410081 byte).
+- SHA-256: 477690fb6f8deb3b4b5f41dde05b8504d44ba88767dcc5b8fd9b3cbe6e4b944e.
+- Master: /N12_R63_informativo.blend; verificarne l'identità col membro del fascicolo.
+- Base di confronto: /N12_R62_fascicolo.zip; SHA-256 21bdf02a255387a2cdef1ece86da963226a2e71a83aef68bb1286d41c7f8dfab; verbale https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7584335628.
+- 1929 oggetti Blender (non 1929 componenti edilizie distinte), 18 tavole originali, 254 provenienze residue ricondotte ai registri di gruppo/revisione, 1 camera non edilizia, 11 famiglie di riserve conservate. Il collegamento di gruppo non equivale a fonte metrica puntuale.
+- R64: qualificazione generale del modello di studio, macrointervento C, avviata secondo il resoconto di sessione; non ancora chiusa o attestata da un fascicolo R64 nel piano al momento della redazione. Riprendere dal più recente esito verificabile, senza attribuire PASS non documentati.
+- Se il materiale viene spostato, aggiornare i riferimenti di deposito nel piano #196; cercare prima il nome esatto e verificare le impronte, non ricostruire per analogia.
+
+## 5. Vincoli tecnici e di evidenza
+- Stati DOC, MIS, RIF, INF, INC, ND secondo README. Una provenienza, un modello geometrico o una concordanza nominale non equivalgono a una misura in opera.
+- La sezione architettonica storica non rappresenta lo stato reale; il modulo nominale 300+20 cm (320 cm) è un riscontro storico, non una conferma di quota posa fondazioni, garage, finiture o mansarda reale. Non modificare la configurazione reale già acquisita sulla base di quella sezione.
+- Preservare geometrie, trasformazioni, raccolte, visibilità, originali, ipotesi e riserve; nuove correzioni soltanto su evidenza pertinente e con motivazione. Alternative non risolte restano riconoscibili e separate.
+- La qualificazione digitale non è verifica della sicurezza strutturale, validazione professionale dello stato reale o autorizzazione a interventi edilizi. Tali attività restano distinte.
+- Preferire strumenti locali qualificati e riutilizzabili, prove causali RED/GREEN ove pertinenti, controlli contrattuali, analisi regressioni, lavorazioni unitarie. Non reiterare una prova fallita senza diagnosi.
+- Budget aggiuntivo zero. Nessuna GitHub Action, spesa, pubblicazione, modifica applicativa, merge o deroga ai controlli senza autorizzazione pertinente. Non inviare materiali riservati a repository pubblici, runner pubblici o servizi terzi. Non inserire credenziali, indirizzi, dati personali o link di accesso segreti in Git. Questo file contiene soltanto riferimenti operativi ai depositi autorizzati.
+- Revisione indipendente secondo i mandati vigenti; usare Codex quando disponibile e autorizzato. L'indisponibilità di un fornitore non rende positiva una revisione non effettuata.
+
+## 6. Chiusura e passaggio di consegne
+Ogni lotto deve concludersi con una registrazione verificabile: revisione, base e SHA-256, perimetro, controlli nuovi/riutilizzati, esiti PASS/FAIL/HOLD motivati, anomalie e cause, riserve, artefatti e percorsi di recupero, stato autorizzativo, prossimo intervento. Se la chat si interrompe, la ripresa deve essere possibile a partire da questo file e #196, senza memoria implicita della conversazione. Non dichiarare eseguito ciò che non è verificabile.
