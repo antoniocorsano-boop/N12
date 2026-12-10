@@ -114,6 +114,13 @@ Ultimo master geometrico attestato: **R63**, https://github.com/antoniocorsano-b
 - 2275 oggetti, 1077 attivi, 1198 archiviati, 6 riferimenti attivi non edilizi esclusi. Proprietà candidate CEW_IFC_* e registro CSV: 165 pilastri, 200 travi/fasce, 58 fondazioni, 414 frammenti di involucro, 123 tratti parapetti, 90 superfici serramenti/vani, 8 falde, 6 solai/terrazze/cornicione, 3 sagome solai R40, 4 sistemazioni esterne. Verificati 22 gruppi A3 x 3 livelli. Geometrie, visibilità, trasformazioni, ID e proprietà precedenti conservati; riapertura PASS.
 - Prossimo: aggregazione logica pareti per campata/livello/faccia e associazione vano-parete-serramento; regole cumulative ed eccezioni documentate, esportazione standard e riapertura IFC. IfcOpenShell/Bonsai non individuati localmente; IFC non prodotto. Riserve R75/R76 invariate. Nessuna CI, spesa o modifica geometrica.
 
+### R78 — ultima candidata pre-IFC (10 dicembre 2026)
+- Verbale: https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7595088176. Base R77 conservata. Priorità consegna IFC, non sviluppo applicativo.
+- Libreria: `/N12_R78_preIFC.blend`, 1865404 byte, SHA-256 `cff6643538c1dda4269aa8f6f580b855da1d18cef61abb38862c09c9d0978fb5`; `/N12_R78_preIFC_fascicolo.zip`, 24032 byte, SHA-256 `6d5fdce683b674f699fd5406e97c9cd133c6573e16e99eff4841cd36b7fab896`, 10/10 impronte e CRC PASS.
+- 265/414 frammenti pareti associati a 68 campate candidate mediante sovrapposizione planimetrica con fasce travi, orientamento e soglie conservative; 53/90 aperture associate in via candidata. Eccezioni nel fascicolo. 2275 firme geometriche, visibilità, trasformazioni, raccolte invariate; 414+90 record verificati alla riapertura. Nessuna relazione IFC definitiva o fusione geometrica.
+- RIF nuove foto: prospetto anteriore e angolo destro; conservare riseghe reali del cornicione, compatibili con raccordi a 45°. S05/R70 presentano già rientranze; ulteriori posizione/profondità non accertate. Foto in Libreria privata. Nessuna modifica geometrica.
+- Prossimo: risolvere eccezioni rientri, mansarda e frammenti multi-campata; consolidare relazioni parete-vano-serramento; acquisire esportatore standard. IfcOpenShell/Bonsai non individuati localmente, IFC non prodotto. Nessuna CI, spesa o modifica portante.
+
 ## 5. Vincoli tecnici e di evidenza
 - Stati DOC, MIS, RIF, INF, INC, ND secondo README. Una provenienza, un modello geometrico o una concordanza nominale non equivalgono a una misura in opera.
 - La sezione architettonica storica non rappresenta lo stato reale; il modulo nominale 300+20 cm (320 cm) è un riscontro storico, non una conferma di quota posa fondazioni, garage, finiture o mansarda reale. Non modificare la configurazione reale già acquisita sulla base di quella sezione.
