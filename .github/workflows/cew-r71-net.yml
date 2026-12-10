@@ -1,0 +1,48 @@
+name: CEW R71 Public Cartography Network Diagnostic
+on:
+  push:
+    branches: [diagnostic/cew-r71-net]
+    paths: ['.github/workflows/cew-r71-net.yml']
+permissions: {}
+jobs:
+  public-metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Test public metadata only
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, socket, urllib.request, urllib.error, xml.etree.ElementTree as ET
+          urls = {
+              "control": "https://example.com/",
+              "agea": "https://geoportale.agea.gov.it/image/rest/services/AgEA/Ortofoto_AgEA_2023/ImageServer/WMTS?SERVICE=WMTS&REQUEST=GetCapabilities&VERSION=1.0.0",
+              "campania": "https://geomaps.regione.campania.it/server/rest/services/AGEA/sinfonia_ambiente_sde_agea_2020/ImageServer?f=pjson",
+              "esri": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer?f=pjson"
+          }
+          ok = []
+          for name, url in urls.items():
+              host = urllib.parse.urlsplit(url).hostname
+              try:
+                  socket.getaddrinfo(host, 443)
+                  print(name, "DNS OK", flush=True)
+                  with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent":"CEW-public-metadata-diagnostic/1.0"}), timeout=20) as res:
+                      data = res.read(4*1024*1024+1)
+                      print(name, "HTTP", res.status, "type", res.headers.get("Content-Type"), "bytes", len(data), flush=True)
+                      if len(data)>4*1024*1024:
+                          raise ValueError("metadata exceeds size cap")
+                      if name == "agea":
+                          root = ET.fromstring(data)
+                          valid = root.tag.split("}")[-1] == "Capabilities"
+                      elif name in ("campania", "esri"):
+                          obj = json.loads(data)
+                          valid = "error" not in obj and ("spatialReference" in obj or "tileInfo" in obj or "extent" in obj or "fullExtent" in obj)
+                      else:
+                          valid = res.status == 200
+                      print(name, "VALID_METADATA", valid, flush=True)
+                      if valid and name != "control": ok.append(name)
+              except Exception as exc:
+                  print(name, type(exc).__name__, str(exc), flush=True)
+          print("CARTOGRAPHIC_METADATA_OK", ok)
+          raise SystemExit(0 if ok else 1)
+          PY
