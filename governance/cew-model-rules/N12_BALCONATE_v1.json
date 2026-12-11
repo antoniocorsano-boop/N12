@@ -136,7 +136,7 @@
     "scope": "projection diagnostic on historical annotations; not physical geometry qualification",
     "records_sha256": "083feb991306472ccd655eea276cc3926a4b41ae79b4fbaced74039362d84314"
   },
-  "next_gate": "R92 candidato grafico parziale, R91 preservato. Verificare su fonti pertinenti i 58 tratti più lunghi dei bordi nominali, le associazioni non risolte e B04 G1; non ridimensionare o completare parapetti per sola analogia. Revisione indipendente e collaudo visivo interattivo ancora da acquisire.",
+  "next_gate": "R92 resta candidato grafico. Riserva localizzata sui 58 tratti e B04 G1; riaprire solo con nuove evidenze pertinenti. Prossimo gate: revisione indipendente del candidato e del procedimento, riscontro visivo interattivo, poi lotto C scale/pianerottoli sul perimetro indipendente senza attendere la risoluzione di riserve non pertinenti; non qualificare usi dipendenti.",
   "dimension_evidence": {
     "id": "CEW-BAL-DIM-01",
     "archive": "/Civil Existing Workflow/CEW_BAL_DIM_01.zip",
@@ -350,5 +350,41 @@
     "scope": "nominal study; rigid XY transformation; no physical railing design or verification; B04 G1 unmodeled railing",
     "independent_review": "NOT_RUN",
     "interactive_visual_review": "NOT_RUN"
+  },
+  "rail_residual_diagnosis": {
+    "id": "CEW-RAIL-RESIDUAL-01",
+    "baseline": "R92",
+    "archive": {
+      "path": "/Civil Existing Workflow/CEW_RAIL_RESIDUAL_01.zip",
+      "sha256": "dbba71476b5b0c039d58cd217d075d5786ff565622f800a1824d936c40675f62",
+      "bytes": 153730,
+      "manifest_pass": 6
+    },
+    "records_sha256": "65fef8260c349351eda92038a03734138e4fd310462951063a5a20247aeca097",
+    "records": 1205,
+    "geometries": 1201,
+    "held_guids_checked": 58,
+    "held_lines_unchanged": 58,
+    "length_balance_checks": 58,
+    "preexisting_relative_to_historical_digitized_edges": 55,
+    "threshold_crossing_after_normalization": 3,
+    "nominal_excess_m": {
+      "min": 0.0033345034568597054,
+      "max": 0.31074729173004245,
+      "bands": {
+        "up_to_0_05": 8,
+        "over_0_05_up_to_0_15": 36,
+        "over_0_15": 14
+      }
+    },
+    "B04_G1": {
+      "photo": "2024-06",
+      "actual_rail_configuration": "ND",
+      "decision": "PRESERVE_RESERVATION"
+    },
+    "scope": "read-only comparison of nominal representations, not real defect or protection verification",
+    "geometry_modified": false,
+    "revision_created": false,
+    "independent_review": "NOT_RUN"
   }
 }
