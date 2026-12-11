@@ -35,6 +35,26 @@
       "principle": "IDS defines information requirements; IDS 1 geometry checks are out of scope.",
       "application": "Separate CEW geometric checks from information requirements.",
       "limits": "No IDS/IfcTester execution."
+    },
+    {
+      "id": "CEW-K-GEO-001",
+      "url": "https://mathbooks.unl.edu/LinearAlgebra/Section-Dot-Product.html",
+      "section": "7.1.3 Distance from a Point to a Line",
+      "access_date": "2026-12-11",
+      "state": "UNIT_TESTED",
+      "principle": "La distanza ortogonale da una retta si ottiene dalla componente perpendicolare alla sua direzione; una misura con segno richiede una normale orientata.",
+      "application": "Predicato di proiezione ortogonale 2D verificato su quattro casi sintetici; riferimento rettilineo non degenere, coordinate nello stesso piano e datum, verso esplicito.",
+      "limits": "Non determina autonomamente il bordo reale di un componente; datum della facciata N12 ancora ND."
+    },
+    {
+      "id": "CEW-K-BIM-001",
+      "url": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4/ADD1/HTML/schema/ifckernel/lexical/ifctypeobject.htm",
+      "section": "Semantic definitions at the entity",
+      "access_date": "2026-12-11",
+      "state": "SOURCE_VERIFIED",
+      "principle": "Distinguere proprietà comuni a un tipo da proprietà della singola istanza; un valore di istanza può specificare un'eccezione.",
+      "application": "Contratto comune per famiglie, con parametri condivisi e locali distinti.",
+      "limits": "Non autorizza a classificare istanze per analogia; implementazione IFC da qualificare sullo schema effettivo."
     }
   ],
   "evidence": {
@@ -45,6 +65,31 @@
     "tests_reused": 12,
     "tests_pass": 28,
     "phase": "F0-F4_READ_ONLY_PARTIAL",
+    "geometry_modified": false,
+    "lotto_invoked": false,
+    "blender_reopened": false
+  },
+  "supplementary_evidence": {
+    "archive": "/Civil Existing Workflow/CEW_FAMILY_RECONCILIATION_01.zip",
+    "sha256": "5c11ab8ed473d13ea9b8cac7ea095c550c0d835c0caca0fec47db31af3ff6f09",
+    "bytes": 21015,
+    "manifest_pass": 8,
+    "tests_pass": 21,
+    "phase": "F1_AND_UNIT_PREDICATES_READ_ONLY",
+    "scope": "Supplemento sperimentale, non secondo adattatore operativo. Non sommare i test alle 28 prove del fascicolo canonico; le suite hanno sovrapposizioni.",
+    "bal": {
+      "records": 54,
+      "historical_annotations": 16,
+      "illustrative_proxies": 37,
+      "nominal_slab": 1,
+      "scope": "Selezione documentale più ampia, non direttamente confrontabile con il perimetro B01–B04 del fascicolo canonico.",
+      "properties_nd": 5
+    },
+    "beam": {
+      "records": 200,
+      "scope": "Entità IfcBeam con provenienza trave/fascia, non classificazione fisica.",
+      "properties_nd": 1
+    },
     "geometry_modified": false,
     "lotto_invoked": false,
     "blender_reopened": false
