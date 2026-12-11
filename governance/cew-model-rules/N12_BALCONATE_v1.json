@@ -136,7 +136,7 @@
     "scope": "projection diagnostic on historical annotations; not physical geometry qualification",
     "records_sha256": "083feb991306472ccd655eea276cc3926a4b41ae79b4fbaced74039362d84314"
   },
-  "next_gate": "Riscontro per istanza dei 17 contorni nominali con facce/linee di riferimento e rappresentazioni già presenti R90; distinguere conservazione, sostituzione di proxy e integrazioni; qualificare manifesto F5 e poi transazione CEW-LOTTO-01 soltanto per perimetro determinato. Non ripetere normalizzazione a parità di input.",
+  "next_gate": "R91 è il candidato grafico sincronizzato; R90 preservata. Riscontro visivo interattivo e revisione indipendente; raccordo dei parapetti e verifica delle linee di innesto con fonti pertinenti. Non ripetere normalizzazione o sincronizzazione a parità di hash. Nessuna promozione fisica implicita.",
   "dimension_evidence": {
     "id": "CEW-BAL-DIM-01",
     "archive": "/Civil Existing Workflow/CEW_BAL_DIM_01.zip",
@@ -253,5 +253,66 @@
     "blender_reopened": false,
     "lotto_invoked": false,
     "physical_geometry_check": "ND"
+  },
+  "r91_graphic_candidate": {
+    "revision": "R91",
+    "status": "SYNCHRONIZED_GRAPHIC_STUDY_CANDIDATE",
+    "baseline": "R90",
+    "ifc": {
+      "path": "/N12_R91_studio_grafico.ifc",
+      "sha256": "d332754a5e8aac125f71a47cae856c2942885bda2f00b3839f17eed08cb4b17f",
+      "bytes": 5115805
+    },
+    "blend": {
+      "path": "/N12_R91_sincronizzato.blend",
+      "sha256": "09f406a94447bcbf348230d31c1b6775ed86df1b699488be0c6c354315d67e4b",
+      "bytes": 2423967
+    },
+    "archive": {
+      "path": "/Civil Existing Workflow/N12_R91_fascicolo.zip",
+      "sha256": "d41f9d5a9fc56f7045e532b3d1d5159beafb3f593a7e65900f713a65d88597c7",
+      "bytes": 362152,
+      "manifest_pass": 22
+    },
+    "manifest": {
+      "changes": 0,
+      "removed_illustrative_proxies": 8,
+      "added_illustrative_proxies": 17
+    },
+    "ifc_elements": {
+      "unchanged": 1168,
+      "after": 1185,
+      "annotations_preserved": 20,
+      "added_geometry_read": 17,
+      "schema_basic_errors": 0
+    },
+    "blender": {
+      "unchanged_objects": 2421,
+      "archived": 8,
+      "new_objects": 17,
+      "geometry_matches": 1201,
+      "logical_aggregations": 4
+    },
+    "projection_study": {
+      "target_m2": 187.41577201725,
+      "before_m2": 127.89217673145002,
+      "after_m2": 187.41576711613672,
+      "scope": "nominal projected coverage, not physical quantities"
+    },
+    "lotto_pass": true,
+    "lotto_seconds": 15.585,
+    "new_tests_pass": 12,
+    "static_renders": 2,
+    "physical_geometry_check": "ND",
+    "actual_facade_binding": "INF",
+    "independent_review": "NOT_RUN",
+    "interactive_visual_review": "NOT_RUN",
+    "reservations": [
+      "G1-B04 parapet absent in model",
+      "existing parapets to reconcile to nominal contours",
+      "roof reserves preserved",
+      "actual dimensions and junctions ND",
+      "not structural verification"
+    ]
   }
 }
