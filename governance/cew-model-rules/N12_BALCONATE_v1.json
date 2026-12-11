@@ -136,7 +136,7 @@
     "scope": "projection diagnostic on historical annotations; not physical geometry qualification",
     "records_sha256": "083feb991306472ccd655eea276cc3926a4b41ae79b4fbaced74039362d84314"
   },
-  "next_gate": "Associare linee di riferimento e contorni per istanza al modello; verificare lunghezze e rientri con fonti pertinenti. Usare 1,50 m come parametro nominale di studio, non misura reale; F5–F7 solo quando il perimetro di variazione è determinato.",
+  "next_gate": "Completare i due profili a più riferimenti B06/B07; verificare visivamente il binding locale di contorni e linee per istanza al modello. Utilizzare i candidati 2D di studio senza attribuire loro misure reali o spessore; F5–F7 solo sul perimetro determinato; non ripetere la normalizzazione dei profili già verificati a parità di input.",
   "dimension_evidence": {
     "id": "CEW-BAL-DIM-01",
     "archive": "/Civil Existing Workflow/CEW_BAL_DIM_01.zip",
@@ -147,5 +147,49 @@
     "explicit_quotes": 3,
     "scope": "lettura visiva documentale originale, non misurazione reale",
     "geometry_modified": false
+  },
+  "contour_evidence": {
+    "id": "CEW-BAL-CONTOUR-01",
+    "archive": "/Civil Existing Workflow/CEW_BAL_CONTOUR_01.zip",
+    "sha256": "d319ebe3fbb1706b4ba9b9ff1ac4acd8cb691a4a282875196afe4b3b91f37bdc",
+    "bytes": 193246,
+    "manifest_pass": 8,
+    "tests_pass": 15,
+    "baseline": "R90",
+    "scope": "NOMINAL_2D_STUDY_ONLY",
+    "method": "Full A03 historical outlines; explicit local reference line; preserve tangential coordinates and vertices, scale only normal component to 1.50 m; no physical geometry inferred",
+    "single_reference_profiles": [
+      "B01",
+      "B02",
+      "B03",
+      "B04",
+      "B05",
+      "B08"
+    ],
+    "multiple_reference_pending": [
+      "B06",
+      "B07"
+    ],
+    "upper_instances": 12,
+    "upper_source_common": true,
+    "g1_b04": {
+      "source": "S02 + RIF + nominal P8/P16 in R90",
+      "nominal_axis_distance_m": 4.65,
+      "nominal_depth_m": 1.5,
+      "graphic_extent_m": 4.826136338891405,
+      "graphic_area_m2": 6.647457098627656,
+      "actual_measurement": "ND",
+      "nominal_column_face_aligned": true,
+      "beam_p8_p16": "ND_BY_IDENTITY",
+      "r90_projection_overlap_m2": {
+        "IfcSlab": 0,
+        "IfcBuildingElementProxy": 0.0058
+      }
+    },
+    "g1_policy": "No B02/B03; B01 ND; preserve existing anterior configurations without duplicate",
+    "geometry_modified": false,
+    "blender_reopened": false,
+    "lotto_invoked": false,
+    "physical_geometry_check": "ND"
   }
 }
