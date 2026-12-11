@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "status": "INITIAL_SOURCE_CHECKED_NOT_FULLY_QUALIFIED",
+  "decision": "CEW-ENGINEERING-KNOWLEDGE-01",
+  "family_method": "CEW-FAMILY-RECONCILIATION-01",
+  "baseline": "R90",
+  "sources": [
+    {
+      "id": "K-IFC-CORE-01",
+      "url": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4/ADD2_TC1/HTML/schema/ifcsharedbldgelements/lexical/ifcslab.htm",
+      "section": "Entity definition; Spatial Containment; Body SweptSolid Geometry",
+      "access_date": "2026-12-11",
+      "state": "FORMALIZED_AND_PARTIALLY_TESTED",
+      "principle": "IfcSlab includes floors, roof slabs and landings; physical core is distinguished from finishes. IFC class alone does not establish a geometric family.",
+      "application": "Explicit family scope and group/GUID plus class and geometry availability; inventory only.",
+      "limits": "No automatic classification, physical existence or structural inference."
+    },
+    {
+      "id": "K-IFC-CONNECTION-01",
+      "url": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4/ADD2/HTML/schema/ifcproductextension/lexical/ifcrelconnectselements.htm",
+      "section": "Entity definition; Formal Propositions",
+      "access_date": "2026-12-11",
+      "state": "SOURCE_VERIFIED",
+      "principle": "IFC connections may be logical and may lack connection geometry.",
+      "application": "Require evidence for physical/analytical connections; geometric proximity is diagnostic only.",
+      "limits": "No connectivity validator or structural verification in this tranche."
+    },
+    {
+      "id": "K-IDS-SCOPE-01",
+      "url": "https://technical.buildingsmart.org/projects/information-delivery-specification-ids/",
+      "complement": "https://github.com/buildingSMART/IDS/blob/development/Documentation/UserManual/specifications.md",
+      "section": "Applicability and Requirements; Limitations",
+      "access_date": "2026-12-11",
+      "state": "SOURCE_VERIFIED",
+      "principle": "IDS defines information requirements; IDS 1 geometry checks are out of scope.",
+      "application": "Separate CEW geometric checks from information requirements.",
+      "limits": "No IDS/IfcTester execution."
+    }
+  ],
+  "evidence": {
+    "archive": "/Civil Existing Workflow/CEW_FAMILY_KNOWLEDGE_01.zip",
+    "sha256": "4a6b95d881f7e58cfdd041cf4af8eaae808197887a0fa255c4e5e9aa38eebad4",
+    "manifest_pass": 11,
+    "tests_new": 16,
+    "tests_reused": 12,
+    "tests_pass": 28,
+    "phase": "F0-F4_READ_ONLY_PARTIAL",
+    "geometry_modified": false,
+    "lotto_invoked": false,
+    "blender_reopened": false
+  }
+}
