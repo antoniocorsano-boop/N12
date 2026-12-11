@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "scope": "N12",
+  "decision": "CEW-DEVELOPMENT-CONVERGENCE-01",
+  "adopted": "2026-12-11",
+  "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7611343181",
+  "baseline": {
+    "revision": "R90",
+    "ifc_sha256": "46c43306ee44c4c26b12fa4aab21913db24491b2ba875d86ddf688f858b092da",
+    "blend_sha256": "f8304f0bc31937eabc594f02d6234fc94f28f7d4e201662ddc22297affa511dd"
+  },
+  "rules": [
+    {
+      "id": "CEW-RIF-IMP-01",
+      "state": "RIF",
+      "scope": "impalcati interni",
+      "predicate": "contained_by_beam_grid",
+      "exceptions": [
+        "balconi",
+        "terrazze",
+        "aggetti documentati"
+      ],
+      "source": "issuecomment-7599931554",
+      "geometry_check": "NOT_RUN"
+    },
+    {
+      "id": "CEW-RIF-BAL-01",
+      "state": "RIF",
+      "scope": "balconi anteriori pertinenti G1/G2/G3",
+      "predicate": "homologous_configuration",
+      "source": "issuecomment-7609711395",
+      "geometry_check": "NOT_RUN_IN_THIS_LOT"
+    },
+    {
+      "id": "BAL-001",
+      "state": "RIF",
+      "scope": "balconate/aggetti dei balconi N12",
+      "predicate": "equal_projection_depth",
+      "depth_m": null,
+      "tolerance_m": null,
+      "geometry_check": "ND"
+    },
+    {
+      "id": "BAL-002",
+      "state": "RIF",
+      "scope": "balconate N12",
+      "predicate": "length_by_instance",
+      "lengths_m": null,
+      "geometry_check": "ND"
+    },
+    {
+      "id": "BAL-003",
+      "state": "RIF",
+      "scope": "G1/prospetto posteriore",
+      "predicate": "no_balconata",
+      "geometry_check": "ND"
+    },
+    {
+      "id": "BAL-004",
+      "state": "RIF",
+      "scope": "G1/ala destra",
+      "predicate": "balcone_present",
+      "historical_conflict": true,
+      "exact_geometry": null,
+      "geometry_check": "ND"
+    },
+    {
+      "id": "BAL-006",
+      "state": "RIF",
+      "scope": "G2/G3/prospetto posteriore",
+      "predicate": "balconate_present",
+      "exact_geometry": null,
+      "geometry_check": "ND"
+    },
+    {
+      "id": "CEW-R78-CORNICE",
+      "state": "RIF",
+      "scope": "cornicione/angoli",
+      "predicate": "preserve_confirmed_recesses",
+      "source": "issuecomment-7594860064",
+      "geometry_check": "NOT_RUN"
+    }
+  ],
+  "new_evidence": {
+    "date_reported": "2026-12-11",
+    "photo_date": "2024-06",
+    "photo_type": "schermata fotografica fornita dall'utente",
+    "private_archive": "/Civil Existing Workflow/CEW_GEO_GOV_PILOTA_01.zip",
+    "archive_sha256": "fc842938880d0849a201c41c3124c730172f4226247bea20534a1e8ae67f774f",
+    "photo_sha256": "e4f9a6216f3a8d6a34cd9a3a895abe4c9e6e30a1558f1a923e53286e13652a53",
+    "publication": "private_only"
+  },
+  "mapping_hypotheses": {
+    "state": "INF",
+    "B01": "terminale sinistro in tavola",
+    "B02": "retro sinistro candidato",
+    "B03": "retro destro candidato",
+    "B04": "terminale destro candidato",
+    "verified_facade_binding": false
+  },
+  "audit": {
+    "state": "READ_ONLY_PARTIAL",
+    "records": 1196,
+    "geometry_records": 1192,
+    "unit_tests_pass": 12,
+    "unit_tests_total": 12,
+    "geometry_modified": false,
+    "blender_reopened": false,
+    "scope": "projection diagnostic on historical annotations; not physical geometry qualification",
+    "records_sha256": "083feb991306472ccd655eea276cc3926a4b41ae79b4fbaced74039362d84314"
+  },
+  "next_gate": "Confermare associazione faccia/campata e linea di innesto; determinare profondità comune e lunghezze con fonti pertinenti; candidato incrementale e verifica reale IFC/Blender; nessun PASS da proxy."
+}
