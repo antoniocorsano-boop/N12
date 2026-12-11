@@ -136,7 +136,7 @@
     "scope": "projection diagnostic on historical annotations; not physical geometry qualification",
     "records_sha256": "083feb991306472ccd655eea276cc3926a4b41ae79b4fbaced74039362d84314"
   },
-  "next_gate": "Completare i due profili a più riferimenti B06/B07; verificare visivamente il binding locale di contorni e linee per istanza al modello. Utilizzare i candidati 2D di studio senza attribuire loro misure reali o spessore; F5–F7 solo sul perimetro determinato; non ripetere la normalizzazione dei profili già verificati a parità di input.",
+  "next_gate": "Riscontro per istanza dei 17 contorni nominali con facce/linee di riferimento e rappresentazioni già presenti R90; distinguere conservazione, sostituzione di proxy e integrazioni; qualificare manifesto F5 e poi transazione CEW-LOTTO-01 soltanto per perimetro determinato. Non ripetere normalizzazione a parità di input.",
   "dimension_evidence": {
     "id": "CEW-BAL-DIM-01",
     "archive": "/Civil Existing Workflow/CEW_BAL_DIM_01.zip",
@@ -187,6 +187,68 @@
       }
     },
     "g1_policy": "No B02/B03; B01 ND; preserve existing anterior configurations without duplicate",
+    "geometry_modified": false,
+    "blender_reopened": false,
+    "lotto_invoked": false,
+    "physical_geometry_check": "ND"
+  },
+  "corner_evidence": {
+    "id": "CEW-BAL-CORNER-01",
+    "archive": "/Civil Existing Workflow/CEW_BAL_CORNER_01.zip",
+    "sha256": "f12e2d9b82144eb0f82dd492795cd80c050e45a0c14a25df2035838492586183",
+    "bytes": 160210,
+    "manifest_pass": 11,
+    "tests_pass": 14,
+    "baseline": "R90",
+    "scope": "NOMINAL_2D_STUDY_ONLY",
+    "method": "Explicit vertex-to-reference assignments on integral A03 contours; fixed inner reference chain, normal-only adjustment for single assignments, two-normal intersection for join vertices; transition B07 preserved, no independent depth imposed on step",
+    "profiles": {
+      "B06": {
+        "active_runs": 2,
+        "nominal_depth_m": 1.5,
+        "attachment_lengths_m": [
+          3.8815530506,
+          7.5862883019
+        ],
+        "nominal_area_m2": 14.6518381003,
+        "max_vertex_displacement_m": 0.0854324902
+      },
+      "B07": {
+        "active_runs": 3,
+        "nominal_depth_m": 1.5,
+        "attachment_lengths_m": [
+          5.2983600839,
+          4.1191991558,
+          4.7529221028
+        ],
+        "nominal_area_m2": 18.1266809227,
+        "max_vertex_displacement_m": 0.047189832
+      }
+    },
+    "prior_features_unchanged": 13,
+    "new_upper_instances": 4,
+    "total_nominal_candidates": 17,
+    "upper_instances": 16,
+    "g1_instances": 1,
+    "same_level_overlap_check": "PASS_NUMERICAL",
+    "projection_diagnostic": {
+      "G2_B06": {
+        "IfcSlab_m2": 0,
+        "proxy_m2": 13.1593
+      },
+      "G3_B06": {
+        "IfcSlab_m2": 0,
+        "proxy_m2": 13.1593
+      },
+      "G2_B07": {
+        "IfcSlab_m2": 0.0151,
+        "proxy_m2": 17.3668
+      },
+      "G3_B07": {
+        "IfcSlab_m2": 0.0161,
+        "proxy_m2": 17.3668
+      }
+    },
     "geometry_modified": false,
     "blender_reopened": false,
     "lotto_invoked": false,
