@@ -136,7 +136,7 @@
     "scope": "projection diagnostic on historical annotations; not physical geometry qualification",
     "records_sha256": "083feb991306472ccd655eea276cc3926a4b41ae79b4fbaced74039362d84314"
   },
-  "next_gate": "R91 è il candidato grafico sincronizzato; R90 preservata. Riscontro visivo interattivo e revisione indipendente; raccordo dei parapetti e verifica delle linee di innesto con fonti pertinenti. Non ripetere normalizzazione o sincronizzazione a parità di hash. Nessuna promozione fisica implicita.",
+  "next_gate": "R92 candidato grafico parziale, R91 preservato. Verificare su fonti pertinenti i 58 tratti più lunghi dei bordi nominali, le associazioni non risolte e B04 G1; non ridimensionare o completare parapetti per sola analogia. Revisione indipendente e collaudo visivo interattivo ancora da acquisire.",
   "dimension_evidence": {
     "id": "CEW-BAL-DIM-01",
     "archive": "/Civil Existing Workflow/CEW_BAL_DIM_01.zip",
@@ -314,5 +314,41 @@
       "actual dimensions and junctions ND",
       "not structural verification"
     ]
+  },
+  "r92_graphic_candidate": {
+    "revision": "R92",
+    "baseline": "R91",
+    "status": "PARTIAL_RAIL_GRAPHIC_ALIGNMENT_CANDIDATE",
+    "ifc": {
+      "path": "/N12_R92_studio_grafico.ifc",
+      "sha256": "4d69551f5ddddf89c8298092d978230f8f77496aae7aa931bafdd231a3e3d6da",
+      "bytes": 5150879
+    },
+    "blend": {
+      "path": "/N12_R92_sincronizzato.blend",
+      "sha256": "b6a615ae5743d0fa4944bee30498ce55fa5fdc392d0eab39d0370709ab34c047",
+      "bytes": 2468638
+    },
+    "archive": {
+      "path": "/Civil Existing Workflow/N12_R92_fascicolo.zip",
+      "sha256": "318c82a71dcd780d5a714d202113c5263fe7eb9764262a23a3da63b065b567ab",
+      "bytes": 338586,
+      "manifest_pass": 22
+    },
+    "rail_count": 127,
+    "nominal_associations": 92,
+    "rigid_replacements": 34,
+    "held_longer_than_target": 58,
+    "other_preserved": 35,
+    "geometry_matches": 1201,
+    "logical_matches": 4,
+    "unchanged_ifc_elements": 1151,
+    "unchanged_blender_objects": 2412,
+    "tests_pass": 12,
+    "lotto_seconds": 14.929,
+    "static_renders": 2,
+    "scope": "nominal study; rigid XY transformation; no physical railing design or verification; B04 G1 unmodeled railing",
+    "independent_review": "NOT_RUN",
+    "interactive_visual_review": "NOT_RUN"
   }
 }
