@@ -284,6 +284,39 @@
         "measurement_verification": "NOT_RUN"
       },
       "limits": "Riferimento altimetrico effettivo, estensione della variante e configurazioni locali da accertare professionalmente."
+    },
+    {
+      "id": "CEW-RI-INFERENCE-01",
+      "date": "2026-12-13",
+      "state": "DOCUMENTARY_METHOD_EXTENSION_ADOPTED",
+      "scope": "Interpretazione comparativa degli elaborati e diagnosi della rappresentazione digitale, non ricostruzione fisica, progetto o verifica strutturale.",
+      "canonical_references": [
+        "AGENTS.md — CEW-RICONCILIAZIONE-INTEGRALE RI-01–RI-07",
+        "MODEL.md §§6–7",
+        "CEW-FAMILY-RECONCILIATION-01 F0–F7",
+        "CEW-ENGINEERING-KNOWLEDGE-01"
+      ],
+      "decision": "Applicare le regole già acquisite come criteri di confronto delle interpretazioni documentali. Una lacuna circoscritta non blocca le attività indipendenti. Non sostituire i fatti mancanti con un'assunzione implicita.",
+      "method": [
+        {
+          "phase": "F1–F2",
+          "action": "Separare trascrizione originale, identità, provenienza e riferimenti grafici."
+        },
+        {
+          "phase": "F3–F4",
+          "action": "Confrontare le interpretazioni concorrenti usando invarianti documentali, omologie, eccezioni note, relazioni rappresentate e varianti riferite. Registrare evidenze favorevoli, contrarie e mancanti per ciascuna interpretazione, senza inventare misure o dati."
+        },
+        {
+          "phase": "F5–F7",
+          "action": "Conservare interpretazioni INF/INC reversibili e riserve ND per proprietà; preservare gli originali, proseguire le attività indipendenti, richiedere nuove evidenze solo quando discriminanti."
+        }
+      ],
+      "evidence_policy": "Preservare la distinzione DOC/MIS/RIF/INF/INC/ND del contratto canonico. Non usare PASS di coerenza informativa come conferma fisica. Nessuna promozione automatica da INF a DOC o MIS.",
+      "first_case": {
+        "reference": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7672307115",
+        "description": "Attribuzione del terzo longitudinale: sigle originali 19 e 26; lettura alternativa riferita 19–27. Confronto delle fonti già disponibile; attribuzione resta INF/ND, senza scelta metrica o definizione fisica del componente."
+      },
+      "limits": "La coerenza grafica non basta a stabilire configurazioni portanti, sezioni, armature, quote o raccordi fisici. Tali accertamenti richiedono un professionista abilitato. Nessun aggiornamento geometrico, nuovo predicato software o qualificazione specialistica dichiarati."
     }
   ]
 }
