@@ -519,8 +519,17 @@
           "ids": [
             "N12-aa7d2460e7c593c17beb"
           ],
-          "state": "ND_GRAPHIC_MEANING",
-          "finding": "Traccia con significato non univoco nella carpenteria di copertura; non trasferire l'interpretazione dei riferimenti di fondazione."
+          "state": "RIF_INTERPRETATION",
+          "finding": "Identificazione riferita come rappresentazione della trave di colmo con simbolo a parallelogramma. Eventuale variazione di altezza non accertata.",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7673525329",
+          "previous_documentary_state": {
+            "key": "P26–P29",
+            "ids": [
+              "N12-aa7d2460e7c593c17beb"
+            ],
+            "state": "ND_GRAPHIC_MEANING",
+            "finding": "Traccia con significato non univoco nella carpenteria di copertura; non trasferire l'interpretazione dei riferimenti di fondazione."
+          }
         },
         {
           "key": "P27–P30",
@@ -539,6 +548,41 @@
         "model_sync": "NOT_RUN_THIS_STEP"
       },
       "decision": "Consolidare i collegamenti documentali senza duplicare gli oggetti o modificare i file IFC/BLEND. Conservare il quesito circoscritto sul significato grafico P26–P29, separato dalle riserve metriche e fisiche."
+    },
+    {
+      "id": "CEW-G5-OCRA-02-IMPLUVIO",
+      "date": "2026-12-13",
+      "state": "DOCUMENTARY_BINDING_CONSOLIDATED_WITH_RESERVES",
+      "scope": "Collegamento delle evidenze documentali agli identificativi esistenti, senza modifica geometrica.",
+      "source_archive": {
+        "name": "N12_G5_OCRA_01_IFC_Blender_documentale.zip",
+        "sha256": "743f2a690ac4caf630798bb34d72d08357db42570b52e6a3524d1797e23aacac",
+        "member": "N12_G5_ocra_registro.csv"
+      },
+      "groups": [
+        {
+          "key": "P12–P19",
+          "ids": [
+            "N12-0948e25502409911053f",
+            "N12-5f73e674c723bcc2bee9"
+          ],
+          "state": "RIF_INTERPRETATION",
+          "sources": [
+            "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7667349938",
+            "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7669673259",
+            "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7671738281"
+          ],
+          "finding": "Classificazione riferita come trave emergente di impluvio B; obliquità intenzionale e differenza segnalata rispetto all'annotazione grafica precedente. Nessuna attribuzione univoca di un longitudinale; sezione, armatura e geometria fisica non accertate."
+        }
+      ],
+      "reserves": {
+        "physical_geometry": "NON_ACCERTATA",
+        "measurement": "NOT_RUN",
+        "reinforcement": "ND",
+        "longitudinals_3_4": "PRESERVED",
+        "model_sync": "NOT_RUN_THIS_STEP"
+      },
+      "decision": "Concludere il collegamento documentale di tutti i gruppi OCRA-01 senza promozione fisica o trasferimento di geometrie ipotetiche."
     }
   ]
 }
