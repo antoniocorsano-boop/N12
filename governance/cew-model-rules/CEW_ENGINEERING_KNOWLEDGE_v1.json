@@ -254,6 +254,36 @@
         "Distinguere progetto storico e varianti riferite; non cercare ripetutamente una fonte dichiarata non disponibile."
       ],
       "limits": "Registro interpretativo, non prescrizione costruttiva o validazione metrica/strutturale."
+    },
+    {
+      "id": "CEW-RI-G5-STATE-REPORTED-01",
+      "date": "2026-12-13",
+      "state": "RIF_REPORTED_EXISTING_STATE",
+      "scope": "Informazioni riferite sulla copertura G5; registro documentale, non istruzione di modifica geometrica o costruttiva.",
+      "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7669594350",
+      "historical_reference": {
+        "description": "Quota indicata nella sezione storica A–B",
+        "value_m": 2.1
+      },
+      "reported_existing_state": {
+        "description": "Quota di imposta riferita dall'utente, variante in corso d'opera",
+        "value_m": 2.4,
+        "verified_measurement": false
+      },
+      "arithmetic_difference_m": 0.3,
+      "observation": "L'utente interpreta le sommità dei pilastri nel contesto delle relazioni con le travi della copertura, non come superfici autonome.",
+      "reserve_status": {
+        "R1": "RISCONTRO_GENERALE_ACQUISITO_GEOMETRIA_NON_ACCERTATA",
+        "R2": "RISCONTRO_GENERALE_ACQUISITO_GEOMETRIA_NON_ACCERTATA",
+        "R3": "VARIANTE_RIFERITA_FONTE_SPECIFICA_NON_DISPONIBILE"
+      },
+      "decision": "Conservare distinti progetto storico, stato riferito e rappresentazione digitale; non ripetere quesiti generali sulle sommità. Nessuna deduzione automatica del rialzo uniforme o delle intersezioni fisiche.",
+      "qualification": {
+        "geometry_modified": false,
+        "physical_validation": "NOT_RUN",
+        "measurement_verification": "NOT_RUN"
+      },
+      "limits": "Riferimento altimetrico effettivo, estensione della variante e configurazioni locali da accertare professionalmente."
     }
   ]
 }
