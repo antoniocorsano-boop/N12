@@ -146,7 +146,7 @@
     {
       "id": "CEW-RI-G5-INTERPRETATION-01",
       "date": "2026-12-13",
-      "state": "DOCUMENTARY_FINDINGS_CONSOLIDATED",
+      "state": "DOCUMENTARY_QUESTION_CYCLE_CLOSED",
       "scope": "Classificazione documentale delle 16 chiavi RI02; nessuna modifica o definizione fisica delle geometrie",
       "source_register": {
         "archive": "CEW_RI02_G5_riscontro_documentale.zip",
@@ -221,9 +221,17 @@
           "keys": [
             "P21–P26"
           ],
-          "state": "ND_GRAPHIC_MEANING",
-          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7668568723",
-          "finding": "Traccia con contorni non univoci; non attribuire automaticamente una tipologia o geometria."
+          "state": "RIF_SPECIFIC",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7669281240",
+          "finding": "L'utente identifica la traccia come rappresentazione di una trave, non come limite di falda. Riferimento grafico distinto dalla congiungente baricentrica. Nessun accertamento metrico o fisico.",
+          "previous_documentary_state": {
+            "keys": [
+              "P21–P26"
+            ],
+            "state": "ND_GRAPHIC_MEANING",
+            "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7668568723",
+            "finding": "Traccia con contorni non univoci; non attribuire automaticamente una tipologia o geometria."
+          }
         }
       ],
       "exception_B": {
@@ -235,7 +243,10 @@
         "documentary_scope": "16 chiavi distinte",
         "geometric_coordination": "ND",
         "physical_validation": "NOT_RUN",
-        "geometry_modified": false
+        "geometry_modified": false,
+        "interpretive_questions_remaining": 0,
+        "documentary_question_cycle": "CLOSED_WITH_SOURCE_LIMITS",
+        "metric_and_physical_reserves": "PRESERVED"
       },
       "reuse": [
         "Distinguere orientamento da posizione e omologia da coincidenza.",
