@@ -459,6 +459,86 @@
         "model_sync": "NOT_RUN_THIS_STEP"
       },
       "decision": "Consolidare i collegamenti documentali già disponibili per i tre gruppi. Mantenere distinte le ipotesi e le proprietà non accertate. Nessuna modifica IFC/BLEND."
+    },
+    {
+      "id": "CEW-G5-OCRA-02-FRONT",
+      "date": "2026-12-13",
+      "state": "DOCUMENTARY_BINDING_CONSOLIDATED_WITH_RESERVES",
+      "scope": "Lettura e collegamento delle rappresentazioni documentali esistenti, non ricostruzione delle geometrie fisiche.",
+      "source_archives": [
+        {
+          "name": "N12_G5_OCRA_01_IFC_Blender_documentale.zip",
+          "sha256": "743f2a690ac4caf630798bb34d72d08357db42570b52e6a3524d1797e23aacac",
+          "member": "N12_G5_ocra_registro.csv"
+        },
+        {
+          "name": "CEW_RI02_G5_riscontro_documentale.zip",
+          "sha256": "7a00373f695b61185bd66a4bba5a052714599e36c1528abbdaadfb30a9bccbde",
+          "member": "tav6_ritaglio.png"
+        }
+      ],
+      "method_reference": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7673435866",
+      "groups": [
+        {
+          "key": "P19–P25",
+          "ids": [
+            "N12-11e1a15cc660dc342bbe",
+            "N12-14b08f7610221f83192f"
+          ],
+          "state": "DOC_GRAPHIC_REFERENCE",
+          "finding": "Fascia riconoscibile nella carpenteria originale; due parti archiviate, senza attribuzione fisica."
+        },
+        {
+          "key": "P21–P26",
+          "ids": [
+            "N12-82c4ded4560a41e6243e"
+          ],
+          "state": "RIF_INTERPRETATION",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7669281240",
+          "finding": "Identificazione come trave già acquisita; non ripetere il quesito."
+        },
+        {
+          "key": "P22'–P27",
+          "ids": [
+            "N12-977c84d8d46783e4aa7f",
+            "N12-d22a17268797286cc638"
+          ],
+          "state": "DOC_GRAPHIC_REFERENCE",
+          "finding": "Fascia riconoscibile in pianta; due parti archiviate, alias della sigla preservato."
+        },
+        {
+          "key": "P25–P28",
+          "ids": [
+            "N12-120d868f828c9bed6501"
+          ],
+          "state": "DOC_GRAPHIC_REFERENCE",
+          "finding": "Fascia riconoscibile in pianta; nessuna attribuzione automatica del dettaglio longitudinale."
+        },
+        {
+          "key": "P26–P29",
+          "ids": [
+            "N12-aa7d2460e7c593c17beb"
+          ],
+          "state": "ND_GRAPHIC_MEANING",
+          "finding": "Traccia con significato non univoco nella carpenteria di copertura; non trasferire l'interpretazione dei riferimenti di fondazione."
+        },
+        {
+          "key": "P27–P30",
+          "ids": [
+            "N12-f0886743adbc3d3dff2e"
+          ],
+          "state": "DOC_GRAPHIC_REFERENCE_WITH_GENERAL_RULE",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7669236378",
+          "finding": "Fascia riconoscibile; criterio documentale generale già acquisito, nessuna nuova assegnazione fisica."
+        }
+      ],
+      "reserves": {
+        "physical_geometry": "NON_ACCERTATA",
+        "measurement": "NOT_RUN",
+        "reinforcement": "ND",
+        "model_sync": "NOT_RUN_THIS_STEP"
+      },
+      "decision": "Consolidare i collegamenti documentali senza duplicare gli oggetti o modificare i file IFC/BLEND. Conservare il quesito circoscritto sul significato grafico P26–P29, separato dalle riserve metriche e fisiche."
     }
   ]
 }
