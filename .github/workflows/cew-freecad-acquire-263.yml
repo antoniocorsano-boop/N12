@@ -1,0 +1,55 @@
+name: CEW public FreeCAD 26.3 acquisition
+on:
+  push:
+    branches: [diagnostic/cew-freecad-acquire-263]
+    paths: ['.github/workflows/cew-freecad-acquire-263.yml']
+permissions: {}
+jobs:
+  acquire:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Acquire and verify public release
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p transfer
+          file=FreeCAD_26.3-Linux-x86_64.AppImage
+          curl --fail --location --silent --show-error --proto '=https' --proto-redir '=https' --connect-timeout 20 --max-time 300 --output "$file" "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/$file"
+          test "$(stat -c '%s' "$file")" = 767343096
+          printf '%s  %s\n' e2028091b1e4168ce75f62f49e9a6694932f7865911a712efed1368ee96c39b2 "$file" | sha256sum -c -
+          split -b 200000000 -d -a 2 "$file" transfer/freecad.part-
+          test "$(find transfer -type f | wc -l)" = 4
+          cat transfer/freecad.part-* | sha256sum | grep -Fx 'e2028091b1e4168ce75f62f49e9a6694932f7865911a712efed1368ee96c39b2  -'
+          (cd transfer && sha256sum freecad.part-* > SHA256SUMS)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cew-freecad-263-part-00
+          path: transfer/freecad.part-00
+          compression-level: 0
+          retention-days: 1
+          if-no-files-found: error
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cew-freecad-263-part-01
+          path: transfer/freecad.part-01
+          compression-level: 0
+          retention-days: 1
+          if-no-files-found: error
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cew-freecad-263-part-02
+          path: transfer/freecad.part-02
+          compression-level: 0
+          retention-days: 1
+          if-no-files-found: error
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cew-freecad-263-part-03
+          path: |
+            transfer/freecad.part-03
+            transfer/SHA256SUMS
+          compression-level: 0
+          retention-days: 1
+          if-no-files-found: error
