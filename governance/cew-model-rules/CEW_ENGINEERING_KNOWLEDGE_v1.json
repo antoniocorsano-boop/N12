@@ -317,6 +317,79 @@
         "description": "Attribuzione del terzo longitudinale: sigle originali 19 e 26; lettura alternativa riferita 19–27. Confronto delle fonti già disponibile; attribuzione resta INF/ND, senza scelta metrica o definizione fisica del componente."
       },
       "limits": "La coerenza grafica non basta a stabilire configurazioni portanti, sezioni, armature, quote o raccordi fisici. Tali accertamenti richiedono un professionista abilitato. Nessun aggiornamento geometrico, nuovo predicato software o qualificazione specialistica dichiarati."
+    },
+    {
+      "id": "CEW-G5-OCRA-02-ORDINARY",
+      "date": "2026-12-13",
+      "state": "DOCUMENTARY_BINDING_CONSOLIDATED",
+      "scope": "Collegamento delle interpretazioni già acquisite agli identificativi documentali esistenti, senza promozione fisica.",
+      "source_archive": {
+        "name": "N12_G5_OCRA_01_IFC_Blender_documentale.zip",
+        "sha256": "743f2a690ac4caf630798bb34d72d08357db42570b52e6a3524d1797e23aacac",
+        "member": "N12_G5_ocra_registro.csv"
+      },
+      "groups": [
+        {
+          "key": "P10–P11",
+          "ids": [
+            "N12-528e47f87c07efc3b48e"
+          ],
+          "state": "RIF_INTERPRETATION",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7671559794",
+          "finding": "Medesima famiglia tipologica documentale, con inclinazioni opposte tra le rappresentazioni della Tavola 6; nessuna assegnazione automatica di profilo alla singola istanza."
+        },
+        {
+          "key": "P11–P12",
+          "ids": [
+            "N12-e39e1a4f2867ecb2c75c"
+          ],
+          "state": "RIF_INTERPRETATION",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7671559794",
+          "finding": "Medesima famiglia tipologica documentale, con inclinazioni opposte tra le rappresentazioni della Tavola 6; nessuna assegnazione automatica di profilo alla singola istanza."
+        },
+        {
+          "key": "P14–P15",
+          "ids": [
+            "N12-77cf7cc8b5f1cfdd59e1"
+          ],
+          "state": "RIF_INTERPRETATION",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7671559794",
+          "finding": "Medesima famiglia tipologica documentale, con inclinazioni opposte tra le rappresentazioni della Tavola 6; nessuna assegnazione automatica di profilo alla singola istanza."
+        },
+        {
+          "key": "P18–P19",
+          "ids": [
+            "N12-ad00f0eee5fc3c93a60f",
+            "N12-2691c7ba3edb4f8fa573"
+          ],
+          "state": "RIF_INTERPRETATION",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7671626629",
+          "finding": "Identificazione riferita come trave emergente perimetrale; mantenere nel verbale originale le ulteriori caratteristiche dichiarate, non misurate."
+        },
+        {
+          "key": "P22'–P23",
+          "ids": [
+            "N12-9c106db9bfeb5a93f5d7",
+            "N12-3a8d7f076be85e792be2"
+          ],
+          "state": "RIF_INTERPRETATION",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7671626629",
+          "finding": "Identificazione riferita come trave emergente perimetrale; mantenere nel verbale originale le ulteriori caratteristiche dichiarate, non misurate."
+        }
+      ],
+      "variant": {
+        "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7671626629",
+        "state": "RIF",
+        "finding": "Doppio solaio previsto in progetto ma non realizzato, secondo l'utente; interpretazione delle quattro linee della simbologia storica distinta dalla verifica fisica."
+      },
+      "reserves": {
+        "physical_geometry": "NON_ACCERTATA",
+        "measurement": "NOT_RUN",
+        "reinforcement": "ND",
+        "longitudinals_3_4": "PRESERVED",
+        "model_sync": "NOT_RUN_THIS_STEP"
+      },
+      "decision": "Consolidare il raccordo informativo nel registro comune, conservando identità, ruoli e riserve OCRA-01. Nessuna modifica ai file IFC/BLEND in questa lavorazione. Non ripetere le domande tipologiche risolte."
     }
   ]
 }
