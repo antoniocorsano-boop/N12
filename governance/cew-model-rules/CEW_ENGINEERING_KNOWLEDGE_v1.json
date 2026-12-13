@@ -142,6 +142,107 @@
         "geometry_modified": false
       },
       "limits": "Corrispondenza dei criteri, non dei valori geometrici tra livelli. Nessuna autorizzazione a rettificare componenti portanti o ad attribuire misure e connessioni fisiche."
+    },
+    {
+      "id": "CEW-RI-G5-INTERPRETATION-01",
+      "date": "2026-12-13",
+      "state": "DOCUMENTARY_FINDINGS_CONSOLIDATED",
+      "scope": "Classificazione documentale delle 16 chiavi RI02; nessuna modifica o definizione fisica delle geometrie",
+      "source_register": {
+        "archive": "CEW_RI02_G5_riscontro_documentale.zip",
+        "sha256": "7a00373f695b61185bd66a4bba5a052714599e36c1528abbdaadfb30a9bccbde"
+      },
+      "groups": [
+        {
+          "keys": [
+            "P3–P4",
+            "P5–P6",
+            "P6–P14",
+            "P14–P15"
+          ],
+          "state": "RIF_SPECIFIC",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7668677167",
+          "finding": "Orientamenti ordinari ortogonali; inclinazioni apparenti attribuite alla digitalizzazione."
+        },
+        {
+          "keys": [
+            "P18–P19",
+            "P22'–P23"
+          ],
+          "state": "RIF_SPECIFIC",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7668736422",
+          "finding": "Orientamenti ordinari ortogonali; inclinazioni apparenti attribuite alla digitalizzazione."
+        },
+        {
+          "keys": [
+            "P27–P30"
+          ],
+          "state": "GENERAL_RULE_AND_DOCUMENTARY_INDICATION",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7668736422",
+          "finding": "Fascia apparentemente rettilinea in RI02; vale il criterio generale, senza conferma specifica della posizione o dei contorni."
+        },
+        {
+          "keys": [
+            "P22–P22'"
+          ],
+          "state": "RIF_SPECIFIC",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7669071728",
+          "finding": "Confermata convenzione grafica comune, con differenze locali riferite per impalcato; non uniformare per omologia."
+        },
+        {
+          "keys": [
+            "P25–P26",
+            "P28–P29"
+          ],
+          "state": "FALSE_POSITIVE_CLASSIFICATION_WITHDRAWN",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7669161467",
+          "finding": "Ritirata interpretazione automatica delle separazioni quali errori; riferimento al colmo chiarito dall'utente, conservare osservazioni storiche."
+        },
+        {
+          "keys": [
+            "P13–P14",
+            "P14–P22",
+            "P13–P21",
+            "P21–P22"
+          ],
+          "state": "SOURCE_LIMIT_EXPLICIT",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7669202116",
+          "finding": "Torrino riferito come variante in corso d'opera non rappresentata nella documentazione originale; non reiterare ricerca di una tavola specifica."
+        },
+        {
+          "keys": [
+            "P19–P21"
+          ],
+          "state": "RIF_SPECIFIC",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7667360118",
+          "finding": "Classificazione interpretativa A già acquisita; nessuna promozione del riferimento grafico a geometria fisica verificata."
+        },
+        {
+          "keys": [
+            "P21–P26"
+          ],
+          "state": "ND_GRAPHIC_MEANING",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7668568723",
+          "finding": "Traccia con contorni non univoci; non attribuire automaticamente una tipologia o geometria."
+        }
+      ],
+      "exception_B": {
+        "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7667349938",
+        "state": "RIF_SPECIFIC",
+        "finding": "Obliquità intenzionale già identificata dall'utente."
+      },
+      "qualification": {
+        "documentary_scope": "16 chiavi distinte",
+        "geometric_coordination": "ND",
+        "physical_validation": "NOT_RUN",
+        "geometry_modified": false
+      },
+      "reuse": [
+        "Distinguere orientamento da posizione e omologia da coincidenza.",
+        "Non inferire il significato di una parte dalla sigla di campata.",
+        "Distinguere progetto storico e varianti riferite; non cercare ripetutamente una fonte dichiarata non disponibile."
+      ],
+      "limits": "Registro interpretativo, non prescrizione costruttiva o validazione metrica/strutturale."
     }
   ]
 }
