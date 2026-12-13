@@ -141,7 +141,14 @@
         "physical_validation": "NOT_RUN",
         "geometry_modified": false
       },
-      "limits": "Corrispondenza dei criteri, non dei valori geometrici tra livelli. Nessuna autorizzazione a rettificare componenti portanti o ad attribuire misure e connessioni fisiche."
+      "limits": "Corrispondenza dei criteri, non dei valori geometrici tra livelli. Nessuna autorizzazione a rettificare componenti portanti o ad attribuire misure e connessioni fisiche.",
+      "front_wing_documentary_clarification": {
+        "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7673435866",
+        "date": "2026-12-13",
+        "state": "RIF_INTERPRETATION",
+        "finding": "Per l'ala anteriore il riscontro documentale ribadisce la distinzione tra linearità ordinaria in pianta, obliquità intenzionali e riferimenti grafici alle facce; non sostituire automaticamente i riferimenti originali con congiungenti dei centri.",
+        "scope": "Diagnosi della rappresentazione, non definizione di assi, attestazioni o geometrie fisiche."
+      }
     },
     {
       "id": "CEW-RI-G5-INTERPRETATION-01",
