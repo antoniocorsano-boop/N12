@@ -93,5 +93,55 @@
     "geometry_modified": false,
     "lotto_invoked": false,
     "blender_reopened": false
-  }
+  },
+  "cross_level_documentary_decisions": [
+    {
+      "id": "CEW-RI-ALIGNMENT-CROSS-LEVEL-01",
+      "date": "2026-12-13",
+      "state": "DOCUMENTARY_METHOD_REUSE_CONFIRMED",
+      "scope": "Interpretazione e confronto delle rappresentazioni documentali N12; non misura, progetto, intervento o verifica strutturale",
+      "skill_rules": [
+        "RI-02",
+        "RI-03",
+        "RI-05",
+        "RI-06",
+        "RI-07"
+      ],
+      "observations": [
+        {
+          "level": "FND",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7659635192",
+          "finding": "Distinzione fra direzioni ordinarie, obliquità intenzionali e posizione del riferimento; 58 rappresentazioni nominali, 3 obliquità conservate."
+        },
+        {
+          "level": "G1–G4",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7660366996",
+          "finding": "185 IfcBeam nominali orientati cartesianamente; i riferimenti obliqui rappresentati separatamente erano esclusi dal conteggio."
+        },
+        {
+          "level": "G1–G4",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7660534991",
+          "finding": "Documentata la dipendenza fra rappresentazioni di pilastri, travi e campi di solaio; non adottati gli scenari alternativi di posizione."
+        },
+        {
+          "level": "G2–G4",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7667256334",
+          "finding": "Riscontro documentale P20–P21 distinto dalla rappresentazione volumetrica; preservate le riserve."
+        },
+        {
+          "level": "G5",
+          "source": "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7668736422",
+          "finding": "Conferma interpretativa della maglia ortogonale ordinaria e delle eccezioni oblique documentate, incluse A/B; non accertamento metrico."
+        }
+      ],
+      "decision": "Riusare il medesimo criterio documentale RI-02/RI-03 ai diversi livelli. Distinguere orientamento rappresentato, posizione, continuità documentale ed eccezioni; non dedurre la posizione fisica o una connessione dalla sola direzione. Non ripetere domande generali già risolte.",
+      "qualification": {
+        "comparison_of_recorded_findings": "PASS",
+        "new_geometric_test": "NOT_RUN",
+        "physical_validation": "NOT_RUN",
+        "geometry_modified": false
+      },
+      "limits": "Corrispondenza dei criteri, non dei valori geometrici tra livelli. Nessuna autorizzazione a rettificare componenti portanti o ad attribuire misure e connessioni fisiche."
+    }
+  ]
 }
