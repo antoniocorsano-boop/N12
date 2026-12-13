@@ -390,6 +390,68 @@
         "model_sync": "NOT_RUN_THIS_STEP"
       },
       "decision": "Consolidare il raccordo informativo nel registro comune, conservando identità, ruoli e riserve OCRA-01. Nessuna modifica ai file IFC/BLEND in questa lavorazione. Non ripetere le domande tipologiche risolte."
+    },
+    {
+      "id": "CEW-G5-OCRA-02-CENTRAL",
+      "date": "2026-12-13",
+      "state": "DOCUMENTARY_BINDING_CONSOLIDATED_WITH_RESERVES",
+      "scope": "Collegamento delle evidenze documentali agli identificativi esistenti, nessuna definizione geometrica fisica.",
+      "source_archive": {
+        "name": "N12_G5_OCRA_01_IFC_Blender_documentale.zip",
+        "sha256": "743f2a690ac4caf630798bb34d72d08357db42570b52e6a3524d1797e23aacac",
+        "member": "N12_G5_ocra_registro.csv"
+      },
+      "groups": [
+        {
+          "key": "P4–P5",
+          "ids": [
+            "N12-db47b4b09de7646619f2"
+          ],
+          "state": "INF_ATTRIBUTION_UNRESOLVED",
+          "sources": [
+            "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7649433017",
+            "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7672017372",
+            "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7673254504"
+          ],
+          "finding": "Omologia documentale riferita per i piani inferiori; possibile attribuzione del quarto longitudinale G5 non confermata. Non trasferire automaticamente la tipologia o il dettaglio."
+        },
+        {
+          "key": "P5–P13",
+          "ids": [
+            "N12-b5974f7b9d343e8e5b29",
+            "N12-bfa08a27b32957c11a65",
+            "N12-1b6116cc2a0e3a2018bc",
+            "N12-cc1fb11803ff60eaa662"
+          ],
+          "state": "ARCHIVED_DOCUMENTARY_REFERENCE",
+          "sources": [
+            "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7578242894",
+            "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7649433017",
+            "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7669202116"
+          ],
+          "finding": "Quattro parti di un gruppo grafico storico R47 denominato spezzato. I riscontri dei piani inferiori e la variante del torrino non determinano automaticamente identità, tipologia o geometria della copertura."
+        },
+        {
+          "key": "P22–P22'",
+          "ids": [
+            "N12-179d1684362a6f149410",
+            "N12-a645ca02f0982585cf1f"
+          ],
+          "state": "RIF_INTERPRETATION",
+          "sources": [
+            "https://github.com/antoniocorsano-boop/N12/issues/196#issuecomment-7669071728"
+          ],
+          "finding": "Interpretazione riferita di trave emergente con differenze locali rispetto agli impalcati inferiori; non attribuire dimensioni o configurazione fisica non accertate."
+        }
+      ],
+      "reserves": {
+        "physical_geometry": "NON_ACCERTATA",
+        "measurement": "NOT_RUN",
+        "reinforcement": "ND",
+        "longitudinals_3_4": "PRESERVED",
+        "model_sync": "NOT_RUN_THIS_STEP"
+      },
+      "decision": "Consolidare i collegamenti documentali già disponibili per i tre gruppi. Mantenere distinte le ipotesi e le proprietà non accertate. Nessuna modifica IFC/BLEND."
     }
   ]
 }
